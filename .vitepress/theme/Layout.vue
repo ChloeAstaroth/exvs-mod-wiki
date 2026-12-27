@@ -9,7 +9,9 @@ const { Layout } = Theme
 
 <template>
   <Layout>
-    <DisclaimerModal />
+    <template #layout-top>
+      <DisclaimerModal />
+    </template>
     <template #doc-before>
       <TranslationBanner />
     </template>
