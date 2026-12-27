@@ -1,6 +1,13 @@
 # Changelog
 
-## 0.2.2 — 2026-12-26（本地，未上传）
+## 0.2.3 — 2026-12-26（已部署）
+
+- 将 0.2.1 / 0.2.2 的本地改动一并发布到 ESA Pages 生产环境：知识库「神采飞扬的研究记录」按钮、双语研究记录页、修复后的免责声明弹窗。
+- 生产版本 `1798290683253642051`（`deployments list` 已确认为 Active）；预览 token 有效期至当日 22:12。
+- 线上实测：首页 200、主题 chunk 含 `#layout-top` 挂载与「我已阅读并同意」文案、无头浏览器 DOM 中出现 `exvs-disclaimer-mask` 与播放器；`/research-notes` 200 且标题正确；两首 mp3 可访问。
+- 部署踩坑：`esa-cli` 的 `ApiService` 走 openapi-client 默认 `readTimeout: 3000`，`CreateRoutineWithAssetsCodeVersion` / `GetRoutineCodeVersionInfo` 均超时，导致版本创建后卡在 build undefined。已在本地 npx 缓存副本 `dist/libs/apiService.js` 的 Config 加 `readTimeout: 30000, connectTimeout: 10000`（原文件备份为 `apiService.js.bak`），重新完整 `deploy --assets` 后一次成功。仅影响本机 CLI。
+
+## 0.2.2 — 2026-12-26（本地，未上传；已于 0.2.3 部署）
 
 - **修复免责声明弹窗始终不显示**：VitePress 默认 `Layout` 只渲染具名插槽，没有默认 `<slot />`；原先 `<DisclaimerModal />` 写在 `<Layout>` 的默认子节点里被静默丢弃（0.2.0 线上版本同样未生效）。现改挂 `#layout-top` 插槽，组件内 Teleport 到 body 的行为不变。
 - 重新构建并用无头浏览器实测：DOM 中出现 `exvs-disclaimer-mask`、「免责声明」标题与「我已阅读并同意」按钮；音乐播放器、研究记录按钮均正常。
