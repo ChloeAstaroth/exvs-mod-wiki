@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.1 — 2026-12-26
+
+- 新增 `esa.jsonc`：`assets.directory=./dist`、`notFoundStrategy=404Page`，供 ESA 函数和 Pages（免费版）直接托管。
+- `DEPLOY.md` 改版：路线 A 改为 **ESA 函数和 Pages**（免费版 0 元/月、100 Credits、2000 文件 / 25MB 单文件 / 1024MB 包、本地上传 200MB 上限；流量走站点套餐 50GB），列出控制台本地上传 / ESA CLI / GitHub 导入三种入口；OSS 方案降为路线 B。
+- `exvs-mod-wiki-dist.zip` 用正斜杠重新打包（1544 文件 / 35.1MB），修复 Windows 压缩产生的反斜杠路径导致 OSS/Pages 解压错位的问题。
+
 ## 0.1.0 — 2026-12-26
 
 - 首次发布：VitePress 双语静态 Wiki（zh 默认 / en `/en/`）。
