@@ -11,7 +11,7 @@ order: 10
 
 | 工具 | 是什么 | 获取方式 |
 | --- | --- | --- |
-| **EXVS2modtools** | VS2 及更早版本的研究用编辑器：MSC 反编译 / 重编译、二进制格式、模型、动作、打包 / 重打包。内置 `mscdec`、`msclang`、`exvs2-json`、`fhm2d-extract` | GitHub Releases（链接待补充） |
+| [**EXVS2modtools**](https://github.com/ChloeAstaroth/EXVS2MODTOOLS) | VS2 及更早版本的研究用编辑器：MSC 反编译 / 重编译、二进制格式、模型、动作、打包 / 重打包。内置 `mscdec`、`msclang`、`exvs2-json`、`fhm2d-extract` | [GitHub Releases](https://github.com/ChloeAstaroth/EXVS2MODTOOLS/releases) |
 | [BoostStudio](https://github.com/descatal/BoostStudio) | descatal 的 EXVS 系列改模工具箱（.NET 8），优先支持 FB 格式 | [Console 构建](https://nightly.link/descatal/BoostStudio/workflows/cicd/main/BoostStudio.Console-win-x64.zip) · [Web 构建](https://nightly.link/descatal/BoostStudio/workflows/cicd/main/BoostStudio.Web-win-x64.zip) |
 | [Blender](https://www.blender.org/) | 模型 / 动作的 FBX 往返 | blender.org |
 

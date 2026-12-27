@@ -98,7 +98,7 @@ onMounted(() => {
           <p>在适用法律允许的最大范围内，本站运营者不对因访问本站、依赖本站内容或使用所索引MOD而产生的任何损失或损害承担责任，包括但不限于存档丢失、设备损坏、账号受限、在线服务中断、利润损失或任何间接、附带、后果性损害。</p>
 
           <h3>七、侵权投诉与内容移除</h3>
-          <p>本站尊重知识产权。如果您是游戏权利人、MOD作者或其他合法权益人，认为本站内容不当使用了您的受保护作品，请通过网站“联系”页面提供权属证明与具体链接，本站将在核实后及时移除或修正相关内容。对于MOD作者的移除请求，同样适用此流程。</p>
+          <p>本站尊重知识产权。如果您是游戏权利人、MOD作者或其他合法权益人，认为本站内容不当使用了您的受保护作品，请通过网站<a href="/contact" class="exvs-disclaimer-link">“联系”</a>页面提供权属证明与具体链接，本站将在核实后及时移除或修正相关内容。对于MOD作者的移除请求，同样适用此流程。</p>
 
           <h3>八、使用者义务</h3>
           <p>使用本站即表示您确认：</p>
@@ -205,6 +205,16 @@ onMounted(() => {
 
 .exvs-disclaimer-body p {
   margin: 6px 0;
+}
+
+.exvs-disclaimer-link {
+  color: var(--vp-c-brand-1);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.exvs-disclaimer-link:hover {
+  color: var(--vp-c-brand-2);
 }
 
 .exvs-disclaimer-body ul,
