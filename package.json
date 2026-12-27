@@ -1,0 +1,20 @@
+{
+  "name": "exvs-mod-wiki",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Community knowledge library for Gundam Extreme Vs. modding (FB / MBON / GVS / VS2)",
+  "scripts": {
+    "assemble": "node scripts/assemble.mjs",
+    "dev": "node scripts/assemble.mjs && vitepress dev",
+    "build": "node scripts/assemble.mjs && vitepress build",
+    "preview": "vitepress preview",
+    "import": "node scripts/import-docs.mjs",
+    "new": "node scripts/new-page.mjs"
+  },
+  "devDependencies": {
+    "vitepress": "^1.6.4",
+    "vue": "^3.5.13",
+    "yaml": "^2.9.1"
+  }
+}

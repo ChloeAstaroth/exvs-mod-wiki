@@ -1,0 +1,34 @@
+---
+layout: home
+title: EXVS Mod Wiki
+titleTemplate: false
+sidebar: false
+category: site
+hero:
+  name: EXVS Mod Wiki
+  text: Gundam Extreme Vs. modding knowledge library
+  tagline: From FHM2D archives and SSBH formats to MSC bytecode, param tables, models and tooling — for FB, MBON, GVS and VS2. Bilingual, evidence-first, community-built.
+  actions:
+    - theme: brand
+      text: Start reading
+      link: /en/start/what-is-exvs-mod
+    - theme: alt
+      text: Browse the library
+      link: /en/library/
+    - theme: alt
+      text: Contribute
+      link: /en/contributing
+features:
+  - title: One library, four series
+    details: FB, MBON, GVS and VS2 side by side. XB and OB share the VS2 architecture, so they are documented under VS2.
+  - title: Bilingual by design
+    details: Core pages and navigation exist in Chinese and English. Untranslated pages are flagged, and anyone can claim a translation.
+  - title: Evidence first
+    details: Findings carry evidence grades and in-game verification notes, plus a registry of approaches that were already falsified.
+  - title: Community built
+    details: Everything is Markdown in a GitHub repository. Tag-based topics, PR review and issue templates make contributing simple.
+---
+
+<SeriesGrid />
+
+<StatsRow />

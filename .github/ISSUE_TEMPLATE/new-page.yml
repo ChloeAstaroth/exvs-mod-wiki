@@ -1,0 +1,53 @@
+name: 新页面 / 登记 MOD / New page or mod
+description: 提议一个新主题页面，或登记你的社区 MOD / Propose a new topic page or register your community mod
+title: "new: "
+labels: ["new-page"]
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: 类型 / Kind
+      options:
+        - 新知识页面 / New knowledge page
+        - 社区 MOD 登记 / Community mod registration
+        - 工具 / 资源推荐 / Tool or resource suggestion
+    validations:
+      required: true
+  - type: input
+    id: title
+    attributes:
+      label: 标题 / Title
+      placeholder: 例如：FB 的 FHM 容器字段笔记
+    validations:
+      required: true
+  - type: dropdown
+    id: series
+    attributes:
+      label: 适用系列 / Series (可多选在正文里说明)
+      options:
+        - VS2 (incl. XB / OB)
+        - MBON
+        - GVS
+        - FB
+    validations:
+      required: true
+  - type: textarea
+    id: body
+    attributes:
+      label: 内容概要 / Summary
+      description: 这个页面要讲什么？有哪些出处、实机证据或链接？MOD 登记请附 Release 链接、许可与改动说明。
+    validations:
+      required: true
+  - type: checkboxes
+    id: scope
+    attributes:
+      label: 范围确认 / Scope check
+      options:
+        - label: 仅涉及 Over Boost 及更早版本，且不包含游戏本体 / 密钥 / 提取资源
+          required: true
+  - type: checkboxes
+    id: pr
+    attributes:
+      label: 你愿意直接提 PR 吗？
+      options:
+        - label: 愿意，我可以按模板写好页面 / I can open a PR with the page

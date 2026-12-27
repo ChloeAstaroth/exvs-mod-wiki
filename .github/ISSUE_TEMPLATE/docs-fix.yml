@@ -1,0 +1,29 @@
+name: 文档纠错 / Docs fix
+description: 报告错误、过时信息、坏链接或错别字 / Report a mistake, stale info, broken link or typo
+title: "fix: "
+labels: ["typo"]
+body:
+  - type: input
+    id: page
+    attributes:
+      label: 页面链接 / Page URL
+      placeholder: https://exvs2mod.online/msc/...
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: 哪里不对 / What is wrong
+      description: 引用原文句子，并说明为什么不对（有出处或实机证据更好）
+    validations:
+      required: true
+  - type: textarea
+    id: fix
+    attributes:
+      label: 建议改法 / Suggested fix
+  - type: checkboxes
+    id: pr
+    attributes:
+      label: 你愿意直接提 PR 吗？
+      options:
+        - label: 愿意，我可以自己改 / I can open a PR myself

@@ -1,0 +1,35 @@
+name: 翻译认领 / Translation
+description: 请求翻译某页，或认领一篇「待翻译」的文档 / Request a translation or claim an untranslated page
+title: "translate: "
+labels: ["translation", "needs-translation"]
+body:
+  - type: input
+    id: page
+    attributes:
+      label: 页面链接 / Page URL
+      placeholder: https://exvs2mod.online/msc/msc-binary-format-spec
+    validations:
+      required: true
+  - type: dropdown
+    id: target
+    attributes:
+      label: 目标语言 / Target language
+      options:
+        - 中文 (zh)
+        - English (en)
+    validations:
+      required: true
+  - type: dropdown
+    id: intent
+    attributes:
+      label: 你是来？
+      options:
+        - 请求翻译 / Requesting a translation
+        - 认领翻译，我会提 PR / Claiming it — I will open a PR
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: 备注 / Notes
+      description: 术语偏好、可参考的已有译文等

@@ -1,0 +1,48 @@
+name: deploy-aliyun
+
+# Builds the site and syncs dist/ into an Aliyun OSS bucket (S3-compatible API via rclone).
+# Skipped automatically when the OSS_* secrets are not configured.
+# See DEPLOY.md for the OSS static website + ESA setup and cache / usage-cap tips.
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: deploy-aliyun
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    env:
+      OSS_BUCKET: ${{ secrets.OSS_BUCKET }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - name: Install and build
+        run: |
+          npm ci
+          npm run build
+      - name: Sync dist/ to OSS
+        if: env.OSS_BUCKET != ''
+        env:
+          OSS_ACCESS_KEY_ID: ${{ secrets.OSS_ACCESS_KEY_ID }}
+          OSS_ACCESS_KEY_SECRET: ${{ secrets.OSS_ACCESS_KEY_SECRET }}
+          OSS_ENDPOINT: ${{ secrets.OSS_ENDPOINT }}
+        run: |
+          set -euo pipefail
+          command -v rclone >/dev/null || (curl -sSfL https://rclone.org/install.sh | sudo bash)
+          export RCLONE_CONFIG_ALI_TYPE=s3
+          export RCLONE_CONFIG_ALI_PROVIDER=Alibaba
+          export RCLONE_CONFIG_ALI_ACCESS_KEY_ID="$OSS_ACCESS_KEY_ID"
+          export RCLONE_CONFIG_ALI_SECRET_ACCESS_KEY="$OSS_ACCESS_KEY_SECRET"
+          export RCLONE_CONFIG_ALI_ENDPOINT="https://${OSS_ENDPOINT}"
+          rclone sync -v --checksum dist "ali:${OSS_BUCKET}"
+      - name: Note (secrets missing)
+        if: env.OSS_BUCKET == ''
+        run: echo "OSS_BUCKET secret is not set — skipping upload. See DEPLOY.md."

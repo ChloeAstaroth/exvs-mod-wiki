@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: 参与贡献指南 / Contributing guide
+    url: https://exvs2mod.online/contributing
+    about: 提 PR 之前先读这里：目录结构、frontmatter 规范、翻译命名、内容准则。
+  - name: 标签浏览 / Browse by tag
+    url: https://exvs2mod.online/tags/
+    about: 按主题找已有文章，避免重复开页。

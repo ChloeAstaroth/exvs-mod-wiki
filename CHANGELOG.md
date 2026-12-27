@@ -1,0 +1,12 @@
+# Changelog
+
+## 0.1.0 — 2026-12-26
+
+- 首次发布：VitePress 双语静态 Wiki（zh 默认 / en `/en/`）。
+- 导入 `kjjkjjzyayufqza/exvs-mod-project` 的 `docs/` 共 **234 篇**研究文档（排除 agent-sessions / superpowers 等内部流程文档），按 12 个分类归位，重写站内链接与附件引用，每页保留 `source:` 原始出处。
+- 手写 14 个页面 × 中英：首页、什么是 EXVS MOD、阅读路线、术语表、系列总览、VS2、MBON、GVS、FB、知识库总览、标签页、下载、参与贡献、致谢与许可。
+- 标签体系：25 个受控标签（`TAG_VOCAB`）自动打标，跨分类聚合；`/tags/` 支持关键词 + 标签筛选。
+- 双语机制：`X.md` + `X.zh.md` / `X.en.md` 同目录配对；缺译页面回退原文并显示「待翻译 + 认领翻译」横幅（当前 zh 105/248、en 157/248）。
+- 站点能力：本地搜索（CJK 单字 + 双字分词）、系列卡片、分类卡片、页脚标签/系列/出处/编辑链接、sitemap、404。
+- 社区流程：issue 模板（纠错 / 翻译 / 新页或 MOD 登记）、PR 模板、`npm run new` 脚手架、CONTRIBUTING 中英双语页。
+- 部署：`build.yml`（CI + release 离线包）与 `deploy-aliyun.yml`（rclone 同步 dist 到 OSS，未配 secrets 自动跳过）；DEPLOY.md 覆盖 OSS+ESA 与 ESA Pages 两条路线、备案、缓存、用量封顶与验收清单。

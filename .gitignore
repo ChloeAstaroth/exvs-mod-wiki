@@ -1,0 +1,8 @@
+node_modules/
+.site/
+dist/
+.vitepress/cache/
+.vitepress/generated/
+*.log
+.DS_Store
+_shots/

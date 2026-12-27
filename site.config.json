@@ -1,0 +1,13 @@
+{
+  "name": "EXVS Mod Wiki",
+  "domain": "https://exvs2mod.online",
+  "repo": {
+    "owner": "exvs2mod",
+    "name": "exvs-mod-wiki",
+    "branch": "main"
+  },
+  "upstream": {
+    "project": "https://github.com/kjjkjjzyayufqza/exvs-mod-project",
+    "booststudio": "https://github.com/descatal/BoostStudio"
+  }
+}
