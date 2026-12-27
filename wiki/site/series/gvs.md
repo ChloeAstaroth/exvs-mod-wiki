@@ -7,7 +7,7 @@ order: 3
 
 # GVS — Gundam Versus (PS4, CUSA08379)
 
-GVS is the other PS4 workspace. Support is kjjkjjzyayufqza's own result, built on the VS2 / OB research in this library; MBON format findings still credit descatal's BoostStudio.
+GVS is the other PS4 workspace. Support is kjjkjjzyayufqza's own result, built on the VS2 research in this library; MBON format findings still credit descatal's BoostStudio.
 
 ## Workspace model
 

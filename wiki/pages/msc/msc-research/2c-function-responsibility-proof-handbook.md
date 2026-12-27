@@ -281,7 +281,7 @@ func_4 = main_action_update_loop
 证据范围：
 
 - `func_11`: `2.c:1325-1516`
-- OverBoost wiki 系统页关于 BD、step、boost、overheat 的玩家语义
+- VS2 wiki 系统页关于 BD、step、boost、overheat 的玩家语义
 
 玩家语义压缩：
 
@@ -645,7 +645,7 @@ Notion 对照：
 
 ## 13. 普通 BD / step 与动作移动要分开
 
-OverBoost wiki 的系统页把 BD、step、boost gauge、overheat 分成基础系统；这和 `2.c` 的层次一致。
+VS2 wiki 的系统页把 BD、step、boost gauge、overheat 分成基础系统；这和 `2.c` 的层次一致。
 
 当前证据支持这样分：
 
@@ -793,7 +793,7 @@ cleanup 证据:
 - BD / movement 工作簿：[movement-bd-modding-workbook.md](/msc/msc-research/movement-bd-modding-workbook)
 - `speed_param` 字段：[command_mapping.md](/msc/command_mapping)
 - Notion MSC 页：`https://app.notion.com/p/1601ebad394d8027a042df115e61b6dd`
-- OverBoost wiki システム：`https://w.atwiki.jp/exvs2ob/pages/593.html`
-- OverBoost wiki テクニック：`https://w.atwiki.jp/exvs2ob/pages/683.html`
+- VS2 wiki システム：`https://w.atwiki.jp/exvs2ob/pages/593.html`
+- VS2 wiki テクニック：`https://w.atwiki.jp/exvs2ob/pages/683.html`
 - 项目输入链文档：[exvs-msc-input-action-weapon-pipeline.md](/msc/exvs-msc-input-action-weapon-pipeline)
 

@@ -1,5 +1,5 @@
 ---
-title: "EXVS2 OB 街机（トライアドバトル / Triad Battle）Mission 架构全解"
+title: "VS2 街机（トライアドバトル / Triad Battle）Mission 架构全解"
 lang: "zh"
 category: "missions"
 tags: ["mission"]
@@ -7,12 +7,12 @@ series: ["vs2"]
 source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/mission-research/exvs2-ob-triad-mission-architecture.md"
 imported: true
 ---
-# EXVS2 OB 街机（トライアドバトル / Triad Battle）Mission 架构全解
+# VS2 街机（トライアドバトル / Triad Battle）Mission 架构全解
 
 **Date:** 2026-09-19；§9.5.1 增补于 2026-09-22；§9.5.2 / §9.5.3 同日按 VS2 语料改正
 **Status:** 分段标注证据等级（本文以 E1/E2 为主；E3 只引用用户已有的实机笔记；截至 2026-09-22 **没有做任何实机测试**）
 **Kind:** 数据格式 + 引擎 ABI + 自制路线改造方案
-**Scope:** Over Boost（`E:\OBHK0.3_v27`，`vsac27_Release.exe`）。VS2 / `GX210JPN_27` 只作历史对照。
+**Scope:** VS2（`E:\OBHK0.3_v27`，`vsac27_Release.exe`）。VS2 / `GX210JPN_27` 只作历史对照。
 
 **Related:**
 
@@ -40,13 +40,13 @@ imported: true
    由 `sub_140DBEE10` 分发约 150 个子命令（`0x1xx`–`0x8xx`）；官方 343 个脚本实际用到其中 77 个（E2）。
    脚本能配置：地图、各队 cost、胜负条件、BGM、最多 256 个单位槽位（坐标/朝向/初始动作/等级/驾驶员名/阵营……）、
    波次刷怪（按存活数 / 时间 / 指定槽位 HP%）、复活规则、提示消息、战斗结束。
-5. **`0x400`（单位槽位定义，51 个参数）里有 11 个参数 OB 的 handler 根本不读**（`P9/P10/P12/P15/P18/P19/P22/P23/P24/P40/P41`），
+5. **`0x400`（单位槽位定义，51 个参数）里有 11 个参数 VS2 的 handler 根本不读**（`P9/P10/P12/P15/P18/P19/P22/P23/P24/P40/P41`），
    包括看起来像「HP%/攻击%」的 `P22/P23`（E2，`sub_140DC45A0` 反汇编逐条核对）。这是「指令不读」，不是已经跑过的实机结论；证伪项是 §13.5 第 4 行，尚未跑。生成与放置阶段谁再读其余字段，见 §9.5.1。
 6. **解锁机制：** course 表的 `52751120` 列是「解锁条件类型」，客户端在每局结束时判定（`sub_1407DA520`，10 种类型）。
-   OB 里除了 A/B/C-99 之外，其余 course 全部是类型 0：开放与否完全由服务端 `LoadGameData.release_cpu_course` 控制。
+   VS2 里除了 A/B/C-99 之外，其余 course 全部是类型 0：开放与否完全由服务端 `LoadGameData.release_cpu_course` 控制。
    **A-99 / B-99 / C-99 是类型 3、参数 2**：本局已通关计数 +1 ≥ 2 时解锁，对应「打 2 轮（每轮 3 关，共 6 关）后出现第三个大关，前 2 关普通、第 3 关 boss」（判定结构 E2，计数语义 E1，待实机）。
    解锁结果通过 `SaveVscResult.released_course_id` 上报，服务端持久化到卡片的 `cpu_scenes`。
-7. **OB 真值是 `E:\OBHK0.3_v27`。** `E:\XB\GX210JPN_27` 的 051mission 417 个文件与 VS2 解包 **逐字节相同**，是更早的数据；
+7. **VS2 真值是 `E:\OBHK0.3_v27`。** `E:\XB\GX210JPN_27` 的 051mission 417 个文件与 VS2 解包 **逐字节相同**，是更早的数据；
    OBHK 的 sceneidtable 有 354 行（GX 212）、outmission 341 个 BSFO（GX 200）、343 个脚本（GX 201），且 200 个同名脚本全部被重编译过（模板升级）。
 8. **最稳的「新增路线」路径：激活休眠槽位。** OBHK 里有 27 个 triad scene（`a022–a024 / b023–b024 / c022–c024 / d015`）
    脚本包 + sceneidtable 行 + BSFO 都在，只缺 `scene_list` 行和 course 行。新增一条 course 只需改 `0xE952325A` 一个包 + 原地改写 3 个脚本与 3 个 BSFO，不引入任何新包哈希。
@@ -61,8 +61,8 @@ imported: true
 
 | 来源 | 路径 | 用途 | 备注 |
 |---|---|---|---|
-| **OB 实际数据（权威）** | `E:\OBHK0.3_v27\data\x64\dplcache_release` | 全部结论的主数据 | 19119 个包；包内**无**源路径表，项目 `fhm2d_extract` 可直接解 |
-| OB 早期数据 | `E:\XB\GX210JPN_27\data\x64\dplcache_release` | 对照、名字恢复 | 12020 个包；包内**带**源路径表（`c:\nufw_proj\...`），`fhm2d_extract` 目前解不了（见 §14） |
+| **VS2 实际数据（权威）** | `E:\OBHK0.3_v27\data\x64\dplcache_release` | 全部结论的主数据 | 19119 个包；包内**无**源路径表，项目 `fhm2d_extract` 可直接解 |
+| VS2 早期数据 | `E:\XB\GX210JPN_27\data\x64\dplcache_release` | 对照、名字恢复 | 12020 个包；包内**带**源路径表（`c:\nufw_proj\...`），`fhm2d_extract` 目前解不了（见 §14） |
 | VS2 解包 | `E:\XB\解包\vs2\x64\051mission` | 历史对照 | 与 GX 的 051mission 417 个文件逐字节相同 |
 | IDA | `E:\OBHK0.3_v27\vsac27_Release.exe`（IDB 同目录） | 引擎 ABI | 与 GX 的 exe SHA-256 不同；本文所有地址都指 OBHK 这个 exe |
 | 反编译脚本 | `tmp/mission-research/dec-obhk/*.c`（343 个） | 模板/用法统计 | `tools/mscdec.py` 343/343 成功 |
@@ -150,13 +150,13 @@ flowchart LR
 
 | 包哈希 | 内容 | 说明 |
 |---|---|---|
-| `0xE952325A` | `012list/triad_battle_list/{triad_battle_course_list, triad_battle_scene_list, triad_battle_ribbon_list}.vgsht2` | **路线主表**。OB 期间有更新 |
-| `0xA073DA71` | `051mission/outgame/sceneidtable.vgsht2` | scene key → 脚本包哈希；OB 有更新 |
-| `0xF7B91DE7` | `051mission/outmission/*_out.dat`（341 个 BSFO） | 加载 / 简报画面数据；OB 有更新 |
+| `0xE952325A` | `012list/triad_battle_list/{triad_battle_course_list, triad_battle_scene_list, triad_battle_ribbon_list}.vgsht2` | **路线主表**。VS2 期间有更新 |
+| `0xA073DA71` | `051mission/outgame/sceneidtable.vgsht2` | scene key → 脚本包哈希；VS2 有更新 |
+| `0xF7B91DE7` | `051mission/outmission/*_out.dat`（341 个 BSFO） | 加载 / 简报画面数据；VS2 有更新 |
 | 343 个脚本包 | `051mission/missionscript/<name>.mismsexc` | 每个包 1 个文件；包哈希 = `CRC(0xAA71E366, NAME)` |
-| `0x80113E3D` | `051mission/pilot_name_list/pilot_name_list.vgsht2` | 驾驶员名（混淆字符串），`0x400 P8` 引用；OB 有更新 |
-| `0x3AE3FB89` | `051mission/difficulty_table/{inner,operator}_difficulty_table.vgsht2` | 难度倍率矩阵（32×20 浮点）与店铺难度映射（8×10）；OB 有更新 |
-| `0x367CF942` | `012list/boss_list/boss_list.vgsht2` | 14 个 boss 条目（机体名、驾驶员名、字符串等）；OB 有更新 |
+| `0x80113E3D` | `051mission/pilot_name_list/pilot_name_list.vgsht2` | 驾驶员名（混淆字符串），`0x400 P8` 引用；VS2 有更新 |
+| `0x3AE3FB89` | `051mission/difficulty_table/{inner,operator}_difficulty_table.vgsht2` | 难度倍率矩阵（32×20 浮点）与店铺难度映射（8×10）；VS2 有更新 |
+| `0x367CF942` | `012list/boss_list/boss_list.vgsht2` | 14 个 boss 条目（机体名、驾驶员名、字符串等）；VS2 有更新 |
 | `0xFF832E7F` | `041cpm/for_outgame/foroutgamecharacterparam_{playable,boss,zako}.vgsht2` | 外部画面用的角色参数（含 boss / 杂兵） |
 | `0xCB665375` | 公共包：`100system/mode_adjust/{triad_adjust_*, enemy_adjust_param, …}`、`011camera/parameter/03cpubattle.vgsht2` 等 | triad 加成 / 技能 / 编辑参数；**被 `mod/0xCB665375.vgsht2` 覆盖** |
 | `0xC91627E8` | `012list/bgm_list/bgm_list.vgsht2` | BGM 哈希来源 |
@@ -176,10 +176,10 @@ flowchart LR
 | `missioninfo/` | `missioninfotable.vgsht2` | 遗留 |
 | `ultimatecashertable/` | `ultimatecashertable.vgsht2` | 遗留 |
 
-**「遗留」的判断依据：** `trialset`、`missionset`（含 `ultimatemissionset`）、`challenge`、`missioninfo`、`ultimatecashertable` 这 5 个目录的文件在 GX（= VS2）与 OBHK 之间逐文件相同，OB 更新期间完全没被维护；
+**「遗留」的判断依据：** `trialset`、`missionset`（含 `ultimatemissionset`）、`challenge`、`missioninfo`、`ultimatecashertable` 这 5 个目录的文件在 GX（= VS2）与 OBHK 之间逐文件相同，VS2 更新期间完全没被维护；
 而街机真正在用的表（course/scene/ribbon/sceneidtable/outmission/脚本/驾驶员名/难度/boss）全都被更新过。
 它们仍在启动预加载列表里（`sub_1406D8EB0`：`0xA073DA71, 0x036B9E67, 0xCB665375, 0x37AB517D, 0xC789EB4B, 0xB3C28017, 0x89EDD580, 0x11B8D5D8, 0x1A3B5671, 0x264D1CA7, 0xF7B91DE7, 0xC91627E8, 0x3AE3FB89, 0x80113E3D …`），
-但 OB 是否还有消费者没有追踪（E0）。
+但 VS2 是否还有消费者没有追踪（E0）。
 
 ### 4.3 命名规则
 
@@ -500,7 +500,7 @@ global 编号只在同一版本模板内稳定。OBHK 模板比 GX 多了 `globa
 | 己方重要单位被击破数 | `global11` | `global11` |
 | 胜利所需击破目标数 | `global12` | `global12` |
 | 已击破目标数 | `global13` | `global13` |
-| OB 新增（传给 `0x415`） | — | `global14`、`global15` |
+| VS2 新增（传给 `0x415`） | — | `global14`、`global15` |
 | **胜利条件标志** | `global14` | **`global16`** |
 | **失败条件标志** | `global15` | **`global17`** |
 | 复活库存缓存 | `global16` | `global18` |
@@ -514,7 +514,7 @@ global 编号只在同一版本模板内稳定。OBHK 模板比 GX 多了 `globa
 | `0x1` | 只剩己方还有 cost（敌方 cost 打光） | 己方 cost 打光 |
 | `0x2` | 已击破目标数 ≥ `global12` | 己方重要单位被击破数 ≥ `global10` |
 | `0x4` | 时间到算胜利（生存） | 时间到算失败 |
-| `0x8` | `global13 > 0 && global13 >= sys_0(0x349)` —— **但 `0x349` 在 OB 分发表里没有 case，恒返回 0**，此条件实际等于「击破任意一个目标即胜」（E2） | — |
+| `0x8` | `global13 > 0 && global13 >= sys_0(0x349)` —— **但 `0x349` 在 VS2 分发表里没有 case，恒返回 0**，此条件实际等于「击破任意一个目标即胜」（E2） | — |
 
 官方数据：OBHK 胜利 / 失败标志只出现 `(0x1, 0x5)` 与 `(0x2, 0x5)` 两种组合，即「歼灭战」与「击破目标战」，失败都是「cost 打光或时间到」。
 
@@ -547,7 +547,7 @@ handler `sub_140DC45A0` 把参数写进 `CSeqBattleApp+36112 + 176*slot`。下�
 | P19 | — | **死参数** | | E2 |
 | P20 | `+0x28` / `+0x20` | < 10：`+0x28 = P20`、`+0x20 = -1`；≥ 10：`+0x20 = P20`、`+0x28 = 5`。`0x203` 只抄 `+0x20`。`+0x28` 在已读的生成 / 放置函数里没有读者。己方官方恒 5，敌方 0..9 与 11..23 | | E2（分支与抄送）/ E1（AI 等级只是推测） |
 | P21 | `+0x24` | 等级类 0..9（叠加加成后封顶 9） | | E2 / E0 |
-| P22 | — | **死参数**（数据 100/70/80…，看起来像百分比，但 OB 不读） | | E2 |
+| P22 | — | **死参数**（数据 100/70/80…，看起来像百分比，但 VS2 不读） | | E2 |
 | P23 | — | **死参数**（数据 100/80/120/150…） | | E2 |
 | P24 | — | **死参数** | 恒 100 | E2 |
 | P25 | `+0x7C` | 非 0 时，`sys_0(0x304)` 与 `sub_140DC93D0` 调用 `CSeqBattleApp+743328` 的模式 `std::function(P25, 机体 id)`，并把「非 0」继续传给放置。玩法含义未知 | 0/1/21 | E2（转发）/ E0（语义） |
@@ -605,7 +605,7 @@ P27 的表 `dword_1415CE7D8` 只有 6 项（下一项是 MSVC 异常魔数 `0x19
 
 ### 9.5.2 实例：`000triad_battle_a001_001` 槽位 0
 
-2026-09-22 第一次人工点参数时，从 P20 起多算了一个 0，把 Z = -40 错记成 P37。VS2 原文反编译后下标如下。来源：`E:\XB\解包\vs2\x64\051mission\missionscript\000triad_battle_a001_001.c`（由同目录 `.mismsexc` 用 `tools/mscdec.py` 反编译）。这是历史 VS2 数据，用来核对取值，不单独证明 OB handler。
+2026-09-22 第一次人工点参数时，从 P20 起多算了一个 0，把 Z = -40 错记成 P37。VS2 原文反编译后下标如下。来源：`E:\XB\解包\vs2\x64\051mission\missionscript\000triad_battle_a001_001.c`（由同目录 `.mismsexc` 用 `tools/mscdec.py` 反编译）。这是历史 VS2 数据，用来核对取值，不单独证明 VS2 handler。
 
 `0xF4629` = 1001001 = RX-78-2。坐标与 `src-tauri/tests/mission_preview_test.rs` 的 `slot_call(0, 0xF4629, 0, [150, 200, -40], 0)` 相同：-40 在 P36。
 
@@ -652,7 +652,7 @@ P37 = 0（不动），P38 = 0°，P25 = 0，P40 = 0。同文件另外 7 个槽�
 - P37 只有 0（844）和 2（777）。**-40 从不出现在 P37。** 全库 -40 只出现在 P34（11 次）和 P36（13 次），都是坐标。
 - P38 只有 0/45/90/135/180/225/270/315。
 - P39 是 1（833）、60（785）、80（2）、70（1）。
-- P11、P10、P15、P18、P40、P41 恒 0。P42..P50 在这 1621 条里也恒 0。OBHK 笔记里「P42 非 0 有 78 次」是 OB 数据，这份 VS2 语料里没有。
+- P11、P10、P15、P18、P40、P41 恒 0。P42..P50 在这 1621 条里也恒 0。OBHK 笔记里「P42 非 0 有 78 次」是 VS2 数据，这份 VS2 语料里没有。
 
 语料还补上、但没有改变 handler 结论的点：
 
@@ -660,7 +660,7 @@ P37 = 0（不动），P38 = 0°，P25 = 0，P40 = 0。同文件另外 7 个槽�
 - P6=1：99 条，全是敌方。己方恒 0。
 - P12=0：195 条，全在槽位 0（槽位 0 共 199 条）。其余槽位不是 0，众数是 99。handler 仍不读。
 - P13 除了 0..3，还有 4（11 条）。
-- P19 有 24 条是 100，其余 1597 条是 0。例如 `a001_003` 从槽位 0 到槽位 7 都是 100。这只说明数据不是恒 0，不说明 OB handler 会读它。
+- P19 有 24 条是 100，其余 1597 条是 0。例如 `a001_003` 从槽位 0 到槽位 7 都是 100。这只说明数据不是恒 0，不说明 VS2 handler 会读它。
 - P33=1：21 条，分布在 `b005_002`、`b011_001`、`b011_002`、`900developloca_test_5`。外部坐标表在脚本里确有使用。
 
 ### 9.6 `sys_0` 子命令目录
@@ -694,7 +694,7 @@ P37 = 0（不动），P38 = 0°，P25 = 0，P40 = 0。同文件另外 7 个槽�
 | `0x410` | 模式虚函数 `+64` | 取模式对队伍 cost 的覆盖值（非 0 则替换脚本值） | E1 |
 | `0x411` | 内联 | 时间到判定（全局时限 `+180864`、已过 `+180860`） | E2 |
 | `0x414` | 内联 | 读队伍计量表 `+180956` | E1 |
-| `0x415` | `sub_140DC42E0` | OB 新增：按被击破单位的 cost 档（1500/2000/2500/3000 或 750..1500）给队伍计量表加值 | E1 |
+| `0x415` | `sub_140DC42E0` | VS2 新增：按被击破单位的 cost 档（1500/2000/2500/3000 或 750..1500）给队伍计量表加值 | E1 |
 | `0x453` / `0x454` | 内联 | 设 / 读开战同步标志（`0x454 == 1` 后部署，部署完 `0x453(1)`） | E1 |
 | `0x458` | 内联 | 设槽位 `+0x34` | E2 |
 | `0x459` | 内联 | 已过帧数（`0x1518` = 90 秒） | E2 |
@@ -811,7 +811,7 @@ P37 = 0（不动），P38 = 0°，P25 = 0，P40 = 0。同文件另外 7 个槽�
 - `trialmissionsetidtable`（177 行）、`trialmissonifidtable` / `trialrouteifidtable`（条件表：`[类型, 参数个数, "参数列表字符串"]`）。
 - 节点 id 可用 CRC 模型还原为 `…NNN_MMM` 坐标（§5.2），但**与现有 scene 名对不上**，与街机的 3 关 course 结构不同。
 
-结论：这是旧版 Trial 模式的数据，OB 街机不走它（E1：数据未维护 + 结构不匹配；消费者未追踪）。
+结论：这是旧版 Trial 模式的数据，VS2 街机不走它（E1：数据未维护 + 结构不匹配；消费者未追踪）。
 
 ### 11.2 其它
 
@@ -991,7 +991,7 @@ OBHK 中「脚本包存在 + sceneidtable 行存在 + BSFO 存在，但没有 sc
 7. BSFO `sec0[11]`、`sec4[1]`、`sec4[12..15]` 的含义。
 8. `83B19F06`（D/E 的 3..9）与 E 类 cost 限定列的含义。
 9. 11 个悬空 sceneidtable 行与 `0x20C5419E` 的名字。
-10. 旧表（trialset / missionset / challenge）在 OB 是否仍有消费者。
+10. 旧表（trialset / missionset / challenge）在 VS2 是否仍有消费者。
 
 ---
 
@@ -1007,7 +1007,7 @@ OBHK 中「脚本包存在 + sceneidtable 行存在 + BSFO 存在，但没有 sc
 | 主视图 tab | `src/page/TestEditor/components/MainView.tsx` 的 `tabs: StageTab[]`（`{ name, value, render(props) }`） | 每个编辑器一个 tab，`render` 拿到 `folderPath / workspaceDocument / workspaceRouteRoots / onUnsavedChanges / onPackMutated / onRequestFhm2dRepack / modFolderPath` | 新增 `triad-route` tab |
 | tab 分组 | `src/page/TestEditor/components/main-view/mainViewTabGroups.ts`：`MAIN_VIEW_TAB_GROUP_ORDER` / `MAIN_VIEW_TAB_GROUP_LABELS` / `MAIN_VIEW_TAB_META` | 组：pack / character / sound / stage / msc / param | 新增组 `mission`（放在 `msc` 之前） |
 | Workspace 路由 | `src/services/testEditorWorkspace/defaults.ts`（`assetRoutes`：`unit.msc`→`040msc`、`list.*`→`012list`、`msc.workspace`→`040msc` …） | **没有 `051mission`** | 新增 `list.triad`（`012list`）、`mission.data`（`051mission`）、`mission.script`（`051mission`） |
-| 内容目录 | `src/services/testEditorWorkspace/contentCatalog.ts`（`WORKSPACE_CONTENT_CATALOG`：`id / routeId / hashHex / relativeFilePath / defaultPackName`） | 编辑器用 `resolveWorkspaceContent(folderPath, doc, "<id>")` 定位包，没有就从 OB dplcache 初始化 | 新增 4 条（§16.4） |
+| 内容目录 | `src/services/testEditorWorkspace/contentCatalog.ts`（`WORKSPACE_CONTENT_CATALOG`：`id / routeId / hashHex / relativeFilePath / defaultPackName`） | 编辑器用 `resolveWorkspaceContent(folderPath, doc, "<id>")` 定位包，没有就从 VS2 dplcache 初始化 | 新增 4 条（§16.4） |
 | 包名显示 | `src/assets/fhm2d-name-map.generated.json`（`tools/build_fhm2d_name_mapping.py` 生成，`tools/fhm2d_name_mapping_overrides.json` 手工覆盖） | 只有 VS2 的 213 个 051mission 条目 | 补 OBHK 新增的 141 个 scene 包名（用 §5.2 模型生成，写入 overrides） |
 | dirty 包 / 重打包 | 编辑器保存后调用 `onPackMutated(pack: WorkspacePackIdentity)` → `page.tsx` 的 `dirtyPacks` → 重打包对话框 → 输出到 `obModPath` | 通用 | 直接复用 |
 | MSC 工具链 | **Rust 进程内**：`src-tauri/src/msc_toolchain/`（`decompile_msc` / `compile_msc` 两个 Tauri 命令；`compile/emit.rs` 写 header；`msc_roundtrip.rs` 的 `verify_msc_roundtrip_from_c` 做逐字节往返） | 不调用 Python；`emit.rs` 把 header 写死成机体版本 `0A 21 AF 16` | 加 mission profile（§16.6） |
@@ -1115,7 +1115,7 @@ T2 新增 BSFO 时，必须按这个格式追加 Item，否则游戏按 scene ke
 | `CourseEditorPanel.tsx` | §6.1 可编辑列；解锁类型只开放 0 / 1（3 标「实验」，2、4..10 只读，§6.2）；展示机体用角色表下拉 |
 | `StageInspector.tsx` | 一关的 BSFO 与脚本配置并排；`sec4[2]` 与 `0x40e` 不一致、`sec4[0]` 与胜利标志不一致、boss 槽位不是目标时高亮 |
 | `BsfoEditor.tsx` | §8 的可编辑字段（地图、类别、时限、boss 槽位、单位列表）；未知字段只读显示原值 |
-| `SlotTableEditor.tsx` | `0x400` 槽位表：机体（角色表）、驾驶员名（`pilot_name_list`）、阵营、坐标 / 朝向 / 初始动作；**死参数只读并标注「OB 不读取」**（§9.5） |
+| `SlotTableEditor.tsx` | `0x400` 槽位表：机体（角色表）、驾驶员名（`pilot_name_list`）、阵营、坐标 / 朝向 / 初始动作；**死参数只读并标注「VS2 不读取」**（§9.5） |
 | `WaveEditor.tsx` | 波次列表：触发（存活数 ≤ N / 延时秒 / 已过帧 / 槽位 HP%）→ 部署槽位、消息、切 BGM；生成的代码只落在 §16.6 的标记区 |
 | `ValidationPanel.tsx` | 显示 `validate_triad_route` 结果，错误阻止保存 |
 | `RouteWizardDialog.tsx` | T1：选休眠组 → 填 course 属性 → 预览改动包 → 生成；T2：选分类 / 编号 → 生成名字与哈希（查重）→ 选模板 scene 复制脚本与 BSFO → 生成 |

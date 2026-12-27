@@ -353,7 +353,7 @@ resource 输出，不能只有 action hash。
 
 ## 当前结论
 
-真实 OB v27 Pharact 是 32-action external Param action-table 机体。`0.c` 与 Aerial 共用
+真实 VS2 v27 Pharact 是 32-action external Param action-table 机体。`0.c` 与 Aerial 共用
 完全相同的 input adapter，`1.c` 是相同 glue；单位差异由 raw `chrsysparam`、
 `2.c func_873/965` 与后段 callback 实现。当前已经直接闭环 Corax/Beakfoot/方向特殊移动
 候选弹体族、82 个 literal bullet hashes、无 assist summon，以及 row 32 的临时超远

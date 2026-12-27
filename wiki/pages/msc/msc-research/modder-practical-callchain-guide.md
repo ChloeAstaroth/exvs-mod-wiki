@@ -23,7 +23,7 @@ E:\XB\解包\com\file\0xBDBE6FEA\2.c
 
 ## 先把玩家概念翻译成 MSC 入口
 
-OverBoost 玩家侧系统里，BD 是跳键二连、step 是同方向方向键二连，射击 / 格斗 / 跳组合出副射、特射、特格。MSC 里通常不会直接写“玩家按了两次跳”，而是接收 engine 已经识别出的 action hash，再用 `ACTION_*` callback 配置本机动作。
+VS2 玩家侧系统里，BD 是跳键二连、step 是同方向方向键二连，射击 / 格斗 / 跳组合出副射、特射、特格。MSC 里通常不会直接写“玩家按了两次跳”，而是接收 engine 已经识别出的 action hash，再用 `ACTION_*` callback 配置本机动作。
 
 | 玩家想改的东西 | 当前样本入口 | 运行时驱动 | 关键 callback / syscall | 先看什么 |
 |---|---|---|---|---|
@@ -154,7 +154,7 @@ func_952
 
 ## 特格 / 变形突击：不要只盯 motion hash
 
-OverBoost wiki 对デルタプラス特格的玩家语义是 Wave Rider 突击，N / 横方向有分支，第一段进入变形状态并且某些时点前不能 step / BD。MSC 里对应的证据主要在 `ACTION_BC_SPECIAL_MELEE_ALT_2` 与后续 callback：
+VS2 wiki 对デルタプラス特格的玩家语义是 Wave Rider 突击，N / 横方向有分支，第一段进入变形状态并且某些时点前不能 step / BD。MSC 里对应的证据主要在 `ACTION_BC_SPECIAL_MELEE_ALT_2` 与后续 callback：
 
 ```text
 ACTION_BC_SPECIAL_MELEE_ALT_2

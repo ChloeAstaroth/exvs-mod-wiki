@@ -103,7 +103,7 @@ AGE-FX: global57 = 0x6D00AEAA; func_13(); func_14(); func_135()
 
 ### C. 真 legacy embedded B4AC 型
 
-当前证据来自旧对照文件 `G:\1. Gundam - 1011.c`，不是本轮 OB v27 FHM2D 抽取样本。
+当前证据来自旧对照文件 `G:\1. Gundam - 1011.c`，不是本轮 VS2 v27 FHM2D 抽取样本。
 该文件注释证明 B4AC 来自 MBON `011.bin`，但同时有 43 处 `FB Change`，并混入
 `Original MBON` / `XB Version of C Burst` 人工逻辑；旧 binary/FHM2D 未找到。因此它的
 准确证据标签是 **MBON-derived、FB-compatible legacy code**，不是 EXVS1 或 MBON
@@ -116,7 +116,7 @@ AGE-FX: global57 = 0x6D00AEAA; func_13(); func_14(); func_135()
 - action matrix 内嵌于 MSC，而不是外部 `chrsysparam.csyspm`。
 
 完整 29-row、81 phase-key、19 derived-link 与 RX 同动作跨版本对齐见
-[RX-78-2 legacy 1011 与 OB v27](/msc/msc-research/units/1001001-rx-78-2/legacy-1011-vs-ob-v27)。该对比还
+[RX-78-2 legacy 1011 与 VS2 v27](/msc/msc-research/units/1001001-rx-78-2/legacy-1011-v27)。该对比还
 证明 RX 的实际迁移是 embedded B4AC -> classic local selector，而不是 embedded -> external。
 
 因此后续文档必须区分：
@@ -621,7 +621,7 @@ AGE-FX group `0x1D` row `11..14` 还证明同一 slot `3` 可进入另一套移�
 
 ## Wiki 语义候选
 
-EXVS2OB wiki 只提供玩家可见名称与输入候选。它不能单独证明任何 `func_N` 语义；版本平衡数值也可能晚于本地 OB v27 FHM2D。
+EXVS2OB wiki 只提供玩家可见名称与输入候选。它不能单独证明任何 `func_N` 语义；版本平衡数值也可能晚于本地 VS2 v27 FHM2D。
 
 | Unit | Candidate gameplay vocabulary | Source |
 |---|---|---|

@@ -22,7 +22,7 @@ E:\XB\解包\com\file\040msc\0xF22E425D\2.c
 ```
 
 证据边界：Delta 部分保留 BDBE 历史/人工工作副本上下文；RX 部分已于
-2026-06-20 从 OB v27 源 `0xF22E425D.fhm2d + 0xA3D57845.fhm2d` 重新抽取。
+2026-06-20 从 VS2 v27 源 `0xF22E425D.fhm2d + 0xA3D57845.fhm2d` 重新抽取。
 当前 RX `.c` 和 Param 值以 `040msc/041cpm` workspace 为准。
 
 本页只分析主射。目标是回答：
@@ -64,16 +64,16 @@ Delta Plus 主射分成三层：
 
 | 机体 | Wiki 记录 | 对脚本分析的约束 |
 |---|---|---|
-| Delta Plus | OverBoost wiki `メイン射撃`：弹数 4，`2連射可能。手動リロード式。` | 应该能在脚本里找到 4 发资源槽、2 连射上限、空弹 reload action |
+| Delta Plus | VS2 wiki `メイン射撃`：弹数 4，`2連射可能。手動リロード式。` | 应该能在脚本里找到 4 发资源槽、2 连射上限、空弹 reload action |
 | Delta Plus | wiki 说明普通时最多 2 连射，打空时按主射会进入装填动作 | 2 连射和 reload action 应该是两个不同机制 |
-| RX-78-2 / ガンダム | OverBoost wiki `メイン射撃`：弹数 8，`常時/3秒` | RX 主射不应该有 Delta 那种空弹手动 reload action |
+| RX-78-2 / ガンダム | VS2 wiki `メイン射撃`：弹数 8，`常時/3秒` | RX 主射不应该有 Delta 那种空弹手动 reload action |
 | 系统页 | `常時リロード` 是发射后自动开始回弹；`手動リロード` 是 ammo 为 0 后再输入同一 command 才装满 | Delta 的空弹 branch 应在 input/action selector；RX 的恢复应主要在资源层 |
 
 来源：
 
 - Delta Plus wiki: https://w.atwiki.jp/exvs2ob/pages/416.html
 - ガンダム wiki: https://w.atwiki.jp/exvs2ob/pages/78.html
-- OverBoost 系统页 reload 说明: https://w.atwiki.jp/exvs2ob/pages/593.html
+- VS2 系统页 reload 说明: https://w.atwiki.jp/exvs2ob/pages/593.html
 
 ## 2. Delta Plus 完整调用链
 

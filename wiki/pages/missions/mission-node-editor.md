@@ -120,6 +120,6 @@ cargo test --test mission_authoring_test
 cargo check --lib --bins
 ```
 
-See [mission architecture](/missions/mission-research/exvs2-ob-triad-mission-architecture)
+See [mission architecture](/missions/mission-research/exvs2-triad-mission-architecture)
 for evidence, and AGENTS.md for project rules.
 

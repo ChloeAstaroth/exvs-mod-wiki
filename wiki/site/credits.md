@@ -29,7 +29,7 @@ Other upstream credits recorded by the source repository: `ssbh_editor`, `ssbh_d
 
 ## Scope and non-affiliation
 
-- Covered revisions: FB, MBON, GVS, VS2 (including XB and OB). Revisions later than OB that are still operated as a live service are out of scope.
+- Covered revisions: FB, MBON, GVS, VS2. Revisions later than VS2 that are still operated as a live service are out of scope.
 - Unofficial fan resource. Not affiliated with Bandai Namco, Sunrise, or the Extreme Vs. publishers.
 - No game executables, keys or extracted original assets are hosted here.
 

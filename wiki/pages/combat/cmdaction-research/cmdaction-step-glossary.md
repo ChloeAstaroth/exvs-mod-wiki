@@ -11,7 +11,7 @@ imported: true
 
 # CmdAction Step Glossary
 
-**Binary:** `vsac27_Release.exe` (OB v27)
+**Binary:** `vsac27_Release.exe` (VS2 v27)
 **Labels:** 128 across 31 registration helpers
 
 Designer-facing step descriptions recovered from `.rdata`. Every label is

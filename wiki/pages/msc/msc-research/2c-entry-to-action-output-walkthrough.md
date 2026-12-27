@@ -868,10 +868,10 @@ shell: global170=1 -> func_887()
 
 - 当前样本：`E:\XB\解包\com\file\0xBDBE6FEA\2.c`
 - Notion MSC 页：`https://app.notion.com/p/1601ebad394d8027a042df115e61b6dd`
-- OverBoost wiki システム：`https://w.atwiki.jp/exvs2ob/pages/593.html`
-- OverBoost wiki テクニック：`https://w.atwiki.jp/exvs2ob/pages/683.html`
-- OverBoost wiki 初心者指南：`https://w.atwiki.jp/exvs2ob/pages/560.html`
-- OverBoost wiki 用语集：`https://w.atwiki.jp/exvs2ob/pages/82.html`
+- VS2 wiki システム：`https://w.atwiki.jp/exvs2ob/pages/593.html`
+- VS2 wiki テクニック：`https://w.atwiki.jp/exvs2ob/pages/683.html`
+- VS2 wiki 初心者指南：`https://w.atwiki.jp/exvs2ob/pages/560.html`
+- VS2 wiki 用语集：`https://w.atwiki.jp/exvs2ob/pages/82.html`
 - 项目文档：[EXVS MSC Input -> Action Hash -> Weapon Callback Pipeline](/msc/exvs-msc-input-action-weapon-pipeline)
 - 项目文档：[EXVS2 MSC Native VM Semantics](/msc/exvs2-msc-vm-native-semantics)
 

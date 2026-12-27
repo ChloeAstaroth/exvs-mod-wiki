@@ -873,7 +873,7 @@ func_321(cameraHash) 是 sys_53(0x4,cameraHash,...) 的短 wrapper。
 
 ## 13. 普通 BD / step / BDC 应该怎么读
 
-玩家语义来自 OverBoost wiki：
+玩家语义来自 VS2 wiki：
 
 - BD 是跳跃键两次触发，可按方向移动，并能取消大多数射击 / 格斗动作。
 - step 是同方向输入两次，出瞬间切诱导和枪口补正。
@@ -988,9 +988,9 @@ patchRole: action-local movement segment
 - input/action 研究：[../exvs-msc-input-action-weapon-pipeline.md](/msc/exvs-msc-input-action-weapon-pipeline)
 - camera syscall 研究：[../exvs-msc-syscall-53-notes.md](/msc/exvs-msc-syscall-53-notes)
 - 资源字段映射：[../command_mapping.md](/msc/command_mapping)
-- OverBoost wiki システム：https://w.atwiki.jp/exvs2ob/pages/593.html
-- OverBoost wiki テクニック：https://w.atwiki.jp/exvs2ob/pages/683.html
-- OverBoost wiki 初心者指南：https://w.atwiki.jp/exvs2ob/pages/559.html
-- OverBoost wiki ブーストゲージ说明：https://w.atwiki.jp/exvs2ob/pages/560.html
-- OverBoost wiki 用语集：https://w.atwiki.jp/exvs2ob/pages/82.html
+- VS2 wiki システム：https://w.atwiki.jp/exvs2ob/pages/593.html
+- VS2 wiki テクニック：https://w.atwiki.jp/exvs2ob/pages/683.html
+- VS2 wiki 初心者指南：https://w.atwiki.jp/exvs2ob/pages/559.html
+- VS2 wiki ブーストゲージ说明：https://w.atwiki.jp/exvs2ob/pages/560.html
+- VS2 wiki 用语集：https://w.atwiki.jp/exvs2ob/pages/82.html
 

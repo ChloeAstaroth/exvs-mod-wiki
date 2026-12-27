@@ -484,8 +484,8 @@ cleanup path:
 
 - 当前样本：`E:\XB\解包\com\file\0xBDBE6FEA\2.c`
 - Notion MSC 页：`https://app.notion.com/p/1601ebad394d8027a042df115e61b6dd`
-- OverBoost wiki 系统页：`https://w.atwiki.jp/exvs2ob/pages/593.html`
-- OverBoost wiki テクニック页：`https://w.atwiki.jp/exvs2ob/pages/683.html`
+- VS2 wiki 系统页：`https://w.atwiki.jp/exvs2ob/pages/593.html`
+- VS2 wiki テクニック页：`https://w.atwiki.jp/exvs2ob/pages/683.html`
 - [2.c 逐帧生命周期：从玩家动作到 MSC 输出](/msc/msc-research/2c-frame-lifecycle-human-trace)
 - [2.c 函数角色地图：把 `func_N` 翻成人话](/msc/msc-research/2c-function-role-map-for-modders)
 - [MSC 模组开发 cookbook：按改动目标反查 `2.c`](/msc/msc-research/modding-cookbook-action-editing)

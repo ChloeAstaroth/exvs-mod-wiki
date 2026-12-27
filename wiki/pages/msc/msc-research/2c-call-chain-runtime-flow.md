@@ -23,7 +23,7 @@ E:\XB\解包\com\file\0xBDBE6FEA\2.c
 
 - `2.c` 当前磁盘文件：29,664 行，1,047 个函数。
 - Notion `MSC` 页：`sys_4B/sys_4F/sys_47/sys_4A/func_309/global172/global200` 等经验解释。
-- OverBoost wiki：
+- VS2 wiki：
   - 系统页说明 BD、step、boost gauge、cancel 是玩家侧核心系统：https://w.atwiki.jp/exvs2ob/pages/593.html
   - デルタプラス页说明本机武装语义，包括 main、sub、special shot assist、special melee、melee、burst attack：https://w.atwiki.jp/exvs2ob/pages/416.html
   - 初心者指南说明 sub/special shot/special melee 的按键关系：https://w.atwiki.jp/exvs2ob/pages/559.html
@@ -287,7 +287,7 @@ func_1042
 
 注：部分机体主射 hash 不是 `0xf48d2d49`（例如 wing zero rebellion 样本为 `0x7cd11119` → `ACTION_A_SHOT`）。结果 pose 两枚 hash 在同类 `2.c` 注册表中稳定出现。
 
-OverBoost wiki 的玩家侧按键能帮助命名：副射是射击+格斗，特射是射击+跳，特格是格斗+跳；但具体 hash 必须以 `func_1043` 和当前 ACTION wrapper 为准。
+VS2 wiki 的玩家侧按键能帮助命名：副射是射击+格斗，特射是射击+跳，特格是格斗+跳；但具体 hash 必须以 `func_1043` 和当前 ACTION wrapper 为准。
 
 ### 动作段调度层
 

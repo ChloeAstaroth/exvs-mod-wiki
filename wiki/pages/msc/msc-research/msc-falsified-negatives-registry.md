@@ -140,7 +140,7 @@ imported: true
 | G1 | 用 `msclang_modern.py` / `msc_core` codegen 打游戏包 | body 形状变化，**游戏崩溃** | [msc-repack-runnable-guide](/msc/msc-research/msc-repack-runnable-guide) |
 | G2 | 改了 `0.c` 只重打 `2.dscex` | 0.c 侧改动不生效 | [special-n-bird-dash](/msc/msc-research/wing-zero-rebellion-special-n-bird-dash) §编译 |
 | G3 | 把「反编译回环一致」当成行为正确的证据 | 回环只证明 **E1**（字节码忠实），证明不了 L3 | [audit-protocol](/msc/msc-research/msc-evidence-grade-and-ingame-audit-protocol) §5 #6 |
-| G4 | 不查守卫就把重编后的 mission 脚本（`.mismsexc`）打回包 | 2026-09-19 之前：函数偏移表被按地址排序写出（原版 544 个 OB/GX mission 脚本**没有一个**是地址序，机体脚本 134/136 是，所以一直没暴露）。现已按表槽位还原，342/343 逐字节一致 | 写回前必须 `msc_toolchain::mission_round_trip_status()` 返回 `Identical`；`000triad_battle_f013_001` 仍返回 `Diverged`（重编多一条 `else`），该文件不可写回 | 2026-09-19 corpus measurement (E1) |
+| G4 | 不查守卫就把重编后的 mission 脚本（`.mismsexc`）打回包 | 2026-09-19 之前：函数偏移表被按地址排序写出（原版 544 个 VS2/GX mission 脚本**没有一个**是地址序，机体脚本 134/136 是，所以一直没暴露）。现已按表槽位还原，342/343 逐字节一致 | 写回前必须 `msc_toolchain::mission_round_trip_status()` 返回 `Identical`；`000triad_battle_f013_001` 仍返回 `Diverged`（重编多一条 `else`），该文件不可写回 | 2026-09-19 corpus measurement (E1) |
 
 ## H. 自制 motion 时钟 / `func_309` / `func_310`
 
@@ -177,7 +177,7 @@ Homemade NUANMB folder（DCC `*_out.fbx` 导入、Rebellion `tks11a` / `0xa0cd8d
 |---|--------------|----------|----------|------|
 | J1 | 把 `sys_51(0x20000, 0, 0x2, slot, type)` 当成 unit-task automata / 宿主 `bulletparam` 召唤 | 独立 `5xxxxxxxx` 被带去改错层 | 独立机体只走 `sys_51` + `strikertable[host][slot]` | [sys51-independent-striker-vs-automata](/msc/msc-research/sys51-independent-striker-vs-automata) |
 | J2 | `2.c` 已调 `sys_51`，但 `0.c` 去掉 EW 的 `sys_0(0x90000, 1)` + `d0001 && !d000b` 再交 `ACTION_AB_SUB` | **动作播了、援护机体不出** | 前后副射进门必须带这两道 native ready 门；不要套到左右/N 自制副射 | 同上 §`0.c` gate；Rebellion 2026-08-29 **E3** 补门后 `516001001` 出现 |
-| J3 | 对战 Rebellion+`516001001` AV（RVA `0x7CE3B6`）用改 `sys_51` / automata / 去掉 `0.c` 门来修 | 崩在 `CAcSeqBattleFlow_Player` 费用 HUD 收集，不是 syscall；训练 `vtbl+0xD0` 是空函数所以不崩 | 对齐 `7D90B0`：`sub_1407CE240` 在读 `CBattleManager+0x2C284` 前 `v23 >= 0xB` 则走现成清零。不要把索引夹成 0。不要把游戏 exe 推进 git。Native skip 在本地 hook 工程实现，不要把该工程的过程笔记写进本仓库 | [vs-player-hud-cost-index-oob](/msc/msc-research/vs-player-hud-cost-index-oob)；对战日志 2026-09-07 **E3-observed** + OB IDA **E2**（层判错，尚未做过失败 MSC 包） |
+| J3 | 对战 Rebellion+`516001001` AV（RVA `0x7CE3B6`）用改 `sys_51` / automata / 去掉 `0.c` 门来修 | 崩在 `CAcSeqBattleFlow_Player` 费用 HUD 收集，不是 syscall；训练 `vtbl+0xD0` 是空函数所以不崩 | 对齐 `7D90B0`：`sub_1407CE240` 在读 `CBattleManager+0x2C284` 前 `v23 >= 0xB` 则走现成清零。不要把索引夹成 0。不要把游戏 exe 推进 git。Native skip 在本地 hook 工程实现，不要把该工程的过程笔记写进本仓库 | [vs-player-hud-cost-index-oob](/msc/msc-research/vs-player-hud-cost-index-oob)；对战日志 2026-09-07 **E3-observed** + VS2 IDA **E2**（层判错，尚未做过失败 MSC 包） |
 
 ## K. CSA 蓄力条 / `sys_4F(0)` / `sys_58(0x436f1f0a)`
 

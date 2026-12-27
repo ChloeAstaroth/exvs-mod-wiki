@@ -9,7 +9,7 @@ imported: true
 ---
 # FHM2D Extract CLI (`fhm2d-extract`)
 
-Standalone CLI for unpacking OB `.fhm2d` archives with **required** naming type
+Standalone CLI for unpacking VS2 `.fhm2d` archives with **required** naming type
 and explicit **folder** / **flat** disk layout. Mirrors the thin-bin + library
 CLI core pattern used by `exvs2-json`.
 
@@ -26,7 +26,7 @@ Cross-agent hub: `AGENTS.md` · Artifact rule:
 
 ## Agent policy (mandatory)
 
-1. **Prefer this CLI** for terminal / agent unpack of OB `.fhm2d`. Do not use
+1. **Prefer this CLI** for terminal / agent unpack of VS2 `.fhm2d`. Do not use
    legacy `fhm2d_extract_folder` unless the user asks (`legacy-cli-tools`).
 2. **Debug only** for normal work: `cargo build --bin fhm2d_extract` (no
    `--release` unless the user requests it).
