@@ -4,7 +4,7 @@ lang: "en"
 category: "params"
 tags: ["unit"]
 series: ["vs2"]
-source: "exvs-mod-project/docs/param-research/2026-09-20-unit-third-person-camera-owner.md"
+source: "EXVS2MODTOOLS/docs/param-research/2026-09-20-unit-third-person-camera-owner.md"
 imported: true
 ---
 # Which file owns a unit's third-person camera placement

@@ -4,7 +4,7 @@ lang: "en"
 category: "units"
 tags: ["unit"]
 series: ["vs2"]
-source: "exvs-mod-project/docs/unit-task-automata-process.md"
+source: "EXVS2MODTOOLS/docs/unit-task-automata-process.md"
 imported: true
 ---
 # UnitTaskAutomata Analysis - Process Log

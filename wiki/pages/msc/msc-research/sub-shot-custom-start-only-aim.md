@@ -4,7 +4,7 @@ lang: "zh"
 category: "msc"
 tags: []
 series: ["vs2"]
-source: "exvs-mod-project/docs/msc-research/sub-shot-custom-start-only-aim.md"
+source: "EXVS2MODTOOLS/docs/msc-research/sub-shot-custom-start-only-aim.md"
 imported: true
 ---
 # 自制副射：只在 start 对锁，shoot 起就停

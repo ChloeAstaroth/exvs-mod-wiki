@@ -4,7 +4,7 @@ lang: "en"
 category: "missions"
 tags: ["mission", "tool"]
 series: ["vs2"]
-source: "exvs-mod-project/docs/mission-node-editor.md"
+source: "EXVS2MODTOOLS/docs/mission-node-editor.md"
 imported: true
 ---
 # Mission Node Editor

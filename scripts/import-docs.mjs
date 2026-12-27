@@ -1,4 +1,4 @@
-// One-way importer: pulls the research docs of exvs-mod-project
+// One-way importer: pulls the research docs of EXVS2MODTOOLS
 // (docs/, CC BY-NC-SA 4.0) into wiki/pages/<category>/ with generated frontmatter,
 // rewritten links and bundled non-markdown assets.
 //
@@ -23,7 +23,7 @@ const PAGES_OUT = path.join(ROOT, 'wiki', 'pages')
 const ASSETS_OUT = path.join(ROOT, 'wiki', 'assets')
 // `source:` is a repository-relative path (no remote URL): the upstream author asked
 // not to be named on this wiki, so the GitHub owner handle must not be emitted anywhere.
-const SRC_PREFIX = 'exvs-mod-project/docs/'
+const SRC_PREFIX = 'EXVS2MODTOOLS/docs/'
 
 const EXCLUDE_DIRS = new Set(['agent-sessions', 'superpowers', '.git'])
 const EXCLUDE_NAME = /^(AGENTS|CLAUDE|GEMINI|INDEX)\.md$|^agent-index\.md$|^CONTEXT\.md$|^\./
@@ -207,14 +207,16 @@ function normalizeTerms(line) {
 
 // ------------------------------------------------- author scrub: no handle on this wiki
 // The upstream author asked not to be named here. The handle is stripped from prose,
-// inline code, URLs and repo paths; the project name "exvs-mod-project" stays.
+// inline code, URLs and repo paths; the project name "EXVS2MODTOOLS" stays.
 // Order matters: longer forms first, bare handle last.
 
 const AUTHOR_SCRUB = [
   // markdown links that point at the handle: keep the label, drop the link
   [/\[([^\]]*)\]\(https?:\/\/(?:github\.com|buymeacoffee\.com)\/kjjkjjzyayufqza[^)]*\)/gi, '$1'],
   [/\[([^\]]*)\]\(https?:\/\/buymeacoffee\.com\/kjjkjj[^)]*\)/gi, '$1'],
-  [/https?:\/\/github\.com\/kjjkjjzyayufqza\/exvs-mod-project(?:\/(?:releases|blob\/main\/docs)[^\s)`\]>]*)?/gi, 'exvs-mod-project'],
+  [/\bexvs-mod-project\b/gi, 'EXVS2MODTOOLS'],
+  [/\bEXVS Mod Project\b/g, 'EXVS2MODTOOLS'],
+  [/https?:\/\/github\.com\/kjjkjjzyayufqza\/exvs-mod-project(?:\/(?:releases|blob\/main\/docs)[^\s)`\]>]*)?/gi, 'EXVS2MODTOOLS'],
   [/https?:\/\/buymeacoffee\.com\/kjjkjj(?:\/[^\s)`\]>]*)?/gi, 'tip link omitted'],
   [/([A-Za-z]:\\Users\\)kjjkjj\b/gi, '$1<user>'],
   [/\bcom\.kjjkjjzyayufqza\.exvsmod\b/gi, 'com.exvsmod.app'],

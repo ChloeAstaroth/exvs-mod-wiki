@@ -4,7 +4,7 @@ lang: "en"
 category: "msc"
 tags: ["msc"]
 series: ["vs2"]
-source: "exvs-mod-project/docs/msc-research/units/2002001-hyaku-shiki/README.md"
+source: "EXVS2MODTOOLS/docs/msc-research/units/2002001-hyaku-shiki/README.md"
 imported: true
 ---
 # 2002001 Hyaku Shiki MSC 研究

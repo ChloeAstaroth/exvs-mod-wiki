@@ -4,7 +4,7 @@ lang: "en"
 category: "msc"
 tags: ["param", "tool"]
 series: ["vs2"]
-source: "exvs-mod-project/docs/msc-research/gyan-session-2026-07-11-handoff.md"
+source: "EXVS2MODTOOLS/docs/msc-research/gyan-session-2026-07-11-handoff.md"
 imported: true
 ---
 # Gyan / Param / Tooling Session Handoff (2026-07-11)

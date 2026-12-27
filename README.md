@@ -4,14 +4,14 @@
 Gundam Extreme Vs. modding knowledge library, bilingual (zh / en), built with VitePress.
 
 - 线上地址（规划）：<https://exvs2mod.online>
-- 上游知识来源：exvs-mod-project（docs，CC BY-NC-SA 4.0）与 [descatal/BoostStudio](https://github.com/descatal/BoostStudio)
+- 上游知识来源：EXVS2MODTOOLS（docs，CC BY-NC-SA 4.0）与 [descatal/BoostStudio](https://github.com/descatal/BoostStudio)
 - 覆盖范围：**FB / MBON / GVS / VS2**，整套 VS2 架构统一以 VS2 统称。
 
 ## 当前内容
 
 | 项目 | 数量 |
 | --- | --- |
-| 导入的研究文档 | 234 篇（来自 exvs-mod-project `docs/`） |
+| 导入的研究文档 | 234 篇（来自 EXVS2MODTOOLS `docs/`） |
 | 手写双语核心页 | 14 个页面 × 中英 |
 | 知识分类 | 12 个（入门 / 系列 / 文件格式 / MSC / 模型与动画 / 参数表 / 战斗数据 / 机体研究 / 关卡舞台 / 工具链 / 逆向笔记 / 研究存档） |
 | 标签 | 25 个受控标签，跨分类聚合 |
@@ -29,7 +29,7 @@ npm run preview     # 预览构建产物
 
 ```bash
 npm run assemble                                   # 只做 wiki/ -> .site/ 的双语装配
-npm run import -- --src "J:/WORK/EXVS/docs"        # 从 exvs-mod-project docs 重新导入（会覆盖 wiki/pages 与 wiki/assets）
+npm run import -- --src "J:/WORK/EXVS/docs"        # 从 EXVS2MODTOOLS docs 重新导入（会覆盖 wiki/pages 与 wiki/assets）
 npm run new -- --slug=msc/my-topic --category=msc --lang=zh --title="我的主题"
 ```
 

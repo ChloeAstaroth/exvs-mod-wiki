@@ -4,7 +4,7 @@ lang: "en"
 category: "archive"
 tags: []
 series: ["vs2"]
-source: "exvs-mod-project/docs/adr/0005-purge-game-dumps-from-git-keep-local.md"
+source: "EXVS2MODTOOLS/docs/adr/0005-purge-game-dumps-from-git-keep-local.md"
 imported: true
 ---
 # Purge game dumps from git history; keep the local working tree

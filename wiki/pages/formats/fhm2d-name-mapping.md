@@ -4,7 +4,7 @@ lang: "en"
 category: "formats"
 tags: ["fhm2d"]
 series: ["vs2"]
-source: "exvs-mod-project/docs/fhm2d-name-mapping.md"
+source: "EXVS2MODTOOLS/docs/fhm2d-name-mapping.md"
 imported: true
 ---
 # FHM2D name mapping

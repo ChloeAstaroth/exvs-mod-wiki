@@ -4,7 +4,7 @@ lang: "en"
 category: "units"
 tags: ["unit", "ida"]
 series: ["vs2"]
-source: "exvs-mod-project/docs/unit-task-automata-ida-analysis.md"
+source: "EXVS2MODTOOLS/docs/unit-task-automata-ida-analysis.md"
 imported: true
 ---
 # UnitTaskAutomata IDA Pro Decompilation Results

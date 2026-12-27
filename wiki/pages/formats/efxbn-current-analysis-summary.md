@@ -4,7 +4,7 @@ lang: "en"
 category: "formats"
 tags: ["efxbn"]
 series: ["vs2"]
-source: "exvs-mod-project/docs/efxbn-current-analysis-summary.md"
+source: "EXVS2MODTOOLS/docs/efxbn-current-analysis-summary.md"
 imported: true
 ---
 # EFXBN Current Analysis Pickup

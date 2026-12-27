@@ -13,7 +13,7 @@ LICENSE-DOCS.md). Site code is MIT-licensed (see LICENSE).
 Attribution — imported documentation
 ------------------------------------
 234 research documents under wiki/pages/ are imported from the docs/ directory
-of the EXVS Mod Project. The author asked not to be named on this wiki, so the
+of EXVS2MODTOOLS. The author asked not to be named on this wiki, so the
 handle is intentionally omitted and the project name is used for attribution.
 
 Each imported page keeps a `source:` frontmatter path pointing at the original

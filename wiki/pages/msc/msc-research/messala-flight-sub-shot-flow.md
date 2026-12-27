@@ -4,7 +4,7 @@ lang: "en"
 category: "msc"
 tags: []
 series: ["vs2"]
-source: "exvs-mod-project/docs/msc-research/messala-flight-sub-shot-flow.md"
+source: "EXVS2MODTOOLS/docs/msc-research/messala-flight-sub-shot-flow.md"
 imported: true
 ---
 # Messala 飞行模式副射：完整 `func_593` 流程

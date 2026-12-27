@@ -4,7 +4,7 @@ lang: "zh"
 category: "combat"
 tags: ["hitbox"]
 series: ["vs2"]
-source: "exvs-mod-project/docs/hitbox-research/README.md"
+source: "EXVS2MODTOOLS/docs/hitbox-research/README.md"
 imported: true
 ---
 # EXVS2 近战 Hitbox 系统研究

@@ -4,7 +4,7 @@ lang: "zh"
 category: "msc"
 tags: []
 series: ["vs2"]
-source: "exvs-mod-project/docs/msc-research/gyan-main-shot-no-auto-turn.md"
+source: "EXVS2MODTOOLS/docs/msc-research/gyan-main-shot-no-auto-turn.md"
 imported: true
 ---
 # Gyan 主射不自动转身（飞行普通射击）

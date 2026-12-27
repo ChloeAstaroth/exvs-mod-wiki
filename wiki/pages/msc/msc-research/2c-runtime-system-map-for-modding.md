@@ -4,7 +4,7 @@ lang: "zh"
 category: "msc"
 tags: []
 series: ["vs2"]
-source: "exvs-mod-project/docs/msc-research/2c-runtime-system-map-for-modding.md"
+source: "EXVS2MODTOOLS/docs/msc-research/2c-runtime-system-map-for-modding.md"
 imported: true
 ---
 # `2.c` 运行时系统地图：给逆向和模组开发看的整链路说明

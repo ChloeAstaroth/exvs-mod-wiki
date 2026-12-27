@@ -4,7 +4,7 @@ lang: "en"
 category: "reverse"
 tags: []
 series: ["vs2"]
-source: "exvs-mod-project/docs/ida-dumps/sub_140606BB0_GravityTargetOffset.md"
+source: "EXVS2MODTOOLS/docs/ida-dumps/sub_140606BB0_GravityTargetOffset.md"
 imported: true
 ---
 # sub_140606BB0 — GravityTargetOffset

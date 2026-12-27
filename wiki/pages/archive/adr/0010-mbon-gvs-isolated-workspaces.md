@@ -4,7 +4,7 @@ lang: "en"
 category: "archive"
 tags: []
 series: ["vs2", "mbon", "gvs"]
-source: "exvs-mod-project/docs/adr/0010-mbon-gvs-isolated-workspaces.md"
+source: "EXVS2MODTOOLS/docs/adr/0010-mbon-gvs-isolated-workspaces.md"
 imported: true
 ---
 # Isolated MBON and GVS workspaces beside VS2

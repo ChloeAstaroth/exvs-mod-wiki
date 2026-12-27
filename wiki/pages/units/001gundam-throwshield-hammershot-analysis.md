@@ -4,7 +4,7 @@ lang: "en"
 category: "units"
 tags: ["unit"]
 series: ["vs2"]
-source: "exvs-mod-project/docs/001gundam-throwshield-hammershot-analysis.md"
+source: "EXVS2MODTOOLS/docs/001gundam-throwshield-hammershot-analysis.md"
 imported: true
 ---
 # 001GUNDAM ThrowShield & HammerShot Weapon Analysis

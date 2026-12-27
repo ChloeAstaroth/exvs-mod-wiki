@@ -4,7 +4,7 @@ lang: "en"
 category: "params"
 tags: ["param"]
 series: ["vs2"]
-source: "exvs-mod-project/docs/param_field_analysis.md"
+source: "EXVS2MODTOOLS/docs/param_field_analysis.md"
 imported: true
 ---
 # Param Field Analysis (Auto-generated)

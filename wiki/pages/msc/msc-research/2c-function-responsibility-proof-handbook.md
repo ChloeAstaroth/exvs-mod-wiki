@@ -4,7 +4,7 @@ lang: "zh"
 category: "msc"
 tags: []
 series: ["vs2"]
-source: "exvs-mod-project/docs/msc-research/2c-function-responsibility-proof-handbook.md"
+source: "EXVS2MODTOOLS/docs/msc-research/2c-function-responsibility-proof-handbook.md"
 imported: true
 ---
 # 2.c 函数职责证明手册：从 `func_N` 读到模组可改点

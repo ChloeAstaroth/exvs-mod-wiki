@@ -19,7 +19,7 @@ order: 1
 
 ## 一条典型链路
 
-1. 用 exvs-mod-project 解包机体（或舞台）归档：见 [exvs2-json CLI](/tools/exvs2-json-cli) 与 [fhm2d-extract CLI](/tools/fhm2d-extract-cli)。
+1. 用 EXVS2MODTOOLS 解包机体（或舞台）归档：见 [exvs2-json CLI](/tools/exvs2-json-cli) 与 [fhm2d-extract CLI](/tools/fhm2d-extract-cli)。
 2. 在 MSC 工作区里编辑：`mscdec` 反编译 → 改类 C 源 → `msclang` 重编译。动手前先读 [MSC 二进制格式规格](/msc/msc-binary-format-spec) 和 [MSC 模组开发操作手册](/msc/msc-research/msc-modder-operating-manual)。
 3. 调用新 syscall 前查 [Syscall 处理器表](/msc/exvs-msc-syscall-handler-table)；要动的每个 hash 先在[被证伪登记](/msc/msc-research/msc-falsified-negatives-registry)里 grep 一遍。
 4. 回包并进游戏验证：静态阅读只有 E1，实机跑通才是 E3。见[证据分级与实机审计协议](/msc/msc-research/msc-evidence-grade-and-ingame-audit-protocol)。

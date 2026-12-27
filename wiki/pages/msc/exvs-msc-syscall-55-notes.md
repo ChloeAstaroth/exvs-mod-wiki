@@ -4,7 +4,7 @@ lang: "zh"
 category: "msc"
 tags: ["msc", "syscall"]
 series: ["fb"]
-source: "exvs-mod-project/docs/exvs-msc-syscall-55-notes.md"
+source: "EXVS2MODTOOLS/docs/exvs-msc-syscall-55-notes.md"
 imported: true
 ---
 # EXVS MSC Syscall 55 Investigation Notes

@@ -4,7 +4,7 @@ lang: "zh"
 category: "msc"
 tags: []
 series: ["vs2"]
-source: "exvs-mod-project/docs/msc-research/2c-source-proof-walkthrough-for-modders.md"
+source: "EXVS2MODTOOLS/docs/msc-research/2c-source-proof-walkthrough-for-modders.md"
 imported: true
 ---
 # 2.c 源码证据走读：从 `func_1` 证明到可改点

@@ -4,7 +4,7 @@ lang: "zh"
 category: "msc"
 tags: []
 series: ["vs2"]
-source: "exvs-mod-project/docs/msc-research/movement-bd-modding-workbook.md"
+source: "EXVS2MODTOOLS/docs/msc-research/movement-bd-modding-workbook.md"
 imported: true
 ---
 # BD / 移动 / `sys_46` 模组开发工作簿

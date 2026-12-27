@@ -4,7 +4,7 @@ lang: "zh"
 category: "missions"
 tags: ["mission"]
 series: ["vs2"]
-source: "exvs-mod-project/docs/mission-research/exvs2-ob-triad-mission-architecture.md"
+source: "EXVS2MODTOOLS/docs/mission-research/exvs2-ob-triad-mission-architecture.md"
 imported: true
 ---
 # VS2 街机（トライアドバトル / Triad Battle）Mission 架构全解

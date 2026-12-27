@@ -4,7 +4,7 @@ lang: "en"
 category: "msc"
 tags: []
 series: ["vs2"]
-source: "exvs-mod-project/docs/msc-research/vs-player-hud-cost-index-oob.md"
+source: "EXVS2MODTOOLS/docs/msc-research/vs-player-hud-cost-index-oob.md"
 imported: true
 ---
 # Vs Player HUD cost-table OOB (`sub_1407CE240`)

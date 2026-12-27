@@ -4,7 +4,7 @@ lang: "en"
 category: "msc"
 tags: ["msc", "unit", "porting"]
 series: ["vs2", "mbon", "fb"]
-source: "exvs-mod-project/docs/msc-research/cross-unit-msc-research-overview.md"
+source: "EXVS2MODTOOLS/docs/msc-research/cross-unit-msc-research-overview.md"
 imported: true
 ---
 # 跨机体 MSC 研究总览

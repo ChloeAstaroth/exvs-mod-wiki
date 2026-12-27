@@ -4,7 +4,7 @@ lang: "en"
 category: "msc"
 tags: ["unit"]
 series: ["vs2"]
-source: "exvs-mod-project/docs/msc-research/wing-zero-rebellion-victory-camera.md"
+source: "EXVS2MODTOOLS/docs/msc-research/wing-zero-rebellion-victory-camera.md"
 imported: true
 ---
 # Wing Zero Rebellion：胜利镜头（camera pack / 02winlose 表层）

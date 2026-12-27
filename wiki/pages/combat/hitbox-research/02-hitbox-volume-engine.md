@@ -4,7 +4,7 @@ lang: "zh"
 category: "combat"
 tags: ["hitbox"]
 series: ["vs2", "fb"]
-source: "exvs-mod-project/docs/hitbox-research/02-hitbox-volume-engine.md"
+source: "EXVS2MODTOOLS/docs/hitbox-research/02-hitbox-volume-engine.md"
 imported: true
 ---
 # EXVS2 Hitbox 体积计算 —— 引擎侧完整证明

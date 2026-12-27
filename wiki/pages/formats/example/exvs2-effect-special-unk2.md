@@ -4,7 +4,7 @@ lang: "zh"
 category: "formats"
 tags: ["efxbn"]
 series: ["vs2"]
-source: "exvs-mod-project/docs/example/exvs2-effect-special-unk2.md"
+source: "EXVS2MODTOOLS/docs/example/exvs2-effect-special-unk2.md"
 imported: true
 ---
 # EXVS2 Effect 特殊 unk2 处理规则

@@ -4,7 +4,7 @@ lang: "en"
 category: "formats"
 tags: ["fhm2d", "stage"]
 series: ["vs2", "mbon"]
-source: "exvs-mod-project/docs/example/stage_unk_reference.md"
+source: "EXVS2MODTOOLS/docs/example/stage_unk_reference.md"
 imported: true
 ---
 # EXVS2 MBON — SubFileStructure Complete Reference

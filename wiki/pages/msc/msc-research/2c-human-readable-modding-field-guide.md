@@ -4,7 +4,7 @@ lang: "zh"
 category: "msc"
 tags: ["msc"]
 series: ["vs2"]
-source: "exvs-mod-project/docs/msc-research/2c-human-readable-modding-field-guide.md"
+source: "EXVS2MODTOOLS/docs/msc-research/2c-human-readable-modding-field-guide.md"
 imported: true
 ---
 # 从 `2.c` 读到可改点：人类可读的 MSC 模组开发导览

@@ -19,7 +19,7 @@ order: 1
 
 ## Typical loop
 
-1. Unpack the unit (or stage) archive with exvs-mod-project — see [exvs2-json CLI](/en/tools/exvs2-json-cli) and [fhm2d-extract CLI](/en/tools/fhm2d-extract-cli).
+1. Unpack the unit (or stage) archive with EXVS2MODTOOLS — see [exvs2-json CLI](/en/tools/exvs2-json-cli) and [fhm2d-extract CLI](/en/tools/fhm2d-extract-cli).
 2. Edit in the MSC workspace: decompile with `mscdec`, change the C-like source, recompile with `msclang`. Read the [MSC binary format spec](/en/msc/msc-binary-format-spec) and the [modder operating manual](/en/msc/msc-research/msc-modder-operating-manual) first.
 3. Check the [syscall handler table](/en/msc/exvs-msc-syscall-handler-table) before calling anything new, and grep the [falsified registry](/en/msc/msc-research/msc-falsified-negatives-registry) for every hash you touch.
 4. Repack and verify in game — static reading is only E1, an in-game run is E3. See the [evidence protocol](/en/msc/msc-research/msc-evidence-grade-and-ingame-audit-protocol).
