@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.6 — 2026-12-26
+
+- **全站把工具名 `exvs-mod-project` / `EXVS Mod Project` 改为 `EXVS2MODTOOLS`**（246 个源文件、262 处）：手写页（VS2 典型链路、什么是 EXVS MOD、系列总览）、导入文档正文与 `source:` 路径、`LibraryGrid` / `PageFooter` 组件文案、README / NOTICE / LICENSE-DOCS。
+- `scripts/import-docs.mjs`：`SRC_PREFIX` 改为 `EXVS2MODTOOLS/docs/`，`TERM_RULES` 新增旧名 → `EXVS2MODTOOLS` 归一化（URL 匹配仍按上游原仓库名），重跑 `npm run import` 不会带回旧名。
+- 重新构建并部署 ESA Pages 生产环境（版本 `1798279777574631876`）。
+
 ## 0.1.5 — 2026-12-26
 
 - **VS2 系列页**（中 / 英）删除正文末尾「上游项目使用的参考镜像是 `vsac27_Release.exe`（VS2 v27）。」一句（连同线上旧版里的「旧称 XBoost / Over Boost（VS2 v27）」表述）；其余段落不动。
