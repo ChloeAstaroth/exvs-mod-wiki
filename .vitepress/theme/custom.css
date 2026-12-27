@@ -375,3 +375,49 @@ li.exvs-tags-item {
   border-radius: 4px;
   background: var(--vp-c-default-soft);
 }
+
+/* featured research-notes button on the library index */
+.exvs-feature-btn {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin: 4px 0 28px;
+  padding: 16px 20px;
+  border: 1px solid var(--vp-c-brand-1);
+  border-radius: 12px;
+  background: var(--vp-c-brand-soft);
+  color: var(--vp-c-text-1);
+  text-decoration: none;
+  transition: transform 0.2s, box-shadow 0.2s, background-color 0.2s;
+}
+.exvs-feature-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+  text-decoration: none;
+}
+.exvs-feature-btn-main {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.exvs-feature-btn-label {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--vp-c-brand-1);
+}
+.exvs-feature-btn-sub {
+  font-size: 13px;
+  color: var(--vp-c-text-2);
+}
+.exvs-feature-btn-arrow {
+  flex: none;
+  font-size: 22px;
+  line-height: 1;
+  color: var(--vp-c-brand-1);
+}
+@media (max-width: 640px) {
+  .exvs-feature-btn {
+    padding: 14px 16px;
+  }
+}
