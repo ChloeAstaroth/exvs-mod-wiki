@@ -2,6 +2,7 @@
 import Theme from 'vitepress/theme'
 import TranslationBanner from './components/TranslationBanner.vue'
 import PageFooter from './components/PageFooter.vue'
+import MusicPlayer from './components/MusicPlayer.vue'
 const { Layout } = Theme
 </script>
 
@@ -12,6 +13,9 @@ const { Layout } = Theme
     </template>
     <template #doc-footer-before>
       <PageFooter />
+    </template>
+    <template #nav-bar-content-after>
+      <MusicPlayer />
     </template>
   </Layout>
 </template>

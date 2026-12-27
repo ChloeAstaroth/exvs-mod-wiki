@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.9 — 2026-12-26
+
+- **导航栏右上角新增音乐播放器**（GitHub 图标右侧，`#nav-bar-content-after` 插槽，`MusicPlayer.vue`）：上一首 / 播放·暂停 / 下一首 / 音量滑条；默认音量 8%（很轻），音量记入 `localStorage`；播完自动切下一首；移动端（<768px）隐藏。
+- 曲目两首，放在 `wiki/public/music/`（构建复制到 `dist/music/`）：`departures-instrumental.mp3`（EGOIST — Departures 〜あなたにおくるアイの歌〜 Instrumental）、`tong-poo.mp3`（坂本龍一 — Tong Poo）。
+- 重新构建并部署 ESA Pages 生产环境（预览 token 至当日 19:40）。
+
 ## 0.1.8 — 2026-12-26
 
 - **下载页**（中 / 英）删除「本站提供」整节（离线文档包、社区 MOD 展示区、社区 MOD 登记表）与「自己构建本站」整节；只保留「上游工具」表与「本站不托管什么」。
