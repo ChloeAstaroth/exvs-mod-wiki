@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.7 — 2026-12-26
+
+- **下载页「上游工具」表**（中 / 英）新增第一行 **EXVS2modtools**（VS2 及更早版本的研究用编辑器：MSC 反编译 / 重编译、二进制格式、模型、动作、打包 / 重打包，内置 `mscdec`、`msclang`、`exvs2-json`、`fhm2d-extract`）；获取方式暂写「GitHub Releases（链接待补充）」，待提供仓库地址后补链接。
+- 重新构建并部署 ESA Pages 生产环境（预览 token 至当日 19:22）。
+
 ## 0.1.6 — 2026-12-26
 
 - **全站把工具名 `exvs-mod-project` / `EXVS Mod Project` 改为 `EXVS2MODTOOLS`**（246 个源文件、262 处）：手写页（VS2 典型链路、什么是 EXVS MOD、系列总览）、导入文档正文与 `source:` 路径、`LibraryGrid` / `PageFooter` 组件文案、README / NOTICE / LICENSE-DOCS。
