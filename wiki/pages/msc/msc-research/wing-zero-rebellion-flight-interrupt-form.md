@@ -4,7 +4,7 @@ lang: "zh"
 category: "msc"
 tags: ["unit"]
 series: ["vs2"]
-source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/msc-research/wing-zero-rebellion-flight-interrupt-form.md"
+source: "exvs-mod-project/docs/msc-research/wing-zero-rebellion-flight-interrupt-form.md"
 imported: true
 ---
 # Wing Zero Rebellion：飞行打断后「动作不是飞、操作还是飞」

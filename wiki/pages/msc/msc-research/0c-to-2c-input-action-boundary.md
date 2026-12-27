@@ -4,7 +4,7 @@ lang: "zh"
 category: "msc"
 tags: ["input"]
 series: ["vs2", "fb"]
-source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/msc-research/0c-to-2c-input-action-boundary.md"
+source: "exvs-mod-project/docs/msc-research/0c-to-2c-input-action-boundary.md"
 imported: true
 ---
 # 0.c 到 2.c：输入、action hash、BD / step 边界怎么串起来

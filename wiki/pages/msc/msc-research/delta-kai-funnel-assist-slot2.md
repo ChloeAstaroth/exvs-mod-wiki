@@ -4,7 +4,7 @@ lang: "zh"
 category: "msc"
 tags: ["striker"]
 series: ["vs2"]
-source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/msc-research/delta-kai-funnel-assist-slot2.md"
+source: "exvs-mod-project/docs/msc-research/delta-kai-funnel-assist-slot2.md"
 imported: true
 ---
 # Delta Kai 浮游炮 / 援护 slot 2 调用链研究
@@ -430,9 +430,9 @@ resource label，那么单改 `2.c` 不能把 native 身份变成 `026gnbelt_003
 候选参数文件：
 
 ```text
-C:\Users\kjjkjj\AppData\Local\Temp\delta_kai_param_label_candidate\characterparam.bin
-C:\Users\kjjkjj\AppData\Local\Temp\delta_kai_param_label_candidate\armsparam.bin
-C:\Users\kjjkjj\AppData\Local\Temp\delta_kai_param_label_candidate\report.json
+C:\Users\<user>\AppData\Local\Temp\delta_kai_param_label_candidate\characterparam.bin
+C:\Users\<user>\AppData\Local\Temp\delta_kai_param_label_candidate\armsparam.bin
+C:\Users\<user>\AppData\Local\Temp\delta_kai_param_label_candidate\report.json
 ```
 
 这个候选没有改 entry id、ammo、reload、slot 绑定，只改 kind-7 label 指针，

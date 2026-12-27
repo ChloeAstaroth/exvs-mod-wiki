@@ -4,7 +4,7 @@ lang: "en"
 category: "msc"
 tags: ["msc", "syscall", "striker"]
 series: ["vs2"]
-source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/msc-research/sys51-striker-action-index.md"
+source: "exvs-mod-project/docs/msc-research/sys51-striker-action-index.md"
 imported: true
 ---
 # Independent striker MSC internals and `sys_51` action index

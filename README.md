@@ -4,8 +4,8 @@
 Gundam Extreme Vs. modding knowledge library, bilingual (zh / en), built with VitePress.
 
 - 线上地址（规划）：<https://exvs2mod.online>
-- 上游知识来源：[kjjkjjzyayufqza/exvs-mod-project](https://github.com/kjjkjjzyayufqza/exvs-mod-project)（docs，CC BY-NC-SA 4.0）与 [descatal/BoostStudio](https://github.com/descatal/BoostStudio)
-- 覆盖范围：**Over Boost 及更早修订**（FB / MBON / GVS / VS2，含 XB / OB）。XB、OB 与 VS2 同架构，统一写在 VS2 之下。
+- 上游知识来源：exvs-mod-project（docs，CC BY-NC-SA 4.0）与 [descatal/BoostStudio](https://github.com/descatal/BoostStudio)
+- 覆盖范围：**FB / MBON / GVS / VS2**，整套 VS2 架构统一以 VS2 统称。
 
 ## 当前内容
 

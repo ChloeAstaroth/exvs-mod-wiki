@@ -4,7 +4,7 @@ lang: "zh"
 category: "msc"
 tags: ["msc"]
 series: ["vs2"]
-source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/msc-research/modder-worked-traces.md"
+source: "exvs-mod-project/docs/msc-research/modder-worked-traces.md"
 imported: true
 ---
 # MSC 模组开发 worked traces：从目标到 patch 点

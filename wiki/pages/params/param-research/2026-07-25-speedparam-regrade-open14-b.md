@@ -4,7 +4,7 @@ lang: "en"
 category: "params"
 tags: ["param"]
 series: ["vs2"]
-source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/param-research/2026-07-25-speedparam-regrade-open14-b.md"
+source: "exvs-mod-project/docs/param-research/2026-07-25-speedparam-regrade-open14-b.md"
 imported: true
 ---
 # speedparam re-grade of the OPEN fields — shard B

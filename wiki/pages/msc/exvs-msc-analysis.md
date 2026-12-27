@@ -4,7 +4,7 @@ lang: "zh"
 category: "msc"
 tags: ["msc"]
 series: ["vs2"]
-source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/exvs-msc-analysis.md"
+source: "exvs-mod-project/docs/exvs-msc-analysis.md"
 imported: true
 ---
 # EXVS MSC Architecture Overview

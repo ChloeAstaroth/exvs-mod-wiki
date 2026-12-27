@@ -4,7 +4,7 @@ lang: "en"
 category: "formats"
 tags: ["fhm2d", "stage"]
 series: ["vs2"]
-source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/example/stage_structure_diff.md"
+source: "exvs-mod-project/docs/example/stage_structure_diff.md"
 imported: true
 ---
 # Origin vs Rebuild Structure Comparison

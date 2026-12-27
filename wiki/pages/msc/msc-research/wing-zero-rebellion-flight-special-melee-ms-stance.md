@@ -4,7 +4,7 @@ lang: "zh"
 category: "msc"
 tags: ["unit"]
 series: ["vs2"]
-source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/msc-research/wing-zero-rebellion-flight-special-melee-ms-stance.md"
+source: "exvs-mod-project/docs/msc-research/wing-zero-rebellion-flight-special-melee-ms-stance.md"
 imported: true
 ---
 # Rebellion：飞行特格落地要恢复进鸟前的枪/刀

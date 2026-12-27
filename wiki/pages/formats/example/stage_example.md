@@ -4,7 +4,7 @@ lang: "en"
 category: "formats"
 tags: ["fhm2d", "stage"]
 series: ["vs2"]
-source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/example/stage_example.md"
+source: "exvs-mod-project/docs/example/stage_example.md"
 imported: true
 ---
 # 0x16F73C97.fhm2d Folder Structure Tree

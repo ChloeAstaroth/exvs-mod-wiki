@@ -4,7 +4,7 @@ lang: "zh"
 category: "msc"
 tags: ["input", "unit"]
 series: ["vs2", "fb"]
-source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/msc-research/wing-zero-rebellion-bird-form-0c-input-map.md"
+source: "exvs-mod-project/docs/msc-research/wing-zero-rebellion-bird-form-0c-input-map.md"
 imported: true
 ---
 # Wing Zero Rebellion：鸟形态输入映射（0.c only，对照 TV Zero）

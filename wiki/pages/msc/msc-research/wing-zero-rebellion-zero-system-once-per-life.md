@@ -4,7 +4,7 @@ lang: "zh"
 category: "msc"
 tags: ["unit"]
 series: ["vs2"]
-source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/msc-research/wing-zero-rebellion-zero-system-once-per-life.md"
+source: "exvs-mod-project/docs/msc-research/wing-zero-rebellion-zero-system-once-per-life.md"
 imported: true
 ---
 # Rebellion 零式系统：一命一次

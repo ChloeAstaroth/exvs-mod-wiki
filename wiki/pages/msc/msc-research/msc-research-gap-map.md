@@ -4,7 +4,7 @@ lang: "zh"
 category: "msc"
 tags: ["msc"]
 series: ["vs2"]
-source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/msc-research/msc-research-gap-map.md"
+source: "exvs-mod-project/docs/msc-research/msc-research-gap-map.md"
 imported: true
 ---
 # MSC research 覆盖度与下一步缺口

@@ -4,7 +4,7 @@ lang: "en"
 category: "models"
 tags: ["render", "ida"]
 series: ["vs2"]
-source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/exvs2-runtime-model-culling-hook-targets.md"
+source: "exvs-mod-project/docs/exvs2-runtime-model-culling-hook-targets.md"
 imported: true
 ---
 # EXVS2 Runtime Model Culling — Hook Targets

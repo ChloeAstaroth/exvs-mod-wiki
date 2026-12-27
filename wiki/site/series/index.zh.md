@@ -19,5 +19,5 @@ order: 0
 ## 各代之间的关系
 
 - **全库统一用 VS2 统称。** 同一套 0c / 1c / 2c MSC 分层、同一个 SSBH 容器家族、同一套 param 布局，本库一律写成 **VS2**，不再按修订分家。参考镜像为 `vsac27_Release.exe`（VS2 v27）；晚于 VS2 且仍在运营的版本不在范围内。
-- **MBON 与 GVS** 是复用 VS2 工作流的 PS4 作品，格式发现有两个来源：MBON 来自 descatal 的 BoostStudio，GVS 由 kjjkjjzyayufqza 在 VS2 研究基础上完成。详见 [MBON / GVS 工作流](/series/mbon-gvs/README)。
+- **MBON 与 GVS** 是复用 VS2 工作流的 PS4 作品，格式发现有两个来源：MBON 来自 descatal 的 BoostStudio，GVS 在 VS2 研究基础上完成。详见 [MBON / GVS 工作流](/series/mbon-gvs/README)。
 - **FB** 是上一世代（PS3），容器自成一套；BoostStudio 目前优先支持 FB 格式，因此那一行以它为实现参考。

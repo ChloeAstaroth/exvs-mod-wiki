@@ -4,7 +4,7 @@ lang: "zh"
 category: "msc"
 tags: ["porting"]
 series: ["vs2"]
-source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/msc-research/transient-csa-to-delta-kai-port-analysis.md"
+source: "exvs-mod-project/docs/msc-research/transient-csa-to-delta-kai-port-analysis.md"
 imported: true
 ---
 # 瞬变高达 CSA 机制与德尔塔改移植前分析

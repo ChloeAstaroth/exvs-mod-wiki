@@ -4,7 +4,7 @@ lang: "zh"
 category: "msc"
 tags: ["msc", "param"]
 series: ["vs2"]
-source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/msc-research/README.md"
+source: "exvs-mod-project/docs/msc-research/README.md"
 imported: true
 ---
 # MSC Research 入口：以真实 `.c` 与 raw Param 为证据

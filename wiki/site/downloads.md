@@ -11,7 +11,6 @@ order: 10
 
 | Tool | What it is | Where to get it |
 | --- | --- | --- |
-| [exvs-mod-project](https://github.com/kjjkjjzyayufqza/exvs-mod-project) | Research editor for VS2 and earlier: MSC decompile / recompile, binary formats, models, motion, pack / repack. Ships `mscdec`, `msclang`, `exvs2-json`, `fhm2d-extract` | [GitHub Releases](https://github.com/kjjkjjzyayufqza/exvs-mod-project/releases) |
 | [BoostStudio](https://github.com/descatal/BoostStudio) | descatal's EXVS modding toolbox (.NET 8), prioritising FB formats | [Console build](https://nightly.link/descatal/BoostStudio/workflows/cicd/main/BoostStudio.Console-win-x64.zip) · [Web build](https://nightly.link/descatal/BoostStudio/workflows/cicd/main/BoostStudio.Web-win-x64.zip) |
 | [Blender](https://www.blender.org/) | Model / motion FBX round trips | blender.org |
 

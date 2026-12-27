@@ -4,7 +4,7 @@ lang: "en"
 category: "formats"
 tags: ["havok"]
 series: ["vs2"]
-source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/havok_compressed_mesh_encode.md"
+source: "exvs-mod-project/docs/havok_compressed_mesh_encode.md"
 imported: true
 ---
 # hknpCompressedMeshShape Encode Reference

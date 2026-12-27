@@ -4,7 +4,7 @@ lang: "en"
 category: "params"
 tags: ["param"]
 series: ["vs2"]
-source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/characterparam-burst-multiplier-audit.md"
+source: "exvs-mod-project/docs/characterparam-burst-multiplier-audit.md"
 imported: true
 ---
 # characterparam damage-multiplier audit

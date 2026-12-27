@@ -4,7 +4,7 @@ lang: "en"
 category: "msc"
 tags: ["tool", "ida"]
 series: ["vs2"]
-source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/exvs-native-truth-mapping-workflow.md"
+source: "exvs-mod-project/docs/exvs-native-truth-mapping-workflow.md"
 imported: true
 ---
 # EXVS Native-Truth Mapping Workflow

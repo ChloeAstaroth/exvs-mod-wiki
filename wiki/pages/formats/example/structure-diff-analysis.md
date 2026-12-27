@@ -4,7 +4,7 @@ lang: "zh"
 category: "formats"
 tags: ["fhm2d"]
 series: ["vs2"]
-source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/example/structure-diff-analysis.md"
+source: "exvs-mod-project/docs/example/structure-diff-analysis.md"
 imported: true
 ---
 # 0x16F73C97 Structure 对比分析

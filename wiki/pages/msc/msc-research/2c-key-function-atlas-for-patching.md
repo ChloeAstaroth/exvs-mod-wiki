@@ -4,7 +4,7 @@ lang: "en"
 category: "msc"
 tags: []
 series: ["vs2"]
-source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/msc-research/2c-key-function-atlas-for-patching.md"
+source: "exvs-mod-project/docs/msc-research/2c-key-function-atlas-for-patching.md"
 imported: true
 ---
 # 2.c 关键函数职责表：给模组 patch 用的工作名

@@ -4,7 +4,7 @@ lang: "en"
 category: "msc"
 tags: ["input"]
 series: ["vs2"]
-source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/command_mapping.md"
+source: "exvs-mod-project/docs/command_mapping.md"
 imported: true
 ---
 # EXVS2 Command Hash Mapping

@@ -4,7 +4,7 @@ lang: "zh"
 category: "msc"
 tags: []
 series: ["vs2"]
-source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/msc-research/gyan-back-melee-movement.md"
+source: "exvs-mod-project/docs/msc-research/gyan-back-melee-movement.md"
 imported: true
 ---
 # Gyan 后格斗位移实现（`ACTION_B_MELEE_DIR_4`）

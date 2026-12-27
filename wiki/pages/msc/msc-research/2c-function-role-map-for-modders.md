@@ -4,7 +4,7 @@ lang: "zh"
 category: "msc"
 tags: []
 series: ["vs2"]
-source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/msc-research/2c-function-role-map-for-modders.md"
+source: "exvs-mod-project/docs/msc-research/2c-function-role-map-for-modders.md"
 imported: true
 ---
 # 2.c 函数角色地图：把 `func_N` 翻成人话

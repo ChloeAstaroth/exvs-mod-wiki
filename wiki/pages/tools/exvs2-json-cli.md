@@ -4,7 +4,7 @@ lang: "en"
 category: "tools"
 tags: ["tool"]
 series: ["vs2"]
-source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/exvs2-json-cli.md"
+source: "exvs-mod-project/docs/exvs2-json-cli.md"
 imported: true
 ---
 # EXVS2 JSON CLI (`exvs2-json`)

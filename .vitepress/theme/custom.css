@@ -347,3 +347,31 @@ li.exvs-tags-item {
 .wide .VPDoc {
   padding-bottom: 96px;
 }
+
+/* original-source path shown as plain text (no upstream link) */
+.exvs-source-path {
+  display: inline-block;
+  max-width: 340px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  vertical-align: bottom;
+  font-size: 0.85em;
+  padding: 0 4px;
+  border-radius: 4px;
+  background: var(--vp-c-default-soft);
+}
+
+/* original-source path shown as plain text (no upstream link) */
+.exvs-source-path {
+  display: inline-block;
+  max-width: 340px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  vertical-align: bottom;
+  font-size: 0.85em;
+  padding: 0 4px;
+  border-radius: 4px;
+  background: var(--vp-c-default-soft);
+}

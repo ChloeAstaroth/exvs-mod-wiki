@@ -4,7 +4,7 @@ lang: "en"
 category: "archive"
 tags: []
 series: ["vs2"]
-source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/adr/0003-source-available-shield-and-cc-docs.md"
+source: "exvs-mod-project/docs/adr/0003-source-available-shield-and-cc-docs.md"
 imported: true
 ---
 # Source-available code under PolyForm Shield; docs under CC BY-NC-SA
