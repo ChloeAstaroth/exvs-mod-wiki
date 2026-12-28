@@ -7,7 +7,7 @@ order: 1
 
 # VS2 — Extreme Vs. 2
 
-**VS2** is the main target of this library, and the umbrella name used here for the whole architecture: every revision that shares the 0c/1c/2c layering, the SSBH container family and the param layout is documented on this page. The reference image used by the upstream project is `vsac27_Release.exe` (VS2 v27).
+**VS2** is the main target of this library, and the umbrella name used here for the whole architecture: every revision that shares the 0c/1c/2c layering, the SSBH container family and the param layout is documented on this page.
 
 ## Architecture at a glance
 
