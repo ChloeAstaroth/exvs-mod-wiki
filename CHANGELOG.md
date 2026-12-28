@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.2.2 — 2026-12-26（本地，未上传）
+
+- **修复免责声明弹窗始终不显示**：VitePress 默认 `Layout` 只渲染具名插槽，没有默认 `<slot />`；原先 `<DisclaimerModal />` 写在 `<Layout>` 的默认子节点里被静默丢弃（0.2.0 线上版本同样未生效）。现改挂 `#layout-top` 插槽，组件内 Teleport 到 body 的行为不变。
+- 重新构建并用无头浏览器实测：DOM 中出现 `exvs-disclaimer-mask`、「免责声明」标题与「我已阅读并同意」按钮；音乐播放器、研究记录按钮均正常。
+- 采用 `cleanUrls: false`，按钮等无后缀链接由 VitePress 前端路由自动补 `.html`，站内点击不受影响。
+- 按要求**暂不部署 ESA Pages**；线上仍是 0.2.0，弹窗修复需后续部署才生效。
+
 ## 0.2.1 — 2026-12-26（本地，未上传）
 
 - **知识库总览页新增按钮「神采飞扬的研究记录」**（`LibraryGrid.vue` + `custom.css`）：中英文页分别指向 `/research-notes`、`/en/research-notes`。
