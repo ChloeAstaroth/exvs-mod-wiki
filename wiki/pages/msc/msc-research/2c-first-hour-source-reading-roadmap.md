@@ -425,7 +425,7 @@ func_967
 
 ## 9. BD、step、boost 和移动怎么分层
 
-OverBoost wiki 的玩家侧语义：
+VS2 wiki 的玩家侧语义：
 
 - BD：跳键二连，高速移动，能取消多数射击 / 格斗，会消耗 boost。
 - step：同方向摇杆二连，用来切诱导和枪口修正。
@@ -655,8 +655,8 @@ native / resource / 实机测试负责最终证明。
 - 当前样本：`E:\XB\解包\com\file\0xBDBE6FEA\2.c`
 - 当前源码：`E:\XB\解包\com\file\0xBDBE6FEA\2.c`
 - Notion MSC 页：`https://app.notion.com/p/1601ebad394d8027a042df115e61b6dd`
-- OverBoost wiki 系统页：`https://w.atwiki.jp/exvs2ob/pages/593.html`
-- OverBoost wiki 初心者指南 / BR ズンダ：`https://w.atwiki.jp/exvs2ob/pages/560.html`
+- VS2 wiki 系统页：`https://w.atwiki.jp/exvs2ob/pages/593.html`
+- VS2 wiki 初心者指南 / BR ズンダ：`https://w.atwiki.jp/exvs2ob/pages/560.html`
 - [2.c 逐帧生命周期：从玩家动作到 MSC 输出](/msc/msc-research/2c-frame-lifecycle-human-trace)
 - [2.c 函数角色地图：把 `func_N` 翻成人话](/msc/msc-research/2c-function-role-map-for-modders)
 - `sys_46` 脚本侧参数地图：动作内移动怎么读、怎么改

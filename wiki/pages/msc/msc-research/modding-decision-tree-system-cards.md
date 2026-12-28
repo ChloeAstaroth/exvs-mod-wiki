@@ -222,7 +222,7 @@ func_966 / func_967
 
 ### 3.6 BD / 移动链路
 
-OverBoost wiki 对玩家侧语义的描述是：BD 是跳键二连，可以取消大多数射击 / 格斗并消耗 boost；step 是同方向 lever 二连，用来切 tracking / gun correction；boost 空会 overheat，落地硬直变长。脚本里不要期待看到“press jump twice”这种原始输入，因为 `2.c` 已经在更下游。
+VS2 wiki 对玩家侧语义的描述是：BD 是跳键二连，可以取消大多数射击 / 格斗并消耗 boost；step 是同方向 lever 二连，用来切 tracking / gun correction；boost 空会 overheat，落地硬直变长。脚本里不要期待看到“press jump twice”这种原始输入，因为 `2.c` 已经在更下游。
 
 ```text
 func_4 每帧
@@ -333,9 +333,9 @@ motion / weapon / camera hash
 ## 6. 来源
 
 - Notion MSC 页：`https://app.notion.com/p/1601ebad394d8027a042df115e61b6dd`
-- OverBoost wiki 系统页：`https://w.atwiki.jp/exvs2ob/pages/593.html`
-- OverBoost wiki 初心者指南：`https://w.atwiki.jp/exvs2ob/pages/559.html`
-- OverBoost wiki 用语集：`https://w.atwiki.jp/exvs2ob/pages/82.html`
+- VS2 wiki 系统页：`https://w.atwiki.jp/exvs2ob/pages/593.html`
+- VS2 wiki 初心者指南：`https://w.atwiki.jp/exvs2ob/pages/559.html`
+- VS2 wiki 用语集：`https://w.atwiki.jp/exvs2ob/pages/82.html`
 - 当前样本：`E:\XB\解包\com\file\0xBDBE6FEA\2.c`
 
 ## 7. 相关页

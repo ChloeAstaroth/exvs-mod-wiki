@@ -29,7 +29,7 @@ imported: true
 `Param=1431741739 / 0x5556A52B`、`Msc=78487347 / 0x04AD9F33`；它不是动作语义层。
 
 历史 `0xBDBE6FEA` 目录当前含 2026-06-19 Delta Kai AI patch，且当前源库没有对应 FHM2D。
-它只可作为旧研究上下文或 semantic reference，不能作为本机 OB v27 官方证据。
+它只可作为旧研究上下文或 semantic reference，不能作为本机 VS2 v27 官方证据。
 
 ## Source Map
 
@@ -257,7 +257,7 @@ Delta Plus 的单位差异主要落在 `func_143` 的普通/变形双分支、`2
 2. `1.c` 是空 glue，不承载单位状态机。
 3. `global143` 在 Delta Plus 中是 WR shell/loadout state，而不是 Unicorn 那种两套普通 selector 主形态轴。
 4. `speedparam` 的 `0x0577EF6D` 是觉醒技后续临时速度行；普通变形飞行默认仍回到 `0xC2B19D12`。
-5. `0xBDBE6FEA` 不再作为本机官方样本证据；Delta Plus 当前 OB v27 证据必须使用 `0x04AD9F33 + 0x5556A52B`。
+5. `0xBDBE6FEA` 不再作为本机官方样本证据；Delta Plus 当前 VS2 v27 证据必须使用 `0x04AD9F33 + 0x5556A52B`。
 
 ## 后续研究
 

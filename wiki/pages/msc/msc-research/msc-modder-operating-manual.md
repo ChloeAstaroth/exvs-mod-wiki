@@ -560,9 +560,9 @@ cancel 恢复
 ## 9. 来源
 
 - Notion MSC 页：`https://app.notion.com/p/1601ebad394d8027a042df115e61b6dd`
-- OverBoost wiki システム：`https://w.atwiki.jp/exvs2ob/pages/593.html`
-- OverBoost wiki テクニック：`https://w.atwiki.jp/exvs2ob/pages/683.html`
-- OverBoost wiki 初心者指南：`https://w.atwiki.jp/exvs2ob/pages/559.html`
+- VS2 wiki システム：`https://w.atwiki.jp/exvs2ob/pages/593.html`
+- VS2 wiki テクニック：`https://w.atwiki.jp/exvs2ob/pages/683.html`
+- VS2 wiki 初心者指南：`https://w.atwiki.jp/exvs2ob/pages/559.html`
 - [MSC 模组开发 worked traces：从目标到 patch 点](/msc/msc-research/modder-worked-traces)
 - [MSC 逆向模组开发总览：从玩家动作追到 `2.c` 可改点](/msc/msc-research/modder-human-flow-overview)
 - 跨样本工作名原则：`func_N` 只当当前样本坐标，最终回到 `.c` evidence shape。

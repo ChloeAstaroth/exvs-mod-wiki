@@ -28,10 +28,10 @@ EXVS modding means editing the data of *Mobile Suit Gundam Extreme Vs.* games so
 
 ## Which games are covered
 
-FB, MBON, GVS and VS2. **XB, OB and VS2 share one architecture** (the same 0c/1c/2c script layering and SSBH container family), so they are documented together under [VS2](/en/series/vs2). Platform, format and tooling differences between generations are compared in [Series overview](/en/series/).
+FB, MBON, GVS and VS2. Everything that shares the **VS2 architecture** (the same 0c/1c/2c script layering and SSBH container family) is documented together under [VS2](/en/series/vs2). Platform, format and tooling differences between generations are compared in [Series overview](/en/series/).
 
 ::: warning Scope
-This library covers **Over Boost and earlier revisions only** (FB / MBON / GVS / VS2, including XB and OB). Any revision later than OB that is still operated as a live service is out of scope: we do not publish or accept its offsets, addresses or modification methods. This matches the upstream `ACCEPTABLE_USE.md` of exvs-mod-project.
+This library covers **VS2 and earlier revisions only** (FB / MBON / GVS / VS2). Any revision later than VS2 that is still operated as a live service is out of scope: we do not publish or accept its offsets, addresses or modification methods. This matches the upstream `ACCEPTABLE_USE.md` of exvs-mod-project.
 :::
 
 ## Unofficial fan resource

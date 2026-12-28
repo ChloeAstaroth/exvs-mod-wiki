@@ -51,7 +51,7 @@ resource / native / 实机测试负责最终验证。
 
 ## 2. 玩家语义到脚本语义
 
-OverBoost wiki 的系统语义需要先翻译成脚本问题。
+VS2 wiki 的系统语义需要先翻译成脚本问题。
 
 | 玩家语义 | wiki 层含义 | `2.c` 里怎么追 |
 |---|---|---|
@@ -596,10 +596,10 @@ func_940_is_side_move_forever
 ## 17. 资料来源
 
 - Notion MSC 页：`https://app.notion.com/p/1601ebad394d8027a042df115e61b6dd`
-- OverBoost wiki システム：`https://w.atwiki.jp/exvs2ob/pages/593.html`
-- OverBoost wiki テクニック：`https://w.atwiki.jp/exvs2ob/pages/683.html`
-- OverBoost wiki 初心者指南 / BR ズンダ：`https://w.atwiki.jp/exvs2ob/pages/560.html`
-- OverBoost wiki 用语集：`https://w.atwiki.jp/exvs2ob/pages/82.html`
+- VS2 wiki システム：`https://w.atwiki.jp/exvs2ob/pages/593.html`
+- VS2 wiki テクニック：`https://w.atwiki.jp/exvs2ob/pages/683.html`
+- VS2 wiki 初心者指南 / BR ズンダ：`https://w.atwiki.jp/exvs2ob/pages/560.html`
+- VS2 wiki 用语集：`https://w.atwiki.jp/exvs2ob/pages/82.html`
 - 跨样本工作名原则：`func_N` 只当当前样本坐标，最终回到 `.c` evidence shape。
 - [BD / 移动 / `sys_46` 模组开发工作簿](/msc/msc-research/movement-bd-modding-workbook)
 - [`func_11` / `0xc000*` boost gate 状态槽地图](/msc/msc-research/func11-c000-boost-gate-map)

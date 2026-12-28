@@ -1,5 +1,5 @@
 ---
-title: "Name Infinite Boost in full in legal text; keep agents on later-than-OB"
+title: "Name Infinite Boost in full in legal text; keep agents on later-than-VS2"
 lang: "en"
 category: "archive"
 tags: []
@@ -7,7 +7,7 @@ series: ["vs2"]
 source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/adr/0004-legal-name-infinite-boost-agent-anonymity.md"
 imported: true
 ---
-# Name Infinite Boost in full in legal text; keep agents on later-than-OB
+# Name Infinite Boost in full in legal text; keep agents on later-than-VS2
 
 Status: accepted (2026-09-01)
 
@@ -16,7 +16,7 @@ Human-facing AcceptableUse and README name the live arcade title in full —
 Suit Gundam EXTREME VS.2 INFINITE BOOST — with IB, EXVS2IB, and イニブ only
 as aliases. The ban is “any LaterThanObRevision still operated as a live
 arcade or online service,” not a single abbreviation. Agent rules and
-research evidence keep the existing “later than OB” wording and do not treat
+research evidence keep the existing “later than VS2” wording and do not treat
 InfiniteBoost as a study target.
 
 ## Considered options

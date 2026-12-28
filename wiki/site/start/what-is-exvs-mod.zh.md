@@ -28,10 +28,10 @@ EXVS MOD 指修改《机动战士高达 EXTREME VS.》系列游戏的数据，�
 
 ## 本库覆盖哪些作品
 
-FB、MBON、GVS、VS2。其中 **XB、OB 与 VS2 是同一套架构**（同一套 0c/1c/2c 脚本分层与 SSBH 容器），所以本库统一写进 [VS2](/series/vs2)，不再单开页面；各代平台、格式与工具的差异见 [系列总览与对照](/series/)。
+FB、MBON、GVS、VS2。凡是共用 **VS2 架构**（同一套 0c/1c/2c 脚本分层与 SSBH 容器）的内容，统一写进 [VS2](/series/vs2)，不再按修订分家；各代平台、格式与工具的差异见 [系列总览与对照](/series/)。
 
 ::: warning 范围声明
-本库**只覆盖 Over Boost 及更早的修订**（FB / MBON / GVS / VS2 及 XB / OB）。晚于 OB、仍在运营的版本不在覆盖范围内，本库不提供、也不接受针对它的地址、偏移或修改方法。这与上游 exvs-mod-project 的 `ACCEPTABLE_USE.md` 一致。
+本库**只覆盖 VS2 及更早的修订**（FB / MBON / GVS / VS2）。晚于 VS2、仍在运营的版本不在覆盖范围内，本库不提供、也不接受针对它的地址、偏移或修改方法。这与上游 exvs-mod-project 的 `ACCEPTABLE_USE.md` 一致。
 :::
 
 ## 非官方声明

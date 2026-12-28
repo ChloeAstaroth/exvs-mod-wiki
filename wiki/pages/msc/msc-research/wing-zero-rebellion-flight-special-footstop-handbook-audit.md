@@ -120,7 +120,7 @@ This candidate is not E3 until the next in-game run.
 
 ## Native / script 足止 that actually matches this analog
 
-From the atlas + OB `sys_46` handler:
+From the atlas + VS2 `sys_46` handler:
 
 | Call | Layer | Role |
 |------|-------|------|

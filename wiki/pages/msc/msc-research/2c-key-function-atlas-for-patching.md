@@ -257,6 +257,6 @@ shell：找到进入点以后必须找恢复点。
 - [2.c 函数角色地图：把 `func_N` 翻成人话](/msc/msc-research/2c-function-role-map-for-modders)
 - [MSC 模组开发 worked traces：从目标到 patch 点](/msc/msc-research/modder-worked-traces)
 - Notion MSC 页：`https://app.notion.com/p/1601ebad394d8027a042df115e61b6dd`
-- OverBoost wiki システム：`https://w.atwiki.jp/exvs2ob/pages/593.html`
-- OverBoost wiki テクニック：`https://w.atwiki.jp/exvs2ob/pages/683.html`
+- VS2 wiki システム：`https://w.atwiki.jp/exvs2ob/pages/593.html`
+- VS2 wiki テクニック：`https://w.atwiki.jp/exvs2ob/pages/683.html`
 

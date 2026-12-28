@@ -1,5 +1,5 @@
 ---
-title: "MSC syscall → native handler：槽位表与查找方法（OB v27）"
+title: "MSC syscall → native handler：槽位表与查找方法（VS2 v27）"
 lang: "zh"
 category: "msc"
 tags: ["msc", "syscall", "ida"]
@@ -7,10 +7,10 @@ series: ["vs2"]
 source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/exvs-msc-syscall-handler-table.md"
 imported: true
 ---
-# MSC syscall → native handler：槽位表与查找方法（OB v27）
+# MSC syscall → native handler：槽位表与查找方法（VS2 v27）
 
 **Date:** 2026-09-19
-**Status:** E2（OB v27 `vsac27_Release.exe` IDA 构造函数直读 + 脚本用法五重互证）；单个 handler 的子命令语义仍需各自分析
+**Status:** E2（VS2 v27 `vsac27_Release.exe` IDA 构造函数直读 + 脚本用法五重互证）；单个 handler 的子命令语义仍需各自分析
 **Kind:** 引擎 ABI / 逆向方法
 
 **Related:**
@@ -79,7 +79,7 @@ MSC 脚本对象（`VDK::GAM::CMotionScriptAbstract` 及其派生）在自己的
 本地脚本实际用到的 id 集合：`0 1 2 41 46 47 48 4A 4B 4C 4D 4E 4F 50 51 52 53 54 55 56 57 58 59 5A 5B 5C 5D`（27 个）。
 
 **`sys_56` 在构造时被装成共享空桩**，但 `2.c` 里确实有 `sys_56(0x3, …)` / `sys_56(0x4, …)` 调用。
-按当前证据它在 OB v27 是无操作（返回 0）。改动依赖 `sys_56` 之前先确认这一点（是否有更晚的写入者
+按当前证据它在 VS2 v27 是无操作（返回 0）。改动依赖 `sys_56` 之前先确认这一点（是否有更晚的写入者
 未做穷尽验证）。
 
 ## 4. 名字能不能像 `sys_41` 那样直接读出来

@@ -17,8 +17,7 @@ Quick definitions for the terms that show up on almost every page. Where a term 
 | FB | *Full Boost* (PS3) — the previous generation, prioritised by descatal's BoostStudio |
 | MBON | *Maxi Boost ON* (PS4, `CUSA15006`) |
 | GVS | *Gundam Versus* (PS4, `CUSA08379`) |
-| VS2 | *Extreme Vs. 2* — the arcade / home-port architecture this library writes as one family |
-| XB / OB | *Xtreme Boost* / *Over Boost* — earlier and main revisions of the VS2 architecture. Documented together with VS2 |
+| VS2 | *Extreme Vs. 2* — the umbrella name this library uses for the whole arcade / home-port architecture, across all its revisions |
 | IB | *Infinite Boost* — later live-service revision. Out of scope for this wiki |
 
 ## Archives and formats

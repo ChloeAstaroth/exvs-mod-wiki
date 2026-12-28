@@ -9,7 +9,7 @@ imported: true
 ---
 # Windows releases
 
-Agent guidance: AGENTS.md. Releases target OB and earlier.
+Agent guidance: AGENTS.md. Releases target VS2 and earlier.
 
 ## Update version files
 

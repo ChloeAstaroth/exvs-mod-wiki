@@ -12,7 +12,7 @@ imported: true
 **Date:** 2026-09-20
 **Status:** E3（两次实机会话，一次崩溃一次规则错乱）+ E1（117 行 course × 342 个 BSFO 的全量统计）
 **Kind:** 负面结果 + 硬不变量 —— 动 `triad_battle_course_list` 的 `FFFF823B`（CATEGORY）之前必须读
-**Owner 文档:** [exvs2-ob-triad-mission-architecture](/missions/mission-research/exvs2-ob-triad-mission-architecture) §6.3
+**Owner 文档:** [exvs2-ob-triad-mission-architecture](/missions/mission-research/exvs2-triad-mission-architecture) §6.3
 **落地:** `src-tauri/src/format/triad_route_validate.rs`（7 条规则，见 §6）
 
 ---
@@ -229,7 +229,7 @@ file 0x01AAC750   rva 0x01AAD550   va 0x141AAD550   UTF-8
 
 ## 9. 相关
 
-- [exvs2-ob-triad-mission-architecture](/missions/mission-research/exvs2-ob-triad-mission-architecture)
+- [exvs2-ob-triad-mission-architecture](/missions/mission-research/exvs2-triad-mission-architecture)
   §5.2 哈希模型 · §6 course 表 · §6.3 分类与编号 · §7 scene 表 · §8 BSFO · §13 新增路线
 - 写回守卫：同文档 §14.1（`mission_round_trip_status` 必须 `Identical`）
 

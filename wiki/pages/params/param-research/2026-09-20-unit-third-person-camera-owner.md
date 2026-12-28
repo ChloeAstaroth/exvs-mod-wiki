@@ -13,7 +13,7 @@ imported: true
 **Question:** the game is third person, and every suit sits at a different
 distance/height in front of the camera. Where is that configured? It is not in
 the unit's `2.c`.
-**Scope:** OB (`vsac27_Release.exe`) and the OB data set only.
+**Scope:** VS2 (`vsac27_Release.exe`) and the VS2 data set only.
 
 ## Verdict
 
@@ -42,9 +42,9 @@ placement branch `sub_14063FD80`. Both derivations are already written up in
 `2026-08-01-characterparam-camera-vertical-height-correction.md`; this note
 adds the ownership answer and the disk evidence.
 
-There is **no per-unit lateral (X) camera offset** in OB. The field that used to
+There is **no per-unit lateral (X) camera offset** in VS2. The field that used to
 carry the label `camera_offset_partner_x` (`0x5175F1DE`) is `0.0` in every
-sampled row and its hash is absent from the OB image; it is now
+sampled row and its hash is absent from the VS2 image; it is now
 `reserved_128`. The local offset vector the consumer builds has X fixed at 0,
 so the "sideways" part of the shot comes from the yaw the consumer applies,
 not from a parameter.
@@ -90,7 +90,7 @@ Two facts fall out of the table:
    camera therefore follows a **transform**, because the transform is a
    characterparam row switch.
 
-`camera_vertical_height_correction` is `0.0` in the whole OB sample. It is a
+`camera_vertical_height_correction` is `0.0` in the whole VS2 sample. It is a
 real consumer (proven in `sub_14063FD80`), but no shipped unit uses it, so it
 is a free knob rather than something to copy from another suit.
 
@@ -103,7 +103,7 @@ sys_1(0x60008, 0x1B12AE7D)   // default row
 sys_1(0x60008, 0xF51CCF51)   // alternate row (transform / buff state)
 ```
 
-Row ids seen in the OB sample: `0x1B12AE7D` (default, 25 of 26 units),
+Row ids seen in the VS2 sample: `0x1B12AE7D` (default, 25 of 26 units),
 `0x6C159EEB`, `0xF51CCF51`, `0x0ADC2880`. The two Wing Zero Rebellion packs use
 `0x0ADC2880` as their only row. Existing MSC write-ups that swap
 `0x1B12AE7D ↔ 0xF51CCF51` for a transform (Sinanju, Delta Kai, Gyan) are
@@ -126,8 +126,8 @@ active on the first frame**, which for every shipped unit is the default row.
 
 * E1 (disk, this session): the six fields exist per unit and per row, their
   values vary as tabulated, and `camera_vertical_height_correction` is `0.0`
-  across the whole OB sample.
-* E2 (prior OB IDA sessions, recorded in this repo): the getters, the single
+  across the whole VS2 sample.
+* E2 (prior VS2 IDA sessions, recorded in this repo): the getters, the single
   shared consumer `sub_140640230`, the blend thresholds (elevation 15°…80°,
   horizontal distance 0…130) and the local `(0, height, -back)` vector.
 * Not proven: the name of the runtime state that selects this camera routine

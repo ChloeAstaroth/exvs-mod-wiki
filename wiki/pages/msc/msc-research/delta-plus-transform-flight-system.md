@@ -9,7 +9,7 @@ imported: true
 ---
 # Delta Plus 变形 / WR 飞行系统代码走读
 
-本文改用真实 OB v27 Delta Plus 源样本：
+本文改用真实 VS2 v27 Delta Plus 源样本：
 
 ```text
 E:\XB\解包\com\file\040msc\0x04AD9F33\0.c

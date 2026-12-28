@@ -1,13 +1,13 @@
 ---
-title: VS2 (incl. XB / OB)
+title: VS2
 lang: en
 category: series
 order: 1
 ---
 
-# VS2 — Extreme Vs. 2 (incl. XB / OB)
+# VS2 — Extreme Vs. 2
 
-**VS2** is the main target of this library. XB (*Xtreme Boost*) and OB (*Over Boost*) are revisions of the same architecture, so their knowledge lives here instead of on separate pages. The reference image used by the upstream project is `vsac27_Release.exe` (OB v27).
+**VS2** is the main target of this library, and the umbrella name used here for the whole architecture: every revision that shares the 0c/1c/2c layering, the SSBH container family and the param layout is documented on this page. The reference image used by the upstream project is `vsac27_Release.exe` (VS2 v27).
 
 ## Architecture at a glance
 
@@ -36,5 +36,5 @@ order: 1
 | Combat | [Hitboxes](/en/combat/hitbox-research/README) · [Projectiles](/en/combat/projectile-class-research/README) · [Strikers](/en/combat/striker-research/exvs2-striker-system) · [CmdAction](/en/combat/cmdaction-research/README) |
 
 ::: warning Scope reminder
-Everything on this page targets **OB and earlier**. Do not apply it to any later revision that is still operated as a live service.
+Everything on this page targets **VS2 and earlier**. Do not apply it to any later revision that is still operated as a live service.
 :::

@@ -1,5 +1,5 @@
 ---
-title: "MSC Binary Format Specification — EXVS2 Over Boost"
+title: "MSC Binary Format Specification — VS2"
 lang: "en"
 category: "msc"
 tags: ["msc"]
@@ -7,9 +7,9 @@ series: ["vs2"]
 source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/msc-binary-format-spec.md"
 imported: true
 ---
-# MSC Binary Format Specification — EXVS2 Over Boost
+# MSC Binary Format Specification — VS2
 
-> Verified against real EXVS2 Over Boost MSC files (hash `0xBDBE6FEA` test corpus).
+> Verified against real VS2 MSC files (hash `0xBDBE6FEA` test corpus).
 
 ---
 
@@ -33,7 +33,7 @@ imported: true
 
 ## Overview
 
-MSC (Motion Script Code) is a bytecode format used by EXVS2 Over Boost to drive game-logic scripts. The format descends from the MSC VM found in Super Smash Bros. but carries EXVS2-specific changes to the header, endianness, and opcode set.
+MSC (Motion Script Code) is a bytecode format used by VS2 to drive game-logic scripts. The format descends from the MSC VM found in Super Smash Bros. but carries EXVS2-specific changes to the header, endianness, and opcode set.
 
 All multi-byte integers in the **header** are **little-endian (LE)**. All multi-byte integers in **opcode parameters** (the script body) are **big-endian (BE)**.
 
@@ -292,7 +292,7 @@ The shared size helper has dormant entries for `0x4A`–`0x4E`, but `sub_14030E2
 
 ## EXVS2 vs Smash Bros Differences
 
-| Aspect | EXVS2 Over Boost | Super Smash Bros (pymsc) |
+| Aspect | VS2 | Super Smash Bros (pymsc) |
 |--------|------------------|--------------------------|
 | Header uint32 endianness | Little-endian | Big-endian |
 | Opcode parameter endianness | Big-endian | Big-endian |

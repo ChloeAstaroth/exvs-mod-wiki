@@ -98,7 +98,7 @@ Character ID Table 只用于定位源资源：`id` 对应机体，`Msc` / `Param
 | 样本 | Msc hex | 状态 |
 |---|---|---|
 | Delta Kai modified working copy | `0xBDBE6FEA` | `E:\XB\解包\com\file\0xBDBE6FEA` exists；source FHM2D missing；current `2.c/2.dscex` contains 2026-06-19 AI patch |
-| Delta Plus OB v27 source sample | `0x04AD9F33` | source FHM2D verified；fresh `040msc/041cpm` extract complete |
+| Delta Plus VS2 v27 source sample | `0x04AD9F33` | source FHM2D verified；fresh `040msc/041cpm` extract complete |
 
 ## 工具链核验
 
@@ -301,7 +301,7 @@ resource list
   -> Msc/2.c group resolver and phase callbacks
 ```
 
-早期“旧式都内嵌 B4AC、新式都依赖 chrsysparam”的假设已被当前硬盘样本修正。RX、Unicorn、Kshatriya、Sinanju、Delta Plus、Hyaku Shiki、G-Self、Mack Knife 都是 classic local selector；NEXA-N、AGE-FX、Gundam Aerial、Gundam Pharact、Darilbalde 是 external Param action-table；Dijeh 是 external action-table 加本地 transform slots 的 hybrid；只有独立 [legacy 1011 对照](/msc/msc-research/units/1001001-rx-78-2/legacy-1011-vs-ob-v27) 命中 embedded B4AC。该文件是 MBON-derived、FB-compatible 且含 XB-style Burst 改造的混合代码，不是 clean official build。跨机体比较不能只做 `2.c` diff，必须同步记录：
+早期“旧式都内嵌 B4AC、新式都依赖 chrsysparam”的假设已被当前硬盘样本修正。RX、Unicorn、Kshatriya、Sinanju、Delta Plus、Hyaku Shiki、G-Self、Mack Knife 都是 classic local selector；NEXA-N、AGE-FX、Gundam Aerial、Gundam Pharact、Darilbalde 是 external Param action-table；Dijeh 是 external action-table 加本地 transform slots 的 hybrid；只有独立 [legacy 1011 对照](/msc/msc-research/units/1001001-rx-78-2/legacy-1011-v27) 命中 embedded B4AC。该文件是 MBON-derived、FB-compatible 且含 VS2-style Burst 改造的混合代码，不是 clean official build。跨机体比较不能只做 `2.c` diff，必须同步记录：
 
 - Character ID row
 - Msc hash

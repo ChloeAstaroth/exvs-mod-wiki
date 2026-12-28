@@ -1,13 +1,13 @@
 ---
-title: VS2（含 XB / OB）
+title: VS2
 lang: zh
 category: series
 order: 1
 ---
 
-# VS2 —— Extreme Vs. 2（含 XB / OB）
+# VS2 —— Extreme Vs. 2
 
-**VS2** 是本库的主战场。XB（*Xtreme Boost*）与 OB（*Over Boost*）是同一套架构的不同修订，因此知识统一放在这一页，不再分家。上游项目使用的参考镜像是 `vsac27_Release.exe`（OB v27）。
+**VS2** 是本库的主战场，也是本库对整套架构的统一称呼：凡是共用 0c / 1c / 2c 分层、SSBH 容器家族与 param 布局的修订，知识都放在这一页。上游项目使用的参考镜像是 `vsac27_Release.exe`（VS2 v27）。
 
 ## 架构速览
 
@@ -36,5 +36,5 @@ order: 1
 | 战斗 | [判定框](/combat/hitbox-research/README) · [弹丸](/combat/projectile-class-research/README) · [援护](/combat/striker-research/exvs2-striker-system) · [CmdAction](/combat/cmdaction-research/README) |
 
 ::: warning 范围提醒
-本页所有内容仅针对 **OB 及更早**的修订，不要用于任何仍在运营的后续版本。
+本页所有内容仅针对 **VS2 及更早**的修订，不要用于任何仍在运营的后续版本。
 :::

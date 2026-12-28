@@ -44,11 +44,11 @@ engine 已经识别输入、BD、step、boost、lock、hit 等底层状态
 - **通用 engine 行为**：BD 二连跳、step、boost gauge、lock-on、hit collision。
 - **机体脚本行为**：本机某个动作何时发弹、能否 cancel、是否变形、速度怎么调、镜头怎么拉、挂什么组件。
 
-OverBoost wiki 里玩家侧的 BD 是跳键二连，几乎能取消射击和格斗等大多数行动，并消耗 boost；step 是方向二连，用来切诱导和枪口修正。`2.c` 一般不直接判定“双击跳键”，而是消费 engine 已经整理好的 action 和状态。
+VS2 wiki 里玩家侧的 BD 是跳键二连，几乎能取消射击和格斗等大多数行动，并消耗 boost；step 是方向二连，用来切诱导和枪口修正。`2.c` 一般不直接判定“双击跳键”，而是消费 engine 已经整理好的 action 和状态。
 
 参考：
 
-- OverBoost 系统页：https://w.atwiki.jp/exvs2ob/pages/593.html
+- VS2 系统页：https://w.atwiki.jp/exvs2ob/pages/593.html
 - 初心者指南：https://w.atwiki.jp/exvs2ob/pages/559.html
 - デルタプラス页：https://w.atwiki.jp/exvs2ob/pages/416.html
 - Notion MSC 页：https://app.notion.com/p/MSC-1601ebad394d8027a042df115e61b6dd

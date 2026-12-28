@@ -103,7 +103,7 @@ imported: true
 | 弹数 | **7**（用户原表） |
 | 强化中 | **不变** |
 
-Wiki 锚点（瞬变，OB）：
+Wiki 锚点（瞬变，VS2）：
 
 - 页面：`https://w.atwiki.jp/exvs2ob/pages/813.html`
 - 射 CS：足止系照射、不可弯射、弹速/粗细优秀；蓄力 CS，wiki 记累计约 217 等（**数值不强制照抄**，抄的是手感与 effect）
