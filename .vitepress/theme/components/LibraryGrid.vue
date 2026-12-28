@@ -33,6 +33,18 @@ const totalDocs = computed(() => groups.value.reduce((n, g) => n + g.items.lengt
         : `${totalDocs} research documents imported from EXVS2MODTOOLS docs/ plus community additions, grouped into ${groups.length} topics.` }}
     </p>
 
+    <a class="exvs-feature-btn" :href="`${prefix}/research-notes`">
+      <span class="exvs-feature-btn-main">
+        <span class="exvs-feature-btn-label">神采飞扬的研究记录</span>
+        <span class="exvs-feature-btn-sub">
+          {{ l === 'zh'
+            ? '按问题组织的工作笔记：定位方法、验收清单与尚未定论的事'
+            : 'A problem-oriented notebook: how to locate things, what to verify, and what is still open' }}
+        </span>
+      </span>
+      <span class="exvs-feature-btn-arrow" aria-hidden="true">→</span>
+    </a>
+
     <div class="exvs-lib-cards">
       <a v-for="g in groups" :key="g.id" class="exvs-card exvs-lib-card" :class="`accent-${g.accent}`" :href="`#cat-${g.id}`">
         <div class="exvs-lib-card-head">
