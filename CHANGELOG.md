@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.0 — 2026-12-26
+
+- **全站新增免责声明弹窗**（`DisclaimerModal.vue`，挂在 `Layout.vue` 默认插槽、Teleport 到 body，z-index 3000）：首次打开任意页面弹出八节完整免责声明（来源为用户提供的 `deepseek_txt` 文本），锁滚动；必须点「我已阅读并同意」后才能浏览（同意状态存 `localStorage` 键 `exvs-disclaimer-v2026-12-26`）；点「不同意，离开」则保持遮罩并提示必须同意，可点「重新阅读」。移动端全屏显示。
+- 重新构建并部署 ESA Pages 生产环境（预览 token 至当日 20:23）。
+
 ## 0.1.9 — 2026-12-26
 
 - **导航栏右上角新增音乐播放器**（GitHub 图标右侧，`#nav-bar-content-after` 插槽，`MusicPlayer.vue`）：上一首 / 播放·暂停 / 下一首 / 音量滑条；默认音量 8%（很轻），音量记入 `localStorage`；播完自动切下一首；移动端（<768px）隐藏。
