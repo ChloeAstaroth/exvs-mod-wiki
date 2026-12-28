@@ -49,7 +49,7 @@ const sourceIsUrl = computed(() => /^https?:\/\//i.test(sourceUrl.value || ''))
     <div class="exvs-meta">
       <span v-if="isDoc && sourceUrl" class="exvs-meta-item">
         {{ l === 'zh' ? '原始出处：' : 'Original source: ' }}
-        <a v-if="sourceIsUrl" :href="sourceUrl" target="_blank" rel="noreferrer">exvs-mod-project/docs</a>
+        <a v-if="sourceIsUrl" :href="sourceUrl" target="_blank" rel="noreferrer">EXVS2MODTOOLS/docs</a>
         <code v-else class="exvs-source-path" :title="sourceUrl">{{ sourceUrl }}</code>
         · CC BY-NC-SA 4.0
       </span>

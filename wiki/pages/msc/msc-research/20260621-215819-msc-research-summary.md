@@ -4,7 +4,7 @@ lang: "zh"
 category: "msc"
 tags: ["msc"]
 series: ["vs2", "mbon", "fb"]
-source: "exvs-mod-project/docs/msc-research/20260621-215819-msc-research-summary.md"
+source: "EXVS2MODTOOLS/docs/msc-research/20260621-215819-msc-research-summary.md"
 imported: true
 ---
 # MSC 研究汇总（截至 2026-06-21）

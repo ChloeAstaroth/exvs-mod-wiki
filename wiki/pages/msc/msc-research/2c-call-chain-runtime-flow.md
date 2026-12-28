@@ -4,7 +4,7 @@ lang: "zh"
 category: "msc"
 tags: []
 series: ["vs2"]
-source: "exvs-mod-project/docs/msc-research/2c-call-chain-runtime-flow.md"
+source: "EXVS2MODTOOLS/docs/msc-research/2c-call-chain-runtime-flow.md"
 imported: true
 ---
 # `0xBDBE6FEA/2.c` 调用链与运行时流程

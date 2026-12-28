@@ -4,14 +4,14 @@ lang: "en"
 category: "archive"
 tags: []
 series: ["vs2"]
-source: "exvs-mod-project/docs/adr/0006-author-identity-about-and-bundle-id.md"
+source: "EXVS2MODTOOLS/docs/adr/0006-author-identity-about-and-bundle-id.md"
 imported: true
 ---
 # Author identity in the app: handle, About page, bundle id, avatar icon
 
 Status: accepted (2026-09-01)
 
-The shipped app is **ProductName** EXVS Mod Project by its author (handle omitted). The native **BundleId** changes from the generic Tauri
+The shipped app is **ProductName** EXVS2MODTOOLS by its author (handle omitted). The native **BundleId** changes from the generic Tauri
 `com.tauri.app.extract` to `com.exvsmod.app`. Identity is a
 dedicated **AboutPage**, not a Config subsection, not the window title, and
 not the top bar. **SupportHome** is the GitHub repository.

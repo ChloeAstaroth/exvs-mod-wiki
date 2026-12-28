@@ -4,7 +4,7 @@ lang: "zh"
 category: "combat"
 tags: ["striker"]
 series: ["vs2"]
-source: "exvs-mod-project/docs/striker-research/exvs2-striker-system.md"
+source: "EXVS2MODTOOLS/docs/striker-research/exvs2-striker-system.md"
 imported: true
 ---
 # VS2 援护（Striker）系统

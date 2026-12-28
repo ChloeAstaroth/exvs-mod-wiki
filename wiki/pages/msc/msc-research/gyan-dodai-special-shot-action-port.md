@@ -4,7 +4,7 @@ lang: "en"
 category: "msc"
 tags: ["porting"]
 series: ["vs2"]
-source: "exvs-mod-project/docs/msc-research/gyan-dodai-special-shot-action-port.md"
+source: "EXVS2MODTOOLS/docs/msc-research/gyan-dodai-special-shot-action-port.md"
 imported: true
 ---
 # Gyan Dodai Special Shot Port

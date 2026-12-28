@@ -4,7 +4,7 @@ lang: "zh"
 category: "msc"
 tags: ["unit"]
 series: ["vs2", "fb"]
-source: "exvs-mod-project/docs/msc-research/tv-wing-zero-flight-special-melee-landing-copy-list.md"
+source: "EXVS2MODTOOLS/docs/msc-research/tv-wing-zero-flight-special-melee-landing-copy-list.md"
 imported: true
 ---
 # TV Wing Zero 飞形态特格落地：要对到 Rebellion 的复制清单

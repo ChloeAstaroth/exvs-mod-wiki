@@ -4,7 +4,7 @@ lang: "en"
 category: "msc"
 tags: ["msc", "input", "unit"]
 series: ["vs2"]
-source: "exvs-mod-project/docs/exvs-msc-input-action-weapon-pipeline.md"
+source: "EXVS2MODTOOLS/docs/exvs-msc-input-action-weapon-pipeline.md"
 imported: true
 ---
 # EXVS MSC Input -> Action Hash -> Weapon Callback Pipeline

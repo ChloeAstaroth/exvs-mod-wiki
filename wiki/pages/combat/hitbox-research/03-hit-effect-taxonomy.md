@@ -4,7 +4,7 @@ lang: "zh"
 category: "combat"
 tags: ["efxbn"]
 series: ["vs2"]
-source: "exvs-mod-project/docs/hitbox-research/03-hit-effect-taxonomy.md"
+source: "EXVS2MODTOOLS/docs/hitbox-research/03-hit-effect-taxonomy.md"
 imported: true
 ---
 # EXVS2 命中效果 —— 正常伤害 / 强制倒地 / 麻痹 / 绑住

@@ -4,7 +4,7 @@ lang: "en"
 category: "msc"
 tags: ["msc"]
 series: ["vs2", "fb"]
-source: "exvs-mod-project/docs/msc-research/units/42001001-g-self/README.md"
+source: "EXVS2MODTOOLS/docs/msc-research/units/42001001-g-self/README.md"
 imported: true
 ---
 # 42001001 G-Self MSC 研究

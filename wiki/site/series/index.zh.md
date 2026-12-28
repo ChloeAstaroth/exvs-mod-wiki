@@ -11,8 +11,8 @@ order: 0
 
 | 系列 | 平台 | 归档入口 | 关键格式 | 工具支持 | 从这里进 |
 | --- | --- | --- | --- | --- | --- |
-| [VS2](/series/vs2) | 街机 / 家用移植 | 机体包内的 `0.bscex` / `1.cscex` / `2.dscex` | MSC、SSBH（`nusktb` / `nuanmb` / `numatb`）、param 表、FHM2D | exvs-mod-project 主战场（参考镜像 `vsac27_Release.exe`，VS2 v27） | [VS2](/series/vs2) |
-| [MBON](/series/mbon) | PS4 `CUSA15006` | `archives/XX/HASH.bin`，按哈希打开 | VS2 体系；格式发现来自 BoostStudio | exvs-mod-project 隔离工作区：Single FHM、Repack changes | [MBON](/series/mbon) |
+| [VS2](/series/vs2) | 街机 / 家用移植 | 机体包内的 `0.bscex` / `1.cscex` / `2.dscex` | MSC、SSBH（`nusktb` / `nuanmb` / `numatb`）、param 表、FHM2D | EXVS2MODTOOLS 主战场（参考镜像 `vsac27_Release.exe`，VS2 v27） | [VS2](/series/vs2) |
+| [MBON](/series/mbon) | PS4 `CUSA15006` | `archives/XX/HASH.bin`，按哈希打开 | VS2 体系；格式发现来自 BoostStudio | EXVS2MODTOOLS 隔离工作区：Single FHM、Repack changes | [MBON](/series/mbon) |
 | [GVS](/series/gvs) | PS4 `CUSA08379` | `archives/XX/HASH.bin`，按哈希打开 | 同一体系；GVS 支持建立在 VS2 研究之上 | GVS 工作区，Pack / Character / Sound / Stage / Mission / MSC / Param 页签齐全 | [GVS](/series/gvs) |
 | [FB](/series/fb) | PS3 | PSARC 与 FB 容器 | FHM、NUD、hitbox、projectile、stats、ammo、tbl 等 | [descatal/BoostStudio](https://github.com/descatal/BoostStudio)（.NET 8 + Kaitai `.ksy` 规格） | [FB](/series/fb) |
 

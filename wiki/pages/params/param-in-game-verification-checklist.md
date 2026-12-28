@@ -4,7 +4,7 @@ lang: "zh"
 category: "params"
 tags: ["param", "ingame"]
 series: ["vs2", "fb"]
-source: "exvs-mod-project/docs/param-in-game-verification-checklist.md"
+source: "EXVS2MODTOOLS/docs/param-in-game-verification-checklist.md"
 imported: true
 ---
 # Param 最终实机验证 Checklist（VS2）

@@ -4,7 +4,7 @@ lang: "zh"
 category: "msc"
 tags: ["syscall"]
 series: ["vs2"]
-source: "exvs-mod-project/docs/msc-research/movement-boost-sys46-func11-map.md"
+source: "EXVS2MODTOOLS/docs/msc-research/movement-boost-sys46-func11-map.md"
 imported: true
 ---
 # 2.c 移动 / BD / `sys_46` / `func_11` 地图

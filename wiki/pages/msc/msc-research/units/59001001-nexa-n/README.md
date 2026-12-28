@@ -4,7 +4,7 @@ lang: "en"
 category: "msc"
 tags: ["msc"]
 series: ["vs2"]
-source: "exvs-mod-project/docs/msc-research/units/59001001-nexa-n/README.md"
+source: "EXVS2MODTOOLS/docs/msc-research/units/59001001-nexa-n/README.md"
 imported: true
 ---
 # 59001001 NEXA-N 极限高达爆破 MSC 研究

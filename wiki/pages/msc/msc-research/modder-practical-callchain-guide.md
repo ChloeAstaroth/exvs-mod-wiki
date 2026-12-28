@@ -4,7 +4,7 @@ lang: "zh"
 category: "msc"
 tags: ["msc"]
 series: ["vs2"]
-source: "exvs-mod-project/docs/msc-research/modder-practical-callchain-guide.md"
+source: "EXVS2MODTOOLS/docs/msc-research/modder-practical-callchain-guide.md"
 imported: true
 ---
 # 逆向 / 模组开发实操导览：从玩家动作反查 MSC 调用链

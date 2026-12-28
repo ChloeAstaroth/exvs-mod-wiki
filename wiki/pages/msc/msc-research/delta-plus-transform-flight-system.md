@@ -4,7 +4,7 @@ lang: "zh"
 category: "msc"
 tags: []
 series: ["vs2"]
-source: "exvs-mod-project/docs/msc-research/delta-plus-transform-flight-system.md"
+source: "EXVS2MODTOOLS/docs/msc-research/delta-plus-transform-flight-system.md"
 imported: true
 ---
 # Delta Plus 变形 / WR 飞行系统代码走读

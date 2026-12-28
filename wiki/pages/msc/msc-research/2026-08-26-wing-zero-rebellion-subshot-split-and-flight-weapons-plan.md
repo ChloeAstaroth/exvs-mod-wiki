@@ -4,7 +4,7 @@ lang: "en"
 category: "msc"
 tags: ["unit"]
 series: ["vs2", "fb"]
-source: "exvs-mod-project/docs/msc-research/2026-08-26-wing-zero-rebellion-subshot-split-and-flight-weapons-plan.md"
+source: "EXVS2MODTOOLS/docs/msc-research/2026-08-26-wing-zero-rebellion-subshot-split-and-flight-weapons-plan.md"
 imported: true
 ---
 # Wing Zero Rebellion: Ground Sub-Shot Split + Flight Sub / Special

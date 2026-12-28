@@ -4,7 +4,7 @@ lang: "zh"
 category: "msc"
 tags: ["fhm2d", "nuanmb"]
 series: ["vs2", "fb"]
-source: "exvs-mod-project/docs/msc-research/units/2002001-hyaku-shiki/motion-folder-bundle-structure.md"
+source: "EXVS2MODTOOLS/docs/msc-research/units/2002001-hyaku-shiki/motion-folder-bundle-structure.md"
 imported: true
 ---
 # 百式 Motion Folder / Single Item 结构研究

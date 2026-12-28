@@ -4,7 +4,7 @@ lang: "en"
 category: "msc"
 tags: ["striker", "unit"]
 series: ["vs2"]
-source: "exvs-mod-project/docs/msc-research/wing-zero-rebellion-bird-slot1-assist-lock.md"
+source: "EXVS2MODTOOLS/docs/msc-research/wing-zero-rebellion-bird-slot1-assist-lock.md"
 imported: true
 ---
 # Rebellion 飞行第二槽：地面援护红锁不应带到鸟副射

@@ -4,7 +4,7 @@ lang: "zh"
 category: "msc"
 tags: ["msc"]
 series: ["vs2"]
-source: "exvs-mod-project/docs/msc-research/modder-human-flow-overview.md"
+source: "EXVS2MODTOOLS/docs/msc-research/modder-human-flow-overview.md"
 imported: true
 ---
 # MSC 逆向模组开发总览：从玩家动作追到 `2.c` 可改点

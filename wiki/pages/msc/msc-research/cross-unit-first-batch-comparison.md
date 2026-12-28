@@ -4,7 +4,7 @@ lang: "en"
 category: "msc"
 tags: ["msc", "unit", "porting"]
 series: ["vs2", "mbon", "fb"]
-source: "exvs-mod-project/docs/msc-research/cross-unit-first-batch-comparison.md"
+source: "EXVS2MODTOOLS/docs/msc-research/cross-unit-first-batch-comparison.md"
 imported: true
 ---
 # 首批跨机体 MSC 对比

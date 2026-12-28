@@ -4,7 +4,7 @@ lang: "en"
 category: "reverse"
 tags: []
 series: ["vs2"]
-source: "exvs-mod-project/docs/ida-dumps/sub_1405C42E0_BallisticAngleSolver.md"
+source: "EXVS2MODTOOLS/docs/ida-dumps/sub_1405C42E0_BallisticAngleSolver.md"
 imported: true
 ---
 # sub_1405C42E0 — BallisticAngleSolver

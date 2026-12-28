@@ -4,7 +4,7 @@ lang: "zh"
 category: "msc"
 tags: ["msc"]
 series: ["vs2"]
-source: "exvs-mod-project/docs/msc-research/notion-msc-cross-reference.md"
+source: "EXVS2MODTOOLS/docs/msc-research/notion-msc-cross-reference.md"
 imported: true
 ---
 # Notion MSC 页交叉索引

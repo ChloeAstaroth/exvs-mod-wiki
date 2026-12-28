@@ -4,7 +4,7 @@ lang: "en"
 category: "formats"
 tags: ["fhm2d", "numatb", "stage", "ida"]
 series: ["vs2"]
-source: "exvs-mod-project/docs/example/stage_example2.md"
+source: "EXVS2MODTOOLS/docs/example/stage_example2.md"
 imported: true
 ---
 # 0x16F73C97.fhm2d — Numatb-Based Texture Consolidation

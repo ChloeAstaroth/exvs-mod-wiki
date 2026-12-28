@@ -4,7 +4,7 @@ lang: "en"
 category: "params"
 tags: ["msc", "param"]
 series: ["vs2"]
-source: "exvs-mod-project/docs/param-table-id-file-binding-proof.md"
+source: "EXVS2MODTOOLS/docs/param-table-id-file-binding-proof.md"
 imported: true
 ---
 # MSC `sys_0` table id → parameter file binding (mechanical proof)

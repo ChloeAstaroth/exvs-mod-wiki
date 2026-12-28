@@ -29,8 +29,8 @@ const totalDocs = computed(() => groups.value.reduce((n, g) => n + g.items.lengt
   <div class="exvs-lib">
     <p class="exvs-lib-lead">
       {{ l === 'zh'
-        ? `共 ${totalDocs} 篇研究文档，全部来自 exvs-mod-project 的 docs/ 与社区补充，按主题归入 ${groups.length} 个分类。`
-        : `${totalDocs} research documents imported from exvs-mod-project docs/ plus community additions, grouped into ${groups.length} topics.` }}
+        ? `共 ${totalDocs} 篇研究文档，全部来自 EXVS2MODTOOLS 的 docs/ 与社区补充，按主题归入 ${groups.length} 个分类。`
+        : `${totalDocs} research documents imported from EXVS2MODTOOLS docs/ plus community additions, grouped into ${groups.length} topics.` }}
     </p>
 
     <div class="exvs-lib-cards">

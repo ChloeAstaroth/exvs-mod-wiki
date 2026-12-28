@@ -4,7 +4,7 @@ lang: "en"
 category: "units"
 tags: ["unit"]
 series: ["vs2"]
-source: "exvs-mod-project/docs/unit-task-automata-001gundam-weapons.md"
+source: "EXVS2MODTOOLS/docs/unit-task-automata-001gundam-weapons.md"
 imported: true
 ---
 # 001GUNDAM (RX-78-2) Complete Weapons Analysis

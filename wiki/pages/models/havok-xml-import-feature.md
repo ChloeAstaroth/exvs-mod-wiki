@@ -4,7 +4,7 @@ lang: "en"
 category: "models"
 tags: ["havok", "porting"]
 series: ["vs2"]
-source: "exvs-mod-project/docs/havok-xml-import-feature.md"
+source: "EXVS2MODTOOLS/docs/havok-xml-import-feature.md"
 imported: true
 ---
 # Havok 2018 HKT XML Import Feature - Development Documentation

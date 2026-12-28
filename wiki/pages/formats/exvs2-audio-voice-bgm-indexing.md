@@ -4,7 +4,7 @@ lang: "en"
 category: "formats"
 tags: ["audio"]
 series: ["vs2"]
-source: "exvs-mod-project/docs/exvs2-audio-voice-bgm-indexing.md"
+source: "EXVS2MODTOOLS/docs/exvs2-audio-voice-bgm-indexing.md"
 imported: true
 ---
 # EXVS2 音频索引：格式规格与编辑器落地

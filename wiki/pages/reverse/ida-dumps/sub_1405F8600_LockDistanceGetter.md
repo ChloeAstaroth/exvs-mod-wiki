@@ -4,7 +4,7 @@ lang: "en"
 category: "reverse"
 tags: []
 series: ["vs2"]
-source: "exvs-mod-project/docs/ida-dumps/sub_1405F8600_LockDistanceGetter.md"
+source: "EXVS2MODTOOLS/docs/ida-dumps/sub_1405F8600_LockDistanceGetter.md"
 imported: true
 ---
 # VS2 lock-distance threshold families

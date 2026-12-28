@@ -4,7 +4,7 @@ lang: "en"
 category: "msc"
 tags: ["ida", "ingame"]
 series: ["vs2"]
-source: "exvs-mod-project/docs/exvs-native-truth-verification.md"
+source: "EXVS2MODTOOLS/docs/exvs-native-truth-verification.md"
 imported: true
 ---
 # EXVS Native-Truth Verification Notes

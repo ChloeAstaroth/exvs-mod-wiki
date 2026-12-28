@@ -4,7 +4,7 @@ lang: "en"
 category: "units"
 tags: ["unit", "ida"]
 series: ["vs2"]
-source: "exvs-mod-project/docs/unit-task-automata-decompiled-analysis.md"
+source: "EXVS2MODTOOLS/docs/unit-task-automata-decompiled-analysis.md"
 imported: true
 ---
 # UnitTaskAutomata Decompiled Vtable Methods — Full Analysis

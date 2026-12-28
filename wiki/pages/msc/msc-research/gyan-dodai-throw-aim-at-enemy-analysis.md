@@ -4,7 +4,7 @@ lang: "en"
 category: "msc"
 tags: []
 series: ["vs2"]
-source: "exvs-mod-project/docs/msc-research/gyan-dodai-throw-aim-at-enemy-analysis.md"
+source: "EXVS2MODTOOLS/docs/msc-research/gyan-dodai-throw-aim-at-enemy-analysis.md"
 imported: true
 ---
 # Gyan Dodai Throw Aim-at-Enemy Analysis

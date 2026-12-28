@@ -4,7 +4,7 @@ lang: "en"
 category: "tools"
 tags: ["stage", "tool"]
 series: ["vs2"]
-source: "exvs-mod-project/docs/scene-editor-user-guide.md"
+source: "EXVS2MODTOOLS/docs/scene-editor-user-guide.md"
 imported: true
 ---
 # Scene Editor — User Guide
