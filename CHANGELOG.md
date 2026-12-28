@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.2.5 — 2026-12-27（已部署）
+
+- **「模型与动画」侧栏新增首条**：`wiki/pages/models/zaku2j-melee-motion-naming.md`（中文）与 `.en.md`（英文），标题「多安扎古格斗动作命名对照」/「Zaku II Julio Melee Motion Naming Reference」，设置 `order: 0` 排在该分组第一位（分组条目 11 → 12）。
+- 内容来自 `C:\Users\25796\Documents\ChatGPT\EXVS\TLS\zaku2j_lookup\格斗动作命名对照.md`：机体 `001gundam_007zaku2j_001`、动作包 `0x2F9524C8` 的缩写表、动作名与招式对照、后缀/数字规律与核对依据；按站点约定将展示文案中的 `EXVS2 OB` 归一为 `VS2`（原文链接保留），并补范围提示。
+- 已构建并部署 ESA Pages，生产版本 `1798377575925956020`；正式域名 `https://exvs2mod.online/models/zaku2j-melee-motion-naming` 与英文页均 200，侧栏首位与新页面表格核对通过。
+
 ## 0.2.4 — 2026-12-26（已部署）
 
 - **下载页**：EXVS2modtools 行补上真实仓库链接 `https://github.com/ChloeAstaroth/EXVS2MODTOOLS`，「获取方式」指向其 Releases，移除「链接待补充」（中英文）。
