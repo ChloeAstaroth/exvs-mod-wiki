@@ -4,7 +4,7 @@ lang: "en"
 category: "msc"
 tags: []
 series: ["vs2"]
-source: "EXVS2MODTOOLS/docs/msc-research/messala-flight-sub-shot-flow.md"
+source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/msc-research/messala-flight-sub-shot-flow.md"
 imported: true
 ---
 # Messala 飞行模式副射：完整 `func_593` 流程
@@ -604,7 +604,7 @@ Two other corrections from the same report:
   It now runs on every clamped frame.
 
 Neither reference unit is a foot-stop reference for *behavior*: Messala's
-transform sub and TV Zero's `0xd94d608f` are both moving shots in VS2. Messala
+transform sub and TV Zero's `0xd94d608f` are both moving shots in OB. Messala
 remains valid only for the `func_593 -> func_167` lifecycle shape; TV Zero
 remains valid only as proof that the yaw writer has to run every frame rather
 than in one phase. The stop itself is target-specific and has no donor.

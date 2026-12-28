@@ -4,7 +4,7 @@ lang: "en"
 category: "missions"
 tags: ["numatb", "stage"]
 series: ["vs2", "gvs"]
-source: "EXVS2MODTOOLS/docs/exvs-stage-numatb-simple-color.md"
+source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/exvs-stage-numatb-simple-color.md"
 imported: true
 ---
 # EXVS2 Stage Numatb — Simple Color-Only Materials

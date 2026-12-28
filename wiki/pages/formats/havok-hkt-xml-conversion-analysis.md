@@ -4,7 +4,7 @@ lang: "en"
 category: "formats"
 tags: ["havok"]
 series: ["fb"]
-source: "EXVS2MODTOOLS/docs/havok-hkt-xml-conversion-analysis.md"
+source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/havok-hkt-xml-conversion-analysis.md"
 imported: true
 ---
 # Havok HKT ↔ XML Conversion: Complete Reverse Engineering & Implementation Analysis

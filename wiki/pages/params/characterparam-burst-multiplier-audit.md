@@ -4,7 +4,7 @@ lang: "en"
 category: "params"
 tags: ["param"]
 series: ["vs2"]
-source: "EXVS2MODTOOLS/docs/characterparam-burst-multiplier-audit.md"
+source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/characterparam-burst-multiplier-audit.md"
 imported: true
 ---
 # characterparam damage-multiplier audit
@@ -15,14 +15,14 @@ imported: true
 > compatibility aliases and historical claims.
 
 Date: 2026-07-15
-Binary: VS2 `vsac27_Release.exe`, SHA-256
+Binary: OB `vsac27_Release.exe`, SHA-256
 `cae3636aa4870d356eb25837badeb83482a71e290961442dec13cf87e1baa76`
 Safety: executable, IDB, and original parameter files were inspected read-only
 
 ## Corrected result
 
 The earlier audit grouped five 5-field families as F/S/C/V/R Burst bonuses.
-Two of those conclusions were too broad. Exact VS2 caller analysis now proves:
+Two of those conclusions were too broad. Exact OB caller analysis now proves:
 
 1. `F25A5100/85C483F0/1E61CF9F/6AF92610/F15C6A7F` is selected by a state-record
    value `0..4` while that record's `+0xC` member is 2 or 3. Its native consumer
@@ -110,8 +110,8 @@ low-durability factor.
 
 The original Gyan and Hyaku Shiki files were read without writing them. Their
 `F25A...` values numerically match the Boost-consumption percentages published
-on the [VS2 Gyan page](https://w.atwiki.jp/exvs2ob/pages/136.html) and
-[VS2 Hyaku Shiki page](https://w.atwiki.jp/exvs2ob/pages/249.html), while the
+on the [OB Gyan page](https://w.atwiki.jp/exvs2ob/pages/136.html) and
+[OB Hyaku Shiki page](https://w.atwiki.jp/exvs2ob/pages/249.html), while the
 `8A...` values correlate with the pages' defense percentages. That correlation
 is useful evidence about shared tuning, but it cannot override the executable's
 consumer dataflow. Canonical names therefore describe the proven native use.

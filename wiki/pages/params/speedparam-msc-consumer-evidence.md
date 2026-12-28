@@ -4,7 +4,7 @@ lang: "en"
 category: "params"
 tags: ["msc", "param"]
 series: ["vs2"]
-source: "EXVS2MODTOOLS/docs/speedparam-msc-consumer-evidence.md"
+source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/speedparam-msc-consumer-evidence.md"
 imported: true
 ---
 # speedparam MSC consumer evidence (full corpus)

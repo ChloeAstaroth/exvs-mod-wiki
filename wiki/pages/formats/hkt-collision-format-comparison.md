@@ -4,7 +4,7 @@ lang: "en"
 category: "formats"
 tags: ["havok"]
 series: ["vs2"]
-source: "EXVS2MODTOOLS/docs/hkt-collision-format-comparison.md"
+source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/hkt-collision-format-comparison.md"
 imported: true
 ---
 # HKT Collision Format Comparison

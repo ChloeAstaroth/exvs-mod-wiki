@@ -1,16 +1,16 @@
 ---
-title: "VS2 lock-distance threshold families"
+title: "OB lock-distance threshold families"
 lang: "en"
 category: "reverse"
 tags: []
 series: ["vs2"]
-source: "EXVS2MODTOOLS/docs/ida-dumps/sub_1405F8600_LockDistanceGetter.md"
+source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/ida-dumps/sub_1405F8600_LockDistanceGetter.md"
 imported: true
 ---
-# VS2 lock-distance threshold families
+# OB lock-distance threshold families
 
 Date: 2026-07-15
-Binary: VS2 `vsac27_Release.exe`
+Binary: OB `vsac27_Release.exe`
 Safety: executable and IDB inspected read-only
 
 ## Result boundary
@@ -23,7 +23,7 @@ individual slots from selector number or value magnitude alone.
 
 ## Family 1: `sub_1405F8600`
 
-| Selector | Exact VS2 hash |
+| Selector | Exact OB hash |
 |---:|---|
 | 0 | `0x08ECF0BE` |
 | 1 | `0x91E5A104` |
@@ -34,12 +34,12 @@ individual slots from selector number or value magnitude alone.
 
 Earlier notes contained four near-miss hashes in this family
 (`9271BEB4`, `E69AD372`, `78903491`, and `55EECE85`). They are rejected; the
-table above comes from the live VS2 instructions at `0x1405F8625..0x1405F864D`
+table above comes from the live OB instructions at `0x1405F8625..0x1405F864D`
 and agrees with the current characterparam schema.
 
 ## Family 2: `sub_1405F8720`
 
-| Selector | Exact VS2 hash |
+| Selector | Exact OB hash |
 |---:|---|
 | 0 | `0xD249350C` |
 | 1 | `0x4B4064B6` |

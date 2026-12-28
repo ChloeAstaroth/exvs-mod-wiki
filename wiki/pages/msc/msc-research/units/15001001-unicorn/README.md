@@ -4,7 +4,7 @@ lang: "en"
 category: "msc"
 tags: ["msc"]
 series: ["vs2", "fb"]
-source: "EXVS2MODTOOLS/docs/msc-research/units/15001001-unicorn/README.md"
+source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/msc-research/units/15001001-unicorn/README.md"
 imported: true
 ---
 # 15001001 Unicorn / 001UNIGUN MSC 研究

@@ -4,13 +4,13 @@ lang: "zh"
 category: "combat"
 tags: ["cmdaction"]
 series: ["vs2"]
-source: "EXVS2MODTOOLS/docs/cmdaction-research/README.md"
+source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/cmdaction-research/README.md"
 imported: true
 ---
 # VDK::GAM CmdAction 系统研究
 
 **Date:** 2026-09-20
-**Binary:** `vsac27_Release.exe`（VS2 v27），base `0x140000000`，IDA instance `ida-37844`
+**Binary:** `vsac27_Release.exe`（OB v27），base `0x140000000`，IDA instance `ida-37844`
 **入口线索:** `.rdata` `0x0134CB58` 的死字符串 `☆ＩＦ射撃発射成功（Utility_IfShotSuccess）`
 **目的:** 给 param / MSC 研究提供**消费端**语义参照，并给编辑器补一层「机体 × 武装」真名
 

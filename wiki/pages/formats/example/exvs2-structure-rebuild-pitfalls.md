@@ -4,7 +4,7 @@ lang: "en"
 category: "formats"
 tags: ["fhm2d"]
 series: ["vs2"]
-source: "EXVS2MODTOOLS/docs/example/exvs2-structure-rebuild-pitfalls.md"
+source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/example/exvs2-structure-rebuild-pitfalls.md"
 imported: true
 ---
 # EXVS2 FHM2D Structure Rebuild — Pitfalls & Fixes

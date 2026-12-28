@@ -4,7 +4,7 @@ lang: "zh"
 category: "msc"
 tags: ["nuanmb"]
 series: ["vs2"]
-source: "EXVS2MODTOOLS/docs/msc-research/homemade-motion-clock-vs-game-frame.md"
+source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/msc-research/homemade-motion-clock-vs-game-frame.md"
 imported: true
 ---
 # 自制 NUANMB：motion 时钟 ≠ 游戏帧时钟

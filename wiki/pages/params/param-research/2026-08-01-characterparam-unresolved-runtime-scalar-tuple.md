@@ -4,7 +4,7 @@ lang: "en"
 category: "params"
 tags: ["param"]
 series: ["vs2"]
-source: "EXVS2MODTOOLS/docs/param-research/2026-08-01-characterparam-unresolved-runtime-scalar-tuple.md"
+source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/param-research/2026-08-01-characterparam-unresolved-runtime-scalar-tuple.md"
 imported: true
 ---
 # Characterparam unresolved runtime scalar tuple
@@ -19,7 +19,7 @@ and `unresolved_094`.
 The historical `model_scale`, `charge_damage_multiplier`, and
 `damage_correction_base` names are not justified by their native consumers.
 
-## VS2 evidence
+## OB evidence
 
 The dedicated getters are `sub_140634F00`, `sub_140634D00`, and
 `sub_140634BD0`. `sub_140636160` stores their results contiguously:

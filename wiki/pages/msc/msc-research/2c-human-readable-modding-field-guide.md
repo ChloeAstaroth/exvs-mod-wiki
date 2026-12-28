@@ -4,7 +4,7 @@ lang: "zh"
 category: "msc"
 tags: ["msc"]
 series: ["vs2"]
-source: "EXVS2MODTOOLS/docs/msc-research/2c-human-readable-modding-field-guide.md"
+source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/msc-research/2c-human-readable-modding-field-guide.md"
 imported: true
 ---
 # 从 `2.c` 读到可改点：人类可读的 MSC 模组开发导览
@@ -38,7 +38,7 @@ runtime segment 里才真正调用 motion / weapon / movement / camera / shell /
 
 玩家侧的规则来自游戏系统：
 
-- VS2 wiki 的系统页把 BD 描述为跳键二连触发、可取消大多数射击和格斗，并消耗 boost gauge。
+- OverBoost wiki 的系统页把 BD 描述为跳键二连触发、可取消大多数射击和格斗，并消耗 boost gauge。
 - step 是同方向输入二连，用来切诱导和枪口补正，也消耗 boost gauge。
 - boost gauge 为空后进入 overheat，BD / step 等行动受限，落地硬直会变长。
 
@@ -538,9 +538,9 @@ Notion 记录中，`sys_4B(0x2, modelId, boneHash, actionHash[, parentModel])` �
 
 - 当前样本：`E:\XB\解包\com\file\0xBDBE6FEA\2.c`
 - Notion MSC 页：`https://app.notion.com/p/1601ebad394d8027a042df115e61b6dd`
-- VS2 wiki 系统页：`https://w.atwiki.jp/exvs2ob/pages/593.html`
-- VS2 wiki 初心者指南：`https://w.atwiki.jp/exvs2ob/pages/559.html`
-- VS2 wiki 用语集：`https://w.atwiki.jp/exvs2ob/pages/82.html`
+- OverBoost wiki 系统页：`https://w.atwiki.jp/exvs2ob/pages/593.html`
+- OverBoost wiki 初心者指南：`https://w.atwiki.jp/exvs2ob/pages/559.html`
+- OverBoost wiki 用语集：`https://w.atwiki.jp/exvs2ob/pages/82.html`
 - 本仓库：[command_mapping.md](/msc/command_mapping)
 - 本仓库：[EXVS MSC Syscall 53 Investigation Notes](/msc/exvs-msc-syscall-53-notes)
 - 本仓库：[EXVS MSC Syscall 4F Investigation Notes](/msc/exvs-msc-syscall-4f-notes)

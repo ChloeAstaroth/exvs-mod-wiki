@@ -4,7 +4,7 @@ lang: "en"
 category: "models"
 tags: ["nuanmb"]
 series: ["vs2"]
-source: "EXVS2MODTOOLS/docs/model-attachment-and-motion-bundle.md"
+source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/model-attachment-and-motion-bundle.md"
 imported: true
 ---
 # Model attachment templates and multi-model motion playback

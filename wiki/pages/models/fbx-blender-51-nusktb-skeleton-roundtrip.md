@@ -4,7 +4,7 @@ lang: "en"
 category: "models"
 tags: ["nusktb", "fbx"]
 series: ["vs2"]
-source: "EXVS2MODTOOLS/docs/fbx-blender-51-nusktb-skeleton-roundtrip.md"
+source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/fbx-blender-51-nusktb-skeleton-roundtrip.md"
 imported: true
 ---
 # Blender 5.1 FBX Skeleton Round-Trip Notes

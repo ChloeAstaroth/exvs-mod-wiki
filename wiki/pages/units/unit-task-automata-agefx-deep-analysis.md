@@ -4,7 +4,7 @@ lang: "en"
 category: "units"
 tags: ["unit"]
 series: ["vs2"]
-source: "EXVS2MODTOOLS/docs/unit-task-automata-agefx-deep-analysis.md"
+source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/unit-task-automata-agefx-deep-analysis.md"
 imported: true
 ---
 # AGE-FX Deep Analysis — FunnelFlysword, Defense, StickerFunnel, TransparentSlasher, FunnelCommonDefense, FunnelAttachChangeWeapon

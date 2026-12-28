@@ -4,7 +4,7 @@ lang: "zh"
 category: "msc"
 tags: ["msc"]
 series: ["vs2"]
-source: "EXVS2MODTOOLS/docs/exvs-msc-func-887-888-shell-loadout-notes.md"
+source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/exvs-msc-func-887-888-shell-loadout-notes.md"
 imported: true
 ---
 # EXVS MSC `func_887` / `func_888` 换装流程笔记

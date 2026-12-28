@@ -4,13 +4,13 @@ lang: "zh"
 category: "msc"
 tags: ["msc"]
 series: ["vs2"]
-source: "EXVS2MODTOOLS/docs/msc-research/cs-action-charge-slot-consumption.md"
+source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/msc-research/cs-action-charge-slot-consumption.md"
 imported: true
 ---
 # MSC CS 动作必须在入口消费 charge slot
 
 **Date:** 2026-08-22  
-**Status:** Rebellion CSA 入口消费 E3（历史）；自制副射出弹 E3 in-game confirmed (2026-08-30) `sys_4F(0, 0x5, CDA9F563/564)` 三参不打正在蓄的 CSA；4th-arg 消费为 VS2 native E2（`sub_1405BCF00`）；slot-1 三参 / slot-0 四参 E3-  
+**Status:** Rebellion CSA 入口消费 E3（历史）；自制副射出弹 E3 in-game confirmed (2026-08-30) `sys_4F(0, 0x5, CDA9F563/564)` 三参不打正在蓄的 CSA；4th-arg 消费为 OB native E2（`sub_1405BCF00`）；slot-1 三参 / slot-0 四参 E3-  
 **Kind:** 可复用的 charge lifecycle 规则
 
 ## 一句话
@@ -67,7 +67,7 @@ void ACTION_A_SHOT_BIRD_CS1()
 也会清掉正在积累的 CSA。地面 `0x800` 仍走 `ACTION_CHARGE_SHOT`。
 
 `sys_4F(0, slot, hash, 1)` 的第 4 参不是“多发一发”，也**不是 CS 槽编号**。
-VS2 `sub_1405BCF00` 在 `bool != 0` 且 `entry+0x7C != 0` 时清掉 **arg2 那个
+OB `sub_1405BCF00` 在 `bool != 0` 且 `entry+0x7C != 0` 时清掉 **arg2 那个
 slot** 的 `+0xF0/+0xF8`，与 `sys_4F(0xA)` 相同。CSA 蓄力在 slot `0`，所以
 `sys_4F(0, 0, hash, 1)` 等于开火消费 CSA。CSA `func_899` 对 slot 0 传 `1`
 是故意的。未蓄力 `ACTION_A_SHOT` `func_895` 只有三参。

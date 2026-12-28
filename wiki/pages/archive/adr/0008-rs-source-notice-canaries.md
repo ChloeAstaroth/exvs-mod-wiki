@@ -4,7 +4,7 @@ lang: "en"
 category: "archive"
 tags: []
 series: ["vs2"]
-source: "EXVS2MODTOOLS/docs/adr/0008-rs-source-notice-canaries.md"
+source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/adr/0008-rs-source-notice-canaries.md"
 imported: true
 ---
 # Unique multilingual notices on a subset of Rust sources

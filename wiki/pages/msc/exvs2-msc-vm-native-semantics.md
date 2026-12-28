@@ -4,14 +4,14 @@ lang: "en"
 category: "msc"
 tags: ["msc", "ida"]
 series: ["vs2"]
-source: "EXVS2MODTOOLS/docs/exvs2-msc-vm-native-semantics.md"
+source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/exvs2-msc-vm-native-semantics.md"
 imported: true
 ---
 # EXVS2 MSC Native VM Semantics
 
 ## Scope
 
-This note records MSC VM behavior recovered from the current VS2
+This note records MSC VM behavior recovered from the current EXVS2 Over Boost
 executable. It supersedes pymsc-derived opcode assumptions for this build.
 
 Evidence anchor:

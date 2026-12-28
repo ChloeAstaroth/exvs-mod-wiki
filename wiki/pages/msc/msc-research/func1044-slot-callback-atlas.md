@@ -4,7 +4,7 @@ lang: "zh"
 category: "msc"
 tags: []
 series: ["vs2"]
-source: "EXVS2MODTOOLS/docs/msc-research/func1044-slot-callback-atlas.md"
+source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/msc-research/func1044-slot-callback-atlas.md"
 imported: true
 ---
 # func_1044 slot callback 全链路逆向

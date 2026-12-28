@@ -4,19 +4,19 @@ lang: "en"
 category: "msc"
 tags: []
 series: ["vs2"]
-source: "EXVS2MODTOOLS/docs/msc-research/vs-player-hud-cost-index-oob.md"
+source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/msc-research/vs-player-hud-cost-index-oob.md"
 imported: true
 ---
 # Vs Player HUD cost-table OOB (`sub_1407CE240`)
 
 **Date:** 2026-09-07
-**Status:** E2 VS2 IDA (`vsac27_Release.exe` / `ida-24616`); crash RVA
+**Status:** E2 OB IDA (`vsac27_Release.exe` / `ida-24616`); crash RVA
 `0x7CE3B6` E3-observed in vs 2v2 log `EXVS2-debug-20260907-222220.log`;
 native skip patch and hashmap `+0x10` writer **untested** (not E3).
 **Kind:** native vs HUD (not MSC `X.c`, not `sys_51` class). Cluster
 `striker-sys51`.
 **IDA:** `E:\OBHK0.3_v27\vsac27_Release.exe.i64`, image base `0x140000000`.
-In-scope VS2 only.
+In-scope OB only.
 
 **Related:**
 

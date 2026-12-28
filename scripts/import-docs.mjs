@@ -1,4 +1,4 @@
-// One-way importer: pulls the research docs of EXVS2MODTOOLS
+// One-way importer: pulls the research docs of kjjkjjzyayufqza/exvs-mod-project
 // (docs/, CC BY-NC-SA 4.0) into wiki/pages/<category>/ with generated frontmatter,
 // rewritten links and bundled non-markdown assets.
 //
@@ -21,9 +21,7 @@ const SRC = argOf('--src', process.env.EXVS_DOCS || 'J:/WORK/EXVS/docs')
 const DRY = args.includes('--dry')
 const PAGES_OUT = path.join(ROOT, 'wiki', 'pages')
 const ASSETS_OUT = path.join(ROOT, 'wiki', 'assets')
-// `source:` is a repository-relative path (no remote URL): the upstream author asked
-// not to be named on this wiki, so the GitHub owner handle must not be emitted anywhere.
-const SRC_PREFIX = 'EXVS2MODTOOLS/docs/'
+const SRC_URL = 'https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/'
 
 const EXCLUDE_DIRS = new Set(['agent-sessions', 'superpowers', '.git'])
 const EXCLUDE_NAME = /^(AGENTS|CLAUDE|GEMINI|INDEX)\.md$|^agent-index\.md$|^CONTEXT\.md$|^\./
@@ -155,83 +153,6 @@ function extractTitle(text, fallback) {
   return fallback
 }
 
-// ------------------------------------------------- terminology: one name, VS2
-// The wiki calls the whole VS2 architecture "VS2" — earlier revisions are not given a
-// separate series name. Only prose is rewritten: inline code, fenced blocks, URLs, link
-// targets and Windows paths keep their original spelling, because they are literal
-// links / paths that must stay valid.
-
-const DEST_RENAME = {
-  'mission-research/exvs2-ob-triad-mission-architecture.md':
-    'mission-research/exvs2-triad-mission-architecture.md',
-  'msc-research/units/1001001-rx-78-2/legacy-1011-vs-ob-v27.md':
-    'msc-research/units/1001001-rx-78-2/legacy-1011-v27.md',
-}
-
-const TERM_RULES = [
-  [/（含\s*XB\s*[、,/]\s*OB）/g, ''],
-  [/\s*\(incl\.?\s*XB\s*[/,]\s*OB\)/gi, ''],
-  [/\s*\(including\s+XB\s+and\s+OB\)/gi, ''],
-  [/\s*及\s*XB\s*[/、]\s*OB/g, ''],
-  [/\bEXVS2\s+(?:Over Boost|OB)\b/g, 'VS2'],
-  [/\bXB\s*[,，、/&]\s*OB\s*(?:and|&|与|和|以及|及)\s*VS2\b/g, 'VS2'],
-  [/\bXB\s+(?:and|&|与|和)\s+OB\s+(?:and|&|与|和)\s+VS2\b/g, 'VS2'],
-  [/\bXB\s*[,，、/&]\s*OB\b/g, 'VS2'],
-  [/\bXB\s+(?:and|&|与|和)\s+OB\b/g, 'VS2'],
-  [/\bVS2\s*[/、,，]\s*(?:OB|Over Boost)\b/g, 'VS2'],
-  [/\b(?:OB|Over Boost)\s*[/、]\s*VS2\b/g, 'VS2'],
-  [/\bOverBoost\b/g, 'VS2'],
-  [/\bOver Boost\b/g, 'VS2'],
-  [/\bXtreme Boost\b/g, 'VS2'],
-  [/\bXB\b/g, 'VS2'],
-  [/\bOB\b/g, 'VS2'],
-  [/\bVS2\s*[（(]\s*\*?VS2\*?\s*[）)]/g, 'VS2'],
-  [/\bVS2\s+VS2\b/g, 'VS2'],
-]
-
-function normalizeProse(seg) {
-  const keep = []
-  const stash = (m) => `\u0000${keep.push(m) - 1}\u0000`
-  let s = seg
-    .replace(/\]\([^)]*\)/g, stash)
-    .replace(/https?:\/\/[^\s)>\]]+/g, stash)
-    .replace(/[A-Za-z]:[\\/][^\s`)]*/g, stash)
-  for (const [re, to] of TERM_RULES) s = s.replace(re, to)
-  return s.replace(/\u0000(\d+)\u0000/g, (_, i) => keep[Number(i)])
-}
-
-function normalizeTerms(line) {
-  const parts = line.split(/(`+[^`]*`+)/g)
-  return parts.map((p, i) => (i % 2 ? p : normalizeProse(p))).join('')
-}
-
-// ------------------------------------------------- author scrub: no handle on this wiki
-// The upstream author asked not to be named here. The handle is stripped from prose,
-// inline code, URLs and repo paths; the project name "EXVS2MODTOOLS" stays.
-// Order matters: longer forms first, bare handle last.
-
-const AUTHOR_SCRUB = [
-  // markdown links that point at the handle: keep the label, drop the link
-  [/\[([^\]]*)\]\(https?:\/\/(?:github\.com|buymeacoffee\.com)\/kjjkjjzyayufqza[^)]*\)/gi, '$1'],
-  [/\[([^\]]*)\]\(https?:\/\/buymeacoffee\.com\/kjjkjj[^)]*\)/gi, '$1'],
-  [/\bexvs-mod-project\b/gi, 'EXVS2MODTOOLS'],
-  [/\bEXVS Mod Project\b/g, 'EXVS2MODTOOLS'],
-  [/https?:\/\/github\.com\/kjjkjjzyayufqza\/exvs-mod-project(?:\/(?:releases|blob\/main\/docs)[^\s)`\]>]*)?/gi, 'EXVS2MODTOOLS'],
-  [/https?:\/\/buymeacoffee\.com\/kjjkjj(?:\/[^\s)`\]>]*)?/gi, 'tip link omitted'],
-  [/([A-Za-z]:\\Users\\)kjjkjj\b/gi, '$1<user>'],
-  [/\bcom\.kjjkjjzyayufqza\.exvsmod\b/gi, 'com.exvsmod.app'],
-  [/kjjkjjzyayufqza\/([A-Za-z0-9_.-]+)/gi, '$1'],
-  [/kjjkjjzyayufqza(?:'s|’s)/gi, "the upstream project's"],
-  [/by \*\*AuthorHandle\*\*\s*kjjkjjzyayufqza/gi, 'by its author (handle omitted)'],
-  [/kjjkjjzyayufqza/gi, 'the upstream project'],
-]
-
-function scrubAuthor(text) {
-  let s = text
-  for (const [re, to] of AUTHOR_SCRUB) s = s.replace(re, to)
-  return s
-}
-
 const yamlStr = (v) => JSON.stringify(v)
 const yamlList = (arr) => `[${arr.map((s) => JSON.stringify(s)).join(', ')}]`
 
@@ -252,12 +173,12 @@ for (const rel of allFiles) {
       if (end > 0) body = body.slice(body.indexOf('\n', end + 1) + 1)
     }
     const base = path.basename(rel).replace(/\.md$/, '')
-    const title = normalizeTerms(extractTitle(body, base.replace(/[-_]/g, ' ')))
+    const title = extractTitle(body, base.replace(/[-_]/g, ' '))
     const cat = categoryOf(rel, title, body)
     const lang = detectLang(body)
     const tags = tagsOf(base, title)
     const series = seriesOf(`${rel} ${title}\n${body.slice(0, 6000)}`)
-    const destRel = `${cat}/${DEST_RENAME[rel] || rel}`
+    const destRel = `${cat}/${rel}`
     docs.set(rel, { rel, abs, cat, destRel, title, lang, tags, series, body })
   } else {
     // asset: category from containing dir or root heuristic
@@ -336,10 +257,9 @@ function rewriteBody(md, fromRel) {
       continue
     }
     if (fence) { out.push(line); continue }
-    out.push(escapeVue(normalizeTerms(rewriteLine(line, fromRel))))
+    out.push(escapeVue(rewriteLine(line, fromRel)))
   }
-  // author scrub runs on the joined body so wrapped sentences still match
-  return scrubAuthor(out.join('\n'))
+  return out.join('\n')
 }
 
 if (!DRY) {
@@ -351,12 +271,12 @@ for (const d of docs.values()) {
   const body = rewriteBody(d.body, d.rel)
   const fm = [
     '---',
-    `title: ${yamlStr(scrubAuthor(d.title))}`,
+    `title: ${yamlStr(d.title)}`,
     `lang: ${yamlStr(d.lang)}`,
     `category: ${yamlStr(d.cat)}`,
     `tags: ${yamlList(d.tags)}`,
     `series: ${yamlList(d.series)}`,
-    `source: ${yamlStr(SRC_PREFIX + d.rel.split('/').map(encodeURIComponent).join('/'))}`,
+    `source: ${yamlStr(SRC_URL + d.rel.split('/').map(encodeURIComponent).join('/'))}`,
     `imported: true`,
     '---',
     '',

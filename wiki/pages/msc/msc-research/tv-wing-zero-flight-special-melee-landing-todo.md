@@ -4,7 +4,7 @@ lang: "zh"
 category: "msc"
 tags: ["nuanmb", "unit"]
 series: ["vs2"]
-source: "EXVS2MODTOOLS/docs/msc-research/tv-wing-zero-flight-special-melee-landing-todo.md"
+source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/msc-research/tv-wing-zero-flight-special-melee-landing-todo.md"
 imported: true
 ---
 # TODO：TV 飞形态特格落地 → Rebellion motion 包

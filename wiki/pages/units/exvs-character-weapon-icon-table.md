@@ -4,13 +4,13 @@ lang: "en"
 category: "units"
 tags: ["unit"]
 series: ["vs2"]
-source: "EXVS2MODTOOLS/docs/exvs-character-weapon-icon-table.md"
+source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/exvs-character-weapon-icon-table.md"
 imported: true
 ---
 # Character pack weapon HUD icons (`weapon_icon`)
 
 **Date:** 2026-08-29, revised 2026-09-02
-**Status:** E3 in-game 2026-09-02 (Rebellion bird slot 1). Folder child order is the art table. Which art a bound HUD cell draws is the bound armsparam row's `fieldBb93d195` (`0xBB93D195`), not the MSC slot index. Native loader name `imcWeaponIcon` / `imcWeaponArt` is string-pinned in VS2 `vsac27_Release.exe`. IDA HUD-widget read of that field is still not E2.
+**Status:** E3 in-game 2026-09-02 (Rebellion bird slot 1). Folder child order is the art table. Which art a bound HUD cell draws is the bound armsparam row's `fieldBb93d195` (`0xBB93D195`), not the MSC slot index. Native loader name `imcWeaponIcon` / `imcWeaponArt` is string-pinned in OB `vsac27_Release.exe`. IDA HUD-widget read of that field is still not E2.
 **Kind:** character `.fhm2d` layout / HUD presentation / armsparam
 
 ## One sentence
@@ -36,7 +36,7 @@ On-disk names are only for humans and for `fileUrl`. The game identity of “art
 
 ## How the engine uses them
 
-VS2 strings:
+OB strings:
 
 ```text
 %s/imcWeaponIcon

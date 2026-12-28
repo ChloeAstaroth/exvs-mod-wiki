@@ -4,7 +4,7 @@ lang: "zh"
 category: "msc"
 tags: ["syscall"]
 series: ["vs2"]
-source: "EXVS2MODTOOLS/docs/msc-research/movement-boost-sys46-func11-map.md"
+source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/msc-research/movement-boost-sys46-func11-map.md"
 imported: true
 ---
 # 2.c 移动 / BD / `sys_46` / `func_11` 地图
@@ -29,7 +29,7 @@ E:\XB\解包\com\file\0xBDBE6FEA\2.c
 
 外部语义来源先按 wiki 定义：
 
-- VS2 系统页说明 BD 是跳键二连，能取消射击、格斗等大多数动作，并消耗 boost gauge。
+- OverBoost 系统页说明 BD 是跳键二连，能取消射击、格斗等大多数动作，并消耗 boost gauge。
 - 初心者指南把 BD 描述为“带方向的跳键二连高速水平移动”，step 是同方向输入二连，主要用于切诱导和枪口修正。
 - 用语集也把 BD / step 归入移动和回避系动作。
 
@@ -535,8 +535,8 @@ func_967
 
 - 当前样本：`E:\XB\解包\com\file\0xBDBE6FEA\2.c`
 - Notion MSC 页：`https://app.notion.com/p/1601ebad394d8027a042df115e61b6dd`
-- VS2 wiki 系统页：`https://w.atwiki.jp/exvs2ob/pages/593.html`
-- VS2 wiki 初心者指南：`https://w.atwiki.jp/exvs2ob/pages/559.html`
-- VS2 wiki 用语集：`https://w.atwiki.jp/exvs2ob/pages/82.html`
+- OverBoost wiki 系统页：`https://w.atwiki.jp/exvs2ob/pages/593.html`
+- OverBoost wiki 初心者指南：`https://w.atwiki.jp/exvs2ob/pages/559.html`
+- OverBoost wiki 用语集：`https://w.atwiki.jp/exvs2ob/pages/82.html`
 - 仓库资料：`docs/exvs-msc-input-action-weapon-pipeline.md`、`docs/exvs-msc-syscall-47-notes.md`、`docs/exvs-msc-syscall-53-notes.md`
 

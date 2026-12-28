@@ -4,7 +4,7 @@ lang: "zh"
 category: "msc"
 tags: ["unit"]
 series: ["vs2"]
-source: "EXVS2MODTOOLS/docs/msc-research/wing-zero-rebellion-bird-melee-n-followup.md"
+source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/msc-research/wing-zero-rebellion-bird-melee-n-followup.md"
 imported: true
 ---
 # Wing Zero Rebellion：鸟形态近战全走 N（特格后格斗 `0x928ca34f`）

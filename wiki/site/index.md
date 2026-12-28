@@ -18,12 +18,9 @@ hero:
     - theme: alt
       text: Contribute
       link: /en/contributing
-    - theme: alt
-      text: Submit a mod
-      link: /en/submit
 features:
   - title: One library, four series
-    details: FB, MBON, GVS and VS2 side by side. VS2 is the main target of this library, and the whole VS2 architecture is documented under that one name.
+    details: FB, MBON, GVS and VS2 side by side. XB and OB share the VS2 architecture, so they are documented under VS2.
   - title: Bilingual by design
     details: Core pages and navigation exist in Chinese and English. Untranslated pages are flagged, and anyone can claim a translation.
   - title: Evidence first

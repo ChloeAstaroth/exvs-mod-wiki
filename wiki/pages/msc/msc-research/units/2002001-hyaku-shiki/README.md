@@ -4,7 +4,7 @@ lang: "en"
 category: "msc"
 tags: ["msc"]
 series: ["vs2"]
-source: "EXVS2MODTOOLS/docs/msc-research/units/2002001-hyaku-shiki/README.md"
+source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/msc-research/units/2002001-hyaku-shiki/README.md"
 imported: true
 ---
 # 2002001 Hyaku Shiki MSC 研究
@@ -438,7 +438,7 @@ transform entry/loop/release。
 
 ## Wiki 核对
 
-VS2 wiki 的百式页列出：
+OB wiki 的百式页列出：
 
 - 普通时有变形，复活时无变形。
 - 变形 main 与普通 main 共弹。

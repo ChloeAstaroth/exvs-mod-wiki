@@ -4,7 +4,7 @@ lang: "zh"
 category: "msc"
 tags: []
 series: ["vs2"]
-source: "EXVS2MODTOOLS/docs/msc-research/hambrabi-flight-sub-side-roll-shot.md"
+source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/msc-research/hambrabi-flight-sub-side-roll-shot.md"
 imported: true
 ---
 # ハンブラビ 変形サブ射撃「側転射撃」— 实现解剖与 Rebellion 左右移植

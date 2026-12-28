@@ -4,7 +4,7 @@ lang: "en"
 category: "archive"
 tags: []
 series: ["vs2"]
-source: "EXVS2MODTOOLS/docs/adr/0011-autoload-contract-without-research-map.md"
+source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/adr/0011-autoload-contract-without-research-map.md"
 imported: true
 ---
 # Auto-loaded files carry the contract, not the research map

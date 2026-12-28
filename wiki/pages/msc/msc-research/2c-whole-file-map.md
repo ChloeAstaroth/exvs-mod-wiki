@@ -4,7 +4,7 @@ lang: "zh"
 category: "msc"
 tags: []
 series: ["vs2"]
-source: "EXVS2MODTOOLS/docs/msc-research/2c-whole-file-map.md"
+source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/msc-research/2c-whole-file-map.md"
 imported: true
 ---
 # `0xBDBE6FEA/2.c` 全文件地图

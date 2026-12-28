@@ -4,7 +4,7 @@ lang: "zh"
 category: "msc"
 tags: ["msc"]
 series: ["vs2"]
-source: "EXVS2MODTOOLS/docs/msc-research/2026-08-27-msc-architecture-audit.md"
+source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/msc-research/2026-08-27-msc-architecture-audit.md"
 imported: true
 ---
 # MSC 研究体系审计报告（2026-08-27）

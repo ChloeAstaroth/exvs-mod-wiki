@@ -4,7 +4,7 @@ lang: "zh"
 category: "msc"
 tags: ["input"]
 series: ["vs2", "fb"]
-source: "EXVS2MODTOOLS/docs/msc-research/0c-to-2c-input-action-boundary.md"
+source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/msc-research/0c-to-2c-input-action-boundary.md"
 imported: true
 ---
 # 0.c 到 2.c：输入、action hash、BD / step 边界怎么串起来
@@ -599,7 +599,7 @@ func_98 更像“输入成立但资源不满足”的失败反馈 / empty slot /
 
 ## 11. BD / step 的边界
 
-VS2 wiki 的玩家语义：
+OverBoost wiki 的玩家语义：
 
 - BD 是跳跃键两次触发，可按方向移动，并能取消大多数射击和格斗。
 - step 是同方向输入两次，出瞬间切诱导和枪口补正。
@@ -721,9 +721,9 @@ boost_gauge / boost_dash / step fields
 - 操作手册：[msc-modder-operating-manual.md](/msc/msc-research/msc-modder-operating-manual)
 - input/action 研究旧入口：[../exvs-msc-input-action-weapon-pipeline.md](/msc/exvs-msc-input-action-weapon-pipeline)
 - 资源字段映射：[../command_mapping.md](/msc/command_mapping)
-- VS2 wiki システム：https://w.atwiki.jp/exvs2ob/pages/593.html
-- VS2 wiki テクニック：https://w.atwiki.jp/exvs2ob/pages/683.html
-- VS2 wiki 初心者指南：https://w.atwiki.jp/exvs2ob/pages/559.html
-- VS2 wiki ブーストゲージ说明：https://w.atwiki.jp/exvs2ob/pages/560.html
-- VS2 wiki 用语集：https://w.atwiki.jp/exvs2ob/pages/82.html
+- OverBoost wiki システム：https://w.atwiki.jp/exvs2ob/pages/593.html
+- OverBoost wiki テクニック：https://w.atwiki.jp/exvs2ob/pages/683.html
+- OverBoost wiki 初心者指南：https://w.atwiki.jp/exvs2ob/pages/559.html
+- OverBoost wiki ブーストゲージ说明：https://w.atwiki.jp/exvs2ob/pages/560.html
+- OverBoost wiki 用语集：https://w.atwiki.jp/exvs2ob/pages/82.html
 

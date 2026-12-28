@@ -4,7 +4,7 @@ lang: "en"
 category: "msc"
 tags: ["msc", "unit"]
 series: ["vs2"]
-source: "EXVS2MODTOOLS/docs/msc-research/units/66001001-gundam-aerial/README.md"
+source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/msc-research/units/66001001-gundam-aerial/README.md"
 imported: true
 ---
 # 66001001 Gundam Aerial MSC 研究
@@ -237,7 +237,7 @@ This explains why a simple tail-registry diff undercounts Aerial's actual action
 
 ## Current conclusion
 
-The real VS2 v27 Aerial is a 46-action external-table unit. `0.c` delegates input resolution to
+The real OB v27 Aerial is a 46-action external-table unit. `0.c` delegates input resolution to
 `sys_41` and `0x700000/1/2`; `2.c func_849` installs action and phase callbacks from raw
 `chrsysparam`; `func_973` resolves 141 phase keys; the resulting callbacks emit projectile
 families that are present in the 156-row raw `bulletparam.bin`. This is a direct code-and-binary

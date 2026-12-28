@@ -4,12 +4,12 @@ lang: "en"
 category: "tools"
 tags: ["tool"]
 series: ["vs2"]
-source: "EXVS2MODTOOLS/docs/windows-release.md"
+source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/windows-release.md"
 imported: true
 ---
 # Windows releases
 
-Agent guidance: AGENTS.md. Releases target VS2 and earlier.
+Agent guidance: AGENTS.md. Releases target OB and earlier.
 
 ## Update version files
 

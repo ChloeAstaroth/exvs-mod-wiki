@@ -4,7 +4,7 @@ lang: "en"
 category: "params"
 tags: ["param"]
 series: ["vs2"]
-source: "EXVS2MODTOOLS/docs/param-research/2026-07-25-speedparam-grade-g234.md"
+source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/param-research/2026-07-25-speedparam-grade-g234.md"
 imported: true
 ---
 # speedparam field-hash grading — group G234

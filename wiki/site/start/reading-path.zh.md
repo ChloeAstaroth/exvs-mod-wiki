@@ -14,7 +14,7 @@ order: 2
 | 改数值、解锁、调列表 | [exvs2-json CLI](/tools/exvs2-json-cli)、[Param 字段分析](/params/param_field_analysis) | [Param 实机验证清单](/params/param-in-game-verification-checklist)、标签 `#param` |
 | 改武器、动作或系统行为（MSC） | [MSC 二进制格式规格](/msc/msc-binary-format-spec)、[MSC 模组开发操作手册](/msc/msc-research/msc-modder-operating-manual) | [Syscall 处理器表](/msc/exvs-msc-syscall-handler-table)、`msc-research/` 里的函数地图 |
 | 模型、外观、贴图、动作 | [FHM2D 名称映射](/formats/fhm2d-name-mapping)、[FBX ↔ nusktb 往返](/models/fbx-blender-51-nusktb-skeleton-roundtrip) | [nuanmb 实机导入布局](/models/nuanmb-exvs2-import-in-game-layout)、[PBR 贴图校准](/models/exvs2-custom-model-pbr-map-calibration) |
-| 关卡与任务 | [VS2 Triad 任务架构](/missions/mission-research/exvs2-triad-mission-architecture)、[任务节点编辑器](/missions/mission-node-editor) | [舞台 FHM2D 重打包清单](/formats/checklist/repack-stage-fhm2d-checklist) |
+| 关卡与任务 | [OB Triad 任务架构](/missions/mission-research/exvs2-ob-triad-mission-architecture)、[任务节点编辑器](/missions/mission-node-editor) | [舞台 FHM2D 重打包清单](/formats/checklist/repack-stage-fhm2d-checklist) |
 | 跨机体移植 | 标签 [`#porting`](/tags/?tag=porting) | [跨机体 MSC 研究总览](/msc/msc-research/cross-unit-msc-research-overview) |
 | MBON / GVS 差异 | [MBON](/series/mbon)、[GVS](/series/gvs) | [MBON / GVS 工作流](/series/mbon-gvs/README) |
 | 战斗数据：判定框、弹丸、援护、cmdaction | [判定框研究](/combat/hitbox-research/README)、[弹丸类研究](/combat/projectile-class-research/README)、[援护系统](/combat/striker-research/exvs2-striker-system) | [CmdAction 研究](/combat/cmdaction-research/README) |

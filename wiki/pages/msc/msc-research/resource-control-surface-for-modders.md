@@ -4,7 +4,7 @@ lang: "zh"
 category: "msc"
 tags: ["msc"]
 series: ["vs2"]
-source: "EXVS2MODTOOLS/docs/msc-research/resource-control-surface-for-modders.md"
+source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/msc-research/resource-control-surface-for-modders.md"
 imported: true
 ---
 # MSC 资源层 patch 指南：BD / step / boost / 射击 / 格斗该改哪些表

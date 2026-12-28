@@ -4,7 +4,7 @@ lang: "en"
 category: "msc"
 tags: ["msc", "unit"]
 series: ["vs2", "fb"]
-source: "EXVS2MODTOOLS/docs/msc-research/units/33004001-age-fx/README.md"
+source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/msc-research/units/33004001-age-fx/README.md"
 imported: true
 ---
 # 33004001 Gundam AGE-FX MSC 研究

@@ -4,7 +4,7 @@ lang: "zh"
 category: "msc"
 tags: ["unit"]
 series: ["vs2"]
-source: "EXVS2MODTOOLS/docs/msc-research/delta-kai-mod-design.md"
+source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/msc-research/delta-kai-mod-design.md"
 imported: true
 ---
 # 德尔塔改（Gundam Delta Kai）MOD 武装设计稿
@@ -103,7 +103,7 @@ imported: true
 | 弹数 | **7**（用户原表） |
 | 强化中 | **不变** |
 
-Wiki 锚点（瞬变，VS2）：
+Wiki 锚点（瞬变，OB）：
 
 - 页面：`https://w.atwiki.jp/exvs2ob/pages/813.html`
 - 射 CS：足止系照射、不可弯射、弹速/粗细优秀；蓄力 CS，wiki 记累计约 217 等（**数值不强制照抄**，抄的是手感与 effect）

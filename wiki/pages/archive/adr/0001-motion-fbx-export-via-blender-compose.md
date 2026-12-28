@@ -4,7 +4,7 @@ lang: "en"
 category: "archive"
 tags: ["nuanmb", "fbx", "porting"]
 series: ["vs2"]
-source: "EXVS2MODTOOLS/docs/adr/0001-motion-fbx-export-via-blender-compose.md"
+source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/adr/0001-motion-fbx-export-via-blender-compose.md"
 imported: true
 ---
 # MotionFbxExport uses BlenderCompose, not a pure-Rust complete FBX writer

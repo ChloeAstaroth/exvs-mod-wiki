@@ -4,7 +4,7 @@ lang: "zh"
 category: "msc"
 tags: ["msc"]
 series: ["vs2"]
-source: "EXVS2MODTOOLS/docs/msc-research/2c-frame-lifecycle-human-trace.md"
+source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/msc-research/2c-frame-lifecycle-human-trace.md"
 imported: true
 ---
 # 2.c 逐帧生命周期：从玩家动作到 MSC 输出
@@ -273,7 +273,7 @@ global67/global52/global50 = route metadata
 
 源码锚点：`2.c:1325-1516`。
 
-VS2 wiki 的玩家侧语义：
+OverBoost wiki 的玩家侧语义：
 
 - BD 是跳键二连，能取消大多数射击 / 格斗，并消耗 boost。
 - step 是同方向二连，用来切诱导和枪口修正。
@@ -744,10 +744,10 @@ test cases:
 ## 9. 来源
 
 - Notion MSC 页：`https://app.notion.com/p/1601ebad394d8027a042df115e61b6dd`
-- VS2 wiki 系统页：`https://w.atwiki.jp/exvs2ob/pages/593.html`
-- VS2 wiki テクニック页：`https://w.atwiki.jp/exvs2ob/pages/683.html`
-- VS2 wiki 初心者指南：`https://w.atwiki.jp/exvs2ob/pages/560.html`
-- VS2 wiki 用语集：`https://w.atwiki.jp/exvs2ob/pages/82.html`
+- OverBoost wiki 系统页：`https://w.atwiki.jp/exvs2ob/pages/593.html`
+- OverBoost wiki テクニック页：`https://w.atwiki.jp/exvs2ob/pages/683.html`
+- OverBoost wiki 初心者指南：`https://w.atwiki.jp/exvs2ob/pages/560.html`
+- OverBoost wiki 用语集：`https://w.atwiki.jp/exvs2ob/pages/82.html`
 - 项目文档：[EXVS MSC Input -> Action Hash -> Weapon Callback Pipeline](/msc/exvs-msc-input-action-weapon-pipeline)
 - 项目文档：[EXVS MSC Syscall 4F Native Handler Notes](/msc/exvs-msc-syscall-4f-native-handler)
 

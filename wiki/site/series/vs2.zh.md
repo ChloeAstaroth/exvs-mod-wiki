@@ -1,13 +1,13 @@
 ---
-title: VS2
+title: VS2（含 XB / OB）
 lang: zh
 category: series
 order: 1
 ---
 
-# VS2 —— Extreme Vs. 2
+# VS2 —— Extreme Vs. 2（含 XB / OB）
 
-**VS2** 是本库的主战场，也是本库对整套架构的统一称呼：凡是共用 0c / 1c / 2c 分层、SSBH 容器家族与 param 布局的修订，知识都放在这一页。
+**VS2** 是本库的主战场。XB（*Xtreme Boost*）与 OB（*Over Boost*）是同一套架构的不同修订，因此知识统一放在这一页，不再分家。上游项目使用的参考镜像是 `vsac27_Release.exe`（OB v27）。
 
 ## 架构速览
 
@@ -19,7 +19,7 @@ order: 1
 
 ## 一条典型链路
 
-1. 用 EXVS2MODTOOLS 解包机体（或舞台）归档：见 [exvs2-json CLI](/tools/exvs2-json-cli) 与 [fhm2d-extract CLI](/tools/fhm2d-extract-cli)。
+1. 用 exvs-mod-project 解包机体（或舞台）归档：见 [exvs2-json CLI](/tools/exvs2-json-cli) 与 [fhm2d-extract CLI](/tools/fhm2d-extract-cli)。
 2. 在 MSC 工作区里编辑：`mscdec` 反编译 → 改类 C 源 → `msclang` 重编译。动手前先读 [MSC 二进制格式规格](/msc/msc-binary-format-spec) 和 [MSC 模组开发操作手册](/msc/msc-research/msc-modder-operating-manual)。
 3. 调用新 syscall 前查 [Syscall 处理器表](/msc/exvs-msc-syscall-handler-table)；要动的每个 hash 先在[被证伪登记](/msc/msc-research/msc-falsified-negatives-registry)里 grep 一遍。
 4. 回包并进游戏验证：静态阅读只有 E1，实机跑通才是 E3。见[证据分级与实机审计协议](/msc/msc-research/msc-evidence-grade-and-ingame-audit-protocol)。
@@ -36,5 +36,5 @@ order: 1
 | 战斗 | [判定框](/combat/hitbox-research/README) · [弹丸](/combat/projectile-class-research/README) · [援护](/combat/striker-research/exvs2-striker-system) · [CmdAction](/combat/cmdaction-research/README) |
 
 ::: warning 范围提醒
-本页所有内容仅针对 **VS2 及更早**的修订，不要用于任何仍在运营的后续版本。
+本页所有内容仅针对 **OB 及更早**的修订，不要用于任何仍在运营的后续版本。
 :::

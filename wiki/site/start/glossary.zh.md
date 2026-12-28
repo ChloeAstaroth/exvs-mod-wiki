@@ -17,8 +17,9 @@ order: 3
 | FB | *Full Boost*（PS3），上一世代；descatal 的 BoostStudio 以它的格式为优先 |
 | MBON | *Maxi Boost ON*（PS4，`CUSA15006`） |
 | GVS | *Gundam Versus*（PS4，`CUSA08379`） |
-| VS2 | *Extreme Vs. 2*，本库对整套街机 / 移植架构（含各修订）的统一称呼 |
-| IB | *Infinite Boost*，晚于 VS2 的在线运营版本，本库不覆盖 |
+| VS2 | *Extreme Vs. 2*，本库把这一套街机 / 移植架构合并写作 VS2 |
+| XB / OB | *Xtreme Boost* / *Over Boost*，VS2 架构的早期与主要修订，与 VS2 合并记录 |
+| IB | *Infinite Boost*，晚于 OB 的在线运营版本，本库不覆盖 |
 
 ## 归档与格式
 
