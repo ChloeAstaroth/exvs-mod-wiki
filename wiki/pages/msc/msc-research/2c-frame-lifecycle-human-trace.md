@@ -4,7 +4,7 @@ lang: "zh"
 category: "msc"
 tags: ["msc"]
 series: ["vs2"]
-source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/msc-research/2c-frame-lifecycle-human-trace.md"
+source: "exvs-mod-project/docs/msc-research/2c-frame-lifecycle-human-trace.md"
 imported: true
 ---
 # 2.c 逐帧生命周期：从玩家动作到 MSC 输出

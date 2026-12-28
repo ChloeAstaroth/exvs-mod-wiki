@@ -4,7 +4,7 @@ lang: "zh"
 category: "combat"
 tags: []
 series: ["vs2"]
-source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/cmdaction-research/utility-ifshotsuccess.md"
+source: "exvs-mod-project/docs/cmdaction-research/utility-ifshotsuccess.md"
 imported: true
 ---
 # Utility_IfShotSuccess：「射撃発射成功なら実行」

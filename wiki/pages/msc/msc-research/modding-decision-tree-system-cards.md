@@ -4,7 +4,7 @@ lang: "zh"
 category: "msc"
 tags: ["msc"]
 series: ["vs2"]
-source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/msc-research/modding-decision-tree-system-cards.md"
+source: "exvs-mod-project/docs/msc-research/modding-decision-tree-system-cards.md"
 imported: true
 ---
 # MSC 调用链快速决策树：从问题到可改点

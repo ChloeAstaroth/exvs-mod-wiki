@@ -4,7 +4,7 @@ lang: "en"
 category: "combat"
 tags: ["projectile"]
 series: ["vs2"]
-source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/projectile-class-research/projectile-class-tree.md"
+source: "exvs-mod-project/docs/projectile-class-research/projectile-class-tree.md"
 imported: true
 ---
 # Projectile class hierarchy (inner nodes)

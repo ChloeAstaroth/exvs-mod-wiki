@@ -4,7 +4,7 @@ lang: "en"
 category: "archive"
 tags: []
 series: ["vs2"]
-source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/adr/0004-legal-name-infinite-boost-agent-anonymity.md"
+source: "exvs-mod-project/docs/adr/0004-legal-name-infinite-boost-agent-anonymity.md"
 imported: true
 ---
 # Name Infinite Boost in full in legal text; keep agents on later-than-VS2

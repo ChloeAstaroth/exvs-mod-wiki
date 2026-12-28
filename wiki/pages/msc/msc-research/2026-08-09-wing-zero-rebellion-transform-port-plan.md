@@ -4,7 +4,7 @@ lang: "zh"
 category: "msc"
 tags: ["unit", "porting"]
 series: ["vs2"]
-source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/msc-research/2026-08-09-wing-zero-rebellion-transform-port-plan.md"
+source: "exvs-mod-project/docs/msc-research/2026-08-09-wing-zero-rebellion-transform-port-plan.md"
 imported: true
 ---
 # Wing Gundam Zero Rebellion（900000004）移植 28001001 完整变形：深度执行计划

@@ -4,7 +4,7 @@ lang: "en"
 category: "msc"
 tags: ["msc"]
 series: ["vs2", "fb"]
-source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/msc-research/units/2018001-dijeh/README.md"
+source: "exvs-mod-project/docs/msc-research/units/2018001-dijeh/README.md"
 imported: true
 ---
 # 2018001 Dijeh MSC 研究：百式 Dodai 飞行模式对照

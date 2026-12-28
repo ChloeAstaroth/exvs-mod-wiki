@@ -4,7 +4,7 @@ lang: "en"
 category: "archive"
 tags: ["nuanmb", "fbx", "porting"]
 series: ["vs2"]
-source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/adr/0002-motion-fbx-import-direct-ufbx.md"
+source: "exvs-mod-project/docs/adr/0002-motion-fbx-import-direct-ufbx.md"
 imported: true
 ---
 # MotionFbxImport reads DCC FBX directly via ufbx, without Blender or a manifest

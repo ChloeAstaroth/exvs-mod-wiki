@@ -4,7 +4,7 @@ lang: "en"
 category: "units"
 tags: ["unit"]
 series: ["vs2"]
-source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/exvs-unit-weapons-tree.md"
+source: "exvs-mod-project/docs/exvs-unit-weapons-tree.md"
 imported: true
 ---
 # EXVS2 Unit Weapons Tree — CUnitTaskAutomata System

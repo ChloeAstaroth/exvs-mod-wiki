@@ -4,7 +4,7 @@ lang: "en"
 category: "params"
 tags: ["param"]
 series: ["vs2"]
-source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/speedparam-semantic-ledger.md"
+source: "exvs-mod-project/docs/speedparam-semantic-ledger.md"
 imported: true
 ---
 # speedparam complete semantic ledger

@@ -4,7 +4,7 @@ lang: "zh"
 category: "msc"
 tags: ["unit"]
 series: ["vs2"]
-source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/msc-research/wing-zero-rebellion-flight-hit-air-hold-and-special-melee-cancel.md"
+source: "exvs-mod-project/docs/msc-research/wing-zero-rebellion-flight-hit-air-hold-and-special-melee-cancel.md"
 imported: true
 ---
 # Wing Zero Rebellion：飞行特射/变形受击下坠 + 飞行特格

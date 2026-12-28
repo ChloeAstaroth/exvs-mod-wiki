@@ -4,7 +4,7 @@ lang: "zh"
 category: "msc"
 tags: []
 series: ["vs2"]
-source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/msc-research/2c-entry-to-action-output-walkthrough.md"
+source: "exvs-mod-project/docs/msc-research/2c-entry-to-action-output-walkthrough.md"
 imported: true
 ---
 # 2.c 线性调用链 walkthrough：从 `func_1` 到可改点

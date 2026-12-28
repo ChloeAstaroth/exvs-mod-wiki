@@ -4,7 +4,7 @@ lang: "en"
 category: "combat"
 tags: ["striker"]
 series: ["vs2"]
-source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/striker-research/README.md"
+source: "exvs-mod-project/docs/striker-research/README.md"
 imported: true
 ---
 # EXVS2 Striker (援护) System Research

@@ -4,7 +4,7 @@ lang: "en"
 category: "missions"
 tags: ["mission"]
 series: ["vs2"]
-source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/mission-research/mission-graph-control-flow-go-nogo.md"
+source: "exvs-mod-project/docs/mission-research/mission-graph-control-flow-go-nogo.md"
 imported: true
 ---
 # Mission graph control flow: go / no-go (phase 2)

@@ -4,7 +4,7 @@ lang: "zh"
 category: "combat"
 tags: ["hitbox"]
 series: ["vs2"]
-source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/hitbox-research/01-melee-hitbox-architecture.md"
+source: "exvs-mod-project/docs/hitbox-research/01-melee-hitbox-architecture.md"
 imported: true
 ---
 # EXVS2 近战 Hitbox 系统 — 数据层架构与跨文件接线

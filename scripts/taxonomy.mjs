@@ -129,8 +129,8 @@ export const SERIES = [
     en: 'GVS',
     fullZh: 'Gundam Versus（PS4, CUSA08379）',
     fullEn: 'Gundam Versus (PS4, CUSA08379)',
-    descZh: 'PS4 版，支持由 kjjkjjzyayufqza 在 VS2 研究基础上完成；编辑器基本覆盖 EXVS2 Workspace 全部页签。',
-    descEn: 'PS4 release. Support is kjjkjjzyayufqza\'s own work built on VS2 research; editors cover nearly every EXVS2 Workspace tab.',
+    descZh: 'PS4 版，支持在 VS2 研究基础上完成；编辑器基本覆盖 EXVS2 Workspace 全部页签。',
+    descEn: 'PS4 release. Support is built on VS2 research; editors cover nearly every EXVS2 Workspace tab.',
     accent: 'teal',
   },
   {

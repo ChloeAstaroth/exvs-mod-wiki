@@ -4,7 +4,7 @@ lang: "en"
 category: "msc"
 tags: ["msc"]
 series: ["vs2"]
-source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/msc-research/units/66003001-darilbalde/README.md"
+source: "exvs-mod-project/docs/msc-research/units/66003001-darilbalde/README.md"
 imported: true
 ---
 # 66003001 Darilbalde MSC 研究

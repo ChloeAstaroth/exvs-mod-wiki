@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.1.3 — 2026-12-26
+
+- **移除上游作者账号名**（作者要求不在本站出现）：全站源码与构建产物中该账号名出现 0 次。
+  - 手写页（致谢、GVS 页、系列总览、什么是 EXVS MOD、下载页）与 `scripts/taxonomy.mjs` 的 GVS 描述改为「项目本身 / 项目方」，删除指向个人主页的链接；`README.md`、`LICENSE-DOCS.md`、`NOTICE`、`CHANGELOG.md`、`site.config.json` 同步清理。
+  - `scripts/import-docs.mjs` 新增 `AUTHOR_SCRUB` / `scrubAuthor()`：GitHub / BuyMeCoffee 链接、`com.<handle>.exvsmod` 包名、fork 路径、`C:\Users\<handle>\...` 本地路径、正文与标题中的账号名全部替换；以后重跑 `npm run import` 也不会带回来。
+  - 导入页 `source:` 从 GitHub URL 改为仓库相对路径（`exvs-mod-project/docs/…`）；`PageFooter.vue` 对非 URL 的 source 渲染为纯文本（带省略号与 tooltip），不再生成外链。
+- **下载页**删除「exvs-mod-project」工具行（保留 BoostStudio / Blender 两行及工具链分类入口）。
+- 重新导入并构建（248 页 / 1544 文件），部署 ESA Pages 生产环境（版本 `1798276162906221400`）。
+
 ## 0.1.2 — 2026-12-26
 
 - 全站统一以 **VS2** 统称整套架构，去掉 XB / OB 的独立叫法：
@@ -17,7 +26,7 @@
 ## 0.1.0 — 2026-12-26
 
 - 首次发布：VitePress 双语静态 Wiki（zh 默认 / en `/en/`）。
-- 导入 `kjjkjjzyayufqza/exvs-mod-project` 的 `docs/` 共 **234 篇**研究文档（排除 agent-sessions / superpowers 等内部流程文档），按 12 个分类归位，重写站内链接与附件引用，每页保留 `source:` 原始出处。
+- 导入 `exvs-mod-project` 的 `docs/` 共 **234 篇**研究文档（排除 agent-sessions / superpowers 等内部流程文档），按 12 个分类归位，重写站内链接与附件引用，每页保留 `source:` 原始出处。
 - 手写 14 个页面 × 中英：首页、什么是 EXVS MOD、阅读路线、术语表、系列总览、VS2、MBON、GVS、FB、知识库总览、标签页、下载、参与贡献、致谢与许可。
 - 标签体系：25 个受控标签（`TAG_VOCAB`）自动打标，跨分类聚合；`/tags/` 支持关键词 + 标签筛选。
 - 双语机制：`X.md` + `X.zh.md` / `X.en.md` 同目录配对；缺译页面回退原文并显示「待翻译 + 认领翻译」横幅（当前 zh 105/248、en 157/248）。

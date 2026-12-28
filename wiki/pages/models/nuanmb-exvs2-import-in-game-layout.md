@@ -4,7 +4,7 @@ lang: "en"
 category: "models"
 tags: ["nuanmb", "fbx", "ingame", "porting"]
 series: ["vs2"]
-source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/nuanmb-exvs2-import-in-game-layout.md"
+source: "exvs-mod-project/docs/nuanmb-exvs2-import-in-game-layout.md"
 imported: true
 ---
 # EXVS2 homemade NUANMB: in-game layout (FBX import)

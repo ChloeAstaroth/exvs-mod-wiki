@@ -4,7 +4,7 @@ lang: "zh"
 category: "msc"
 tags: []
 series: ["vs2"]
-source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/msc-research/func11-c000-boost-gate-map.md"
+source: "exvs-mod-project/docs/msc-research/func11-c000-boost-gate-map.md"
 imported: true
 ---
 # `func_11` / `0xc000*` boost gate 状态槽地图

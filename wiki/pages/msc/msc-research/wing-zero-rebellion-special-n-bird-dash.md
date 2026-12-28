@@ -4,7 +4,7 @@ lang: "zh"
 category: "msc"
 tags: ["unit"]
 series: ["vs2"]
-source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/msc-research/wing-zero-rebellion-special-n-bird-dash.md"
+source: "exvs-mod-project/docs/msc-research/wing-zero-rebellion-special-n-bird-dash.md"
 imported: true
 ---
 # Wing Zero Rebellion：普通形态特格接 N → 鸟冲刺（`0x928ca34f` dash）

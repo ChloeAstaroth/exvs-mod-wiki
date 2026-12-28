@@ -4,7 +4,7 @@ lang: "en"
 category: "models"
 tags: ["ssbh", "nuanmb"]
 series: ["vs2"]
-source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/ssbh-wmmt2-merge-animation-regression.md"
+source: "exvs-mod-project/docs/ssbh-wmmt2-merge-animation-regression.md"
 imported: true
 ---
 # ssbh_lib wmmt2-merge animation regression

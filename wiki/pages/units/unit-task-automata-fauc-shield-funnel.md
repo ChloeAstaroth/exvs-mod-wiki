@@ -4,7 +4,7 @@ lang: "zh"
 category: "units"
 tags: ["unit"]
 series: ["vs2"]
-source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/unit-task-automata-fauc-shield-funnel.md"
+source: "exvs-mod-project/docs/unit-task-automata-fauc-shield-funnel.md"
 imported: true
 ---
 # 全装备独角兽（FAUC）浮游盾 / 浮游武装 UnitTask 系统深度分析

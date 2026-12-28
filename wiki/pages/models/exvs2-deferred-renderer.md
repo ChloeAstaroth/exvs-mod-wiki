@@ -4,7 +4,7 @@ lang: "en"
 category: "models"
 tags: ["render"]
 series: ["vs2"]
-source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/exvs2-deferred-renderer.md"
+source: "exvs-mod-project/docs/exvs2-deferred-renderer.md"
 imported: true
 ---
 # EXVS2 deferred renderer

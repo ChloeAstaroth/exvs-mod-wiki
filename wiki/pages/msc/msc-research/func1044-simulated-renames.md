@@ -4,7 +4,7 @@ lang: "en"
 category: "msc"
 tags: []
 series: ["vs2"]
-source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/msc-research/func1044-simulated-renames.md"
+source: "exvs-mod-project/docs/msc-research/func1044-simulated-renames.md"
 imported: true
 ---
 # `func_1044` 模拟重命名稿

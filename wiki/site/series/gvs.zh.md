@@ -7,7 +7,7 @@ order: 3
 
 # GVS —— Gundam Versus（PS4, CUSA08379）
 
-GVS 是另一个 PS4 工作区。它的支持由 kjjkjjzyayufqza 在本库的 VS2 研究基础上独立完成；MBON 的格式发现仍归功于 descatal 的 BoostStudio。
+GVS 是另一个 PS4 工作区。它的支持在本库的 VS2 研究基础上独立完成；MBON 的格式发现仍归功于 descatal 的 BoostStudio。
 
 ## 工作区模型
 

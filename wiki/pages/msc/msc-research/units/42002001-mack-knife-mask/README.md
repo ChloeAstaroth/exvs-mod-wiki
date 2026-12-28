@@ -4,7 +4,7 @@ lang: "en"
 category: "msc"
 tags: ["msc"]
 series: ["vs2", "fb"]
-source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/msc-research/units/42002001-mack-knife-mask/README.md"
+source: "exvs-mod-project/docs/msc-research/units/42002001-mack-knife-mask/README.md"
 imported: true
 ---
 # 42002001 Mack Knife (Mask) MSC 研究

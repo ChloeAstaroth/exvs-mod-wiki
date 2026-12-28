@@ -4,7 +4,7 @@ lang: "en"
 category: "formats"
 tags: ["havok"]
 series: ["vs2"]
-source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/havok_hkt_to_obj.md"
+source: "exvs-mod-project/docs/havok_hkt_to_obj.md"
 imported: true
 ---
 # Havok HKT Collision Mesh (hknpCompressedMeshShape) → OBJ 转换指南

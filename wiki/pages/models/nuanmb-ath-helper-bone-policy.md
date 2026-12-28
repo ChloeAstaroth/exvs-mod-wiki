@@ -4,7 +4,7 @@ lang: "en"
 category: "models"
 tags: ["nusktb", "nuanmb"]
 series: ["vs2"]
-source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/nuanmb-ath-helper-bone-policy.md"
+source: "exvs-mod-project/docs/nuanmb-ath-helper-bone-policy.md"
 imported: true
 ---
 # NUANMB `ATH_*` helper-bone policy

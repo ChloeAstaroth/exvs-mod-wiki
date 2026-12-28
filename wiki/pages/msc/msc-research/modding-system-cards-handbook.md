@@ -4,7 +4,7 @@ lang: "zh"
 category: "msc"
 tags: ["msc"]
 series: ["vs2"]
-source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/msc-research/modding-system-cards-handbook.md"
+source: "exvs-mod-project/docs/msc-research/modding-system-cards-handbook.md"
 imported: true
 ---
 # MSC 模组开发系统卡片手册

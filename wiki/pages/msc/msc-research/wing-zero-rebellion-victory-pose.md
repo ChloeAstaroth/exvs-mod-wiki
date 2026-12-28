@@ -4,7 +4,7 @@ lang: "en"
 category: "msc"
 tags: ["unit"]
 series: ["vs2"]
-source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/msc-research/wing-zero-rebellion-victory-pose.md"
+source: "exvs-mod-project/docs/msc-research/wing-zero-rebellion-victory-pose.md"
 imported: true
 ---
 # Wing Zero Rebellion：胜利 pose 怎么接线、怎么再加一条

@@ -4,7 +4,7 @@ lang: "en"
 category: "msc"
 tags: ["msc"]
 series: ["vs2", "mbon", "fb"]
-source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/msc-research/units/1001001-rx-78-2/legacy-1011-vs-ob-v27.md"
+source: "exvs-mod-project/docs/msc-research/units/1001001-rx-78-2/legacy-1011-vs-ob-v27.md"
 imported: true
 ---
 # RX-78-2 legacy 1011 与 VS2 v27 MSC 跨版本对比

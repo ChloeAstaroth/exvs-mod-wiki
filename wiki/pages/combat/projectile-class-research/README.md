@@ -4,7 +4,7 @@ lang: "zh"
 category: "combat"
 tags: ["projectile", "unit"]
 series: ["vs2"]
-source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/projectile-class-research/README.md"
+source: "exvs-mod-project/docs/projectile-class-research/README.md"
 imported: true
 ---
 # 弹体类（Projectile UnitTask Class）全目录与机制报告（VS2 v27）

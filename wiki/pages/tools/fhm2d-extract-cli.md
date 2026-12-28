@@ -4,7 +4,7 @@ lang: "en"
 category: "tools"
 tags: ["fhm2d", "tool"]
 series: ["vs2"]
-source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/fhm2d-extract-cli.md"
+source: "exvs-mod-project/docs/fhm2d-extract-cli.md"
 imported: true
 ---
 # FHM2D Extract CLI (`fhm2d-extract`)

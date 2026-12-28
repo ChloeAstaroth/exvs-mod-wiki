@@ -4,7 +4,7 @@ lang: "en"
 category: "msc"
 tags: ["syscall", "striker", "unit"]
 series: ["vs2"]
-source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/msc-research/sys51-independent-striker-vs-automata.md"
+source: "exvs-mod-project/docs/msc-research/sys51-independent-striker-vs-automata.md"
 imported: true
 ---
 # Two EXVS2 special-summon systems: independent striker vs automata
