@@ -1,11 +1,11 @@
 # Changelog
 
-## 0.2.6 — 2026-12-28（本地）
+## 0.2.6 — 2026-12-28（已部署）
 
 - **新增双语投稿入口** `wiki/site/submit.zh.md` / `submit.md`（`/submit`、`/en/submit`）：站内表单（类型、系列、标题、署名、概要、下载/资料链接、许可与两项确认），本地校验后生成预填 GitHub Issue 链接并支持一键复制投稿正文；纯前端，无后端或从访客收集的数据。
 - 新增 `.github/ISSUE_TEMPLATE/submission.yml`（自动打 `submission` / `needs-review` 标签）、`config.yml` 投稿入口、`.vitepress/theme/components/SubmissionForm.vue`；新增 `wiki/public/submissions.json` 作为「已收录投稿」列表数据源，审核通过的条目加一行即会在网页显示，并在 `CONTRIBUTING.md` 写明维护者审核步骤。
 - 导航、侧栏「站点」分组、首页按钮与联系页加入投稿入口；`new-page.yml` 的 VS2 选项移除 XB/OB 字样，仅保留 `VS2`。
-- 已 `npm run build` 验证（252 页、无死链），中英文投稿页与 `/submissions.json` 产物齐全；部署与 GitHub 同步见后续更新。
+- 已 `npm run build` 验证（252 页、无死链），部署 ESA Pages 生产版本 `1798452971998567873`；线上实测 `/submit`、`/en/submit`、`/submissions.json` 与首页均 200，表单与「已收录投稿」区块渲染正常；改动已同步至 GitHub 仓库。
 
 ## 0.2.5 — 2026-12-27（已部署）
 
