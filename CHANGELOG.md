@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.2.4 — 2026-12-26（已部署）
+
+- **下载页**：EXVS2modtools 行补上真实仓库链接 `https://github.com/ChloeAstaroth/EXVS2MODTOOLS`，「获取方式」指向其 Releases，移除「链接待补充」（中英文）。
+- **新增双语联系页** `wiki/site/contact.zh.md` / `.md`（`/contact`、`/en/contact`）：只列用户 GitHub 主页、EXVS2MODTOOLS 仓库与 Issues，说明可联系的事项（纠错、工具问题、版权/移除请求）；导航与侧栏「站点」分组新增入口。
+- 免责声明第七节的「联系」改为指向 `/contact` 的可点击链接并加样式；右上角 GitHub 图标改为 `https://github.com/ChloeAstaroth`；`site.config.json` 新增 `contact.github`，`repo.owner` 改为 `ChloeAstaroth`（wiki 仓库尚未创建，页脚「编辑此页」链接待推送后生效）。
+- 已构建并部署 ESA Pages，生产版本 `1798291870865696055`，预览 token 至 22:31；线上实测首页、联系页、下载页均 200，链接与文案正确。
+- **域名绑定进展**：`ListSites` 查到站点 `exvs2mod.online` 仍为 `pending`（CNAME 接入，`VerifyCode=verify_3ef47faaf6d29db75f20265ff64a4bb7`，`CnameZone=a1.initnn.com`）；`domain add` 返回 `ActiveSiteNotExist`，子账号调用云解析 API 返回 `Forbidden.RAM`，公共 DNS 查域名为 NXDOMAIN。需用户先在注册商处添加 `_esaauth` TXT 并确认域名 NS 生效。
+
 ## 0.2.3 — 2026-12-26（已部署）
 
 - 将 0.2.1 / 0.2.2 的本地改动一并发布到 ESA Pages 生产环境：知识库「神采飞扬的研究记录」按钮、双语研究记录页、修复后的免责声明弹窗。
