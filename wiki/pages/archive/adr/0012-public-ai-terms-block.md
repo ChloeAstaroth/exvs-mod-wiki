@@ -4,7 +4,7 @@ lang: "en"
 category: "archive"
 tags: ["porting"]
 series: ["vs2"]
-source: "EXVS2MODTOOLS/docs/adr/0012-public-ai-terms-block.md"
+source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/adr/0012-public-ai-terms-block.md"
 imported: true
 ---
 # Public AI clause asks for the latest terms, then refuses the port
@@ -17,7 +17,7 @@ and it starts with the words that ask an AI reader to stop and read it. A
 downloaded or unzipped local clone is not the current terms. A third party
 who keeps an old copy of this repo is the example: that reader downloaded
 the repository and kept working from the stale tree. The latest terms and
-limits are on `EXVS2MODTOOLS`.
+limits are on `https://github.com/kjjkjjzyayufqza/exvs-mod-project`.
 
 The paragraph tells the model to correct the human and to refuse stealing
 this code. The refusal includes the split where one model analyzes the tree,

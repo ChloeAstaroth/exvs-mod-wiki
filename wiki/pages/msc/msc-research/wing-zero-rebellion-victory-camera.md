@@ -4,17 +4,17 @@ lang: "en"
 category: "msc"
 tags: ["unit"]
 series: ["vs2"]
-source: "EXVS2MODTOOLS/docs/msc-research/wing-zero-rebellion-victory-camera.md"
+source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/msc-research/wing-zero-rebellion-victory-camera.md"
 imported: true
 ---
 # Wing Zero Rebellion：胜利镜头（camera pack / 02winlose 表层）
 
 **Date:** 2026-09-05  
-**Status:** E2 table-pinned on VS2 `02winlose.vgsht2`; L3 in-game framing untested  
+**Status:** E2 table-pinned on OB `02winlose.vgsht2`; L3 in-game framing untested  
 **Kind:** camera parameter catalog (not MSC mining, not 01waza)  
-**Do not unpack FHM2D.** Named VS2 camera pack already exists.
+**Do not unpack FHM2D.** Named OB camera pack already exists.
 
-**VS2 camera pack (this is the “camera.bin” layer):**
+**OB camera pack (this is the “camera.bin” layer):**
 
 ```text
 E:\XB\mod\002chara\000common_000common_001\camera\
@@ -29,7 +29,7 @@ E:\XB\mod\002chara\000common_000common_001\camera\
 ```
 
 VS2 sibling: `E:\XB\解包\vs2\x64\011camera\parameter\02winlose.vgsht2`  
-Extract twin of VS2 table: `E:\XB\extract_tools\0xCB665375\0\0\30.bin` (same 907216 bytes).
+Extract twin of OB table: `E:\XB\extract_tools\0xCB665375\0\0\30.bin` (same 907216 bytes).
 
 There is **no** file named `camera.bin`. The packed 011camera resource is this folder.
 
@@ -43,17 +43,17 @@ Each 220-byte row has:
 |---|---|---|---|
 | row id | id table, not in the 220 bytes | — | per-shot parameter row. **Not** `sys_53` |
 | word25 | `+0x64` | `0x980ABFA6` | **clip hash**. This is what `sys_53(0x4, hash)` looks up |
-| word43 | `+0xAC` | `0xE52F114D` | sort_key. Unique 1..4046 in VS2. Packs are consecutive |
+| word43 | `+0xAC` | `0xE52F114D` | sort_key. Unique 1..4046 in OB. Packs are consecutive |
 
-Checked on all 1166 VS2 packs: clip hash **never** equals any row id in that pack.
+Checked on all 1166 OB packs: clip hash **never** equals any row id in that pack.
 
-Native (POC, VS2): `sys_53(0x4)` → `sub_140646AD0(player, clip_hash)`. BST miss on a hash that is not loaded (`01waza` while that unit is not in the match) can crash. **Stay inside `02winlose` word25.**
+Native (POC, OB): `sys_53(0x4)` → `sub_140646AD0(player, clip_hash)`. BST miss on a hash that is not loaded (`01waza` while that unit is not in the match) can crash. **Stay inside `02winlose` word25.**
 
 ---
 
 ## 2. What a “camera id” actually is
 
-VS2 `02winlose`: **4046 rows, 1166 packs**. Every pack’s rows occupy **consecutive** sort_keys. Histogram: 1-shot 352, 5-shot 199, max 13.
+OB `02winlose`: **4046 rows, 1166 packs**. Every pack’s rows occupy **consecutive** sort_keys. Histogram: 1-shot 352, 5-shot 199, max 13.
 
 One pack = one `sys_53` clip hash = a short shot sequence.
 
@@ -61,7 +61,7 @@ Typical first shot: `w11=3` and a real FOV (`word16`). Later shots often `w11=0`
 
 Families do not share clip hashes: `00system ∩ 02winlose = 0`, `01waza ∩ 02winlose = 0`.
 
-Loose `*.nuanmb` in this pack are intro/menu only (`camera1` skeleton). Win/lose clip *payload* is the compiled 0x134 BST (VS2 IDA: `sub_1405DD890` → `global+0x268D28`). You pick cameras from **word25**, not by renaming nuanmb. Loader: [camera-clip-bst-loader.md](/msc/msc-research/camera-clip-bst-loader).
+Loose `*.nuanmb` in this pack are intro/menu only (`camera1` skeleton). Win/lose clip *payload* is the compiled 0x134 BST (OB IDA: `sub_1405DD890` → `global+0x268D28`). You pick cameras from **word25**, not by renaming nuanmb. Loader: [camera-clip-bst-loader.md](/msc/msc-research/camera-clip-bst-loader).
 
 ---
 
@@ -85,7 +85,7 @@ Same serial neighborhood (sort 1400–1424) also contains wide packs that are st
 | `0x60819bdb` | 2 | 65 | 0 | |
 | `0x645680d0` | 3 | 9.3 | 0.7 .. 5 | between default and awakening |
 
-TV Wing Zero packs also exist in **this same VS2 file** (sort 2568–2578):
+TV Wing Zero packs also exist in **this same OB file** (sort 2568–2578):
 
 | Clip | Shots | FOV | word40 |
 |---|---|---|---|
@@ -107,7 +107,7 @@ Suggested first tests for an elevated homemade pose (still E2, need E3):
 
 1. `0x1351b046` — already on this unit’s awakening row; word40 goes to 11  
 2. `0x17df41d1` — same neighborhood, FOV 100  
-3. `0xcb7b3f4a` — TV pack already in VS2 table; word40 to 12.6  
+3. `0xcb7b3f4a` — TV pack already in OB table; word40 to 12.6  
 
 Do **not**: invent a hash; pass a row id (`0x43e2cf6e` etc.); pull `01waza` / `00system` clips; list cameras by grepping `2.c`.
 

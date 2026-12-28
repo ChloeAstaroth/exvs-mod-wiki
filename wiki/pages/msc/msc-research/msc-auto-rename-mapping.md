@@ -4,7 +4,7 @@ lang: "zh"
 category: "msc"
 tags: ["msc"]
 series: ["vs2"]
-source: "EXVS2MODTOOLS/docs/msc-research/msc-auto-rename-mapping.md"
+source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/msc-research/msc-auto-rename-mapping.md"
 imported: true
 ---
 # MSC Auto Rename Mapping

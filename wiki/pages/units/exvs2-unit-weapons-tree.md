@@ -4,7 +4,7 @@ lang: "en"
 category: "units"
 tags: ["unit"]
 series: ["vs2"]
-source: "EXVS2MODTOOLS/docs/exvs2-unit-weapons-tree.md"
+source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/exvs2-unit-weapons-tree.md"
 imported: true
 ---
 # EXVS2 Unit Weapons Tree (Auto-Generated)

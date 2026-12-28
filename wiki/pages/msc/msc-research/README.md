@@ -4,7 +4,7 @@ lang: "zh"
 category: "msc"
 tags: ["msc", "param"]
 series: ["vs2"]
-source: "EXVS2MODTOOLS/docs/msc-research/README.md"
+source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/msc-research/README.md"
 imported: true
 ---
 # MSC Research 入口：以真实 `.c` 与 raw Param 为证据
@@ -24,7 +24,7 @@ imported: true
 > 先 `python tools/msc_research_catalog.py --match "<关键词>"`，不要把本 README 当 cluster catalog 扫目录。
 
 
-> Provenance warning：本目录多数早期深挖文档基于 BDBE patch 前快照；当前 `E:\XB\解包\com\file\0xBDBE6FEA\2.c/2.dscex` 已含 2026-06-19 Delta Kai AI patch。旧 generated analysis/overlay/resolved-label 工作流已删除并废弃；除非有明确必要，不再用 generated JSON 作为研究输入。当前研究直接读取 `.c`、原始 Param 与资源二进制；真实 VS2 v27 Delta Plus 证据改用 `0x04AD9F33 + 0x5556A52B`。
+> Provenance warning：本目录多数早期深挖文档基于 BDBE patch 前快照；当前 `E:\XB\解包\com\file\0xBDBE6FEA\2.c/2.dscex` 已含 2026-06-19 Delta Kai AI patch。旧 generated analysis/overlay/resolved-label 工作流已删除并废弃；除非有明确必要，不再用 generated JSON 作为研究输入。当前研究直接读取 `.c`、原始 Param 与资源二进制；真实 OB v27 Delta Plus 证据改用 `0x04AD9F33 + 0x5556A52B`。
 
 这组笔记用于继续研究 EXVS MSC 系统，当前样本是：
 
@@ -77,9 +77,9 @@ AI 新增符号还必须使用逆向语义名，不能新建 `global777` 这类�
 
 如果当前问题是“Delta Plus 主射为什么 2 连射、为什么空弹后手动换弹，以及怎样改成 RX-78-2 那样单发 + 自动回弹”，看 [Delta Plus 主射调用链与 RX-78-2 风格自动回弹方案](/msc/msc-research/delta-plus-main-shot-rx78-style-auto-reload)。它把 wiki 行为、`0.c` 空弹分支、`2.c` 主射/换弹 action、RX 对比和 patch 步骤放在同一页。
 
-Delta Plus 当前 VS2 v27 的独立机体页见 [15004001 Delta Plus MSC 研究](/msc/msc-research/units/15004001-delta-plus/README)。该页直接读取 `0x04AD9F33` 的 `0.c/1.c/2.c` 与 `0x5556A52B` raw Param，证明 classic selector 下主射、手动装填、CS、副射、Jesta assist、Waverider rush、变形主射/副射/特射与速度行的代表闭环；不使用 generated analysis JSON。
+Delta Plus 当前 OB v27 的独立机体页见 [15004001 Delta Plus MSC 研究](/msc/msc-research/units/15004001-delta-plus/README)。该页直接读取 `0x04AD9F33` 的 `0.c/1.c/2.c` 与 `0x5556A52B` raw Param，证明 classic selector 下主射、手动装填、CS、副射、Jesta assist、Waverider rush、变形主射/副射/特射与速度行的代表闭环；不使用 generated analysis JSON。
 
-Hyaku Shiki 当前 VS2 v27 的独立机体页见 [2002001 Hyaku Shiki MSC 研究](/msc/msc-research/units/2002001-hyaku-shiki/README)。该页直接读取 `0x43BB8719` 的 `0.c/1.c/2.c` 与 `0x1240BD01` raw Param，证明 classic selector 下 Dodai flight mode 的 `0.c` 进入 gate、common transform controller、百式 slot callback、Dodai loadout/release projectile 与复活态禁变形闭环；不使用 generated JSON。
+Hyaku Shiki 当前 OB v27 的独立机体页见 [2002001 Hyaku Shiki MSC 研究](/msc/msc-research/units/2002001-hyaku-shiki/README)。该页直接读取 `0x43BB8719` 的 `0.c/1.c/2.c` 与 `0x1240BD01` raw Param，证明 classic selector 下 Dodai flight mode 的 `0.c` 进入 gate、common transform controller、百式 slot callback、Dodai loadout/release projectile 与复活态禁变形闭环；不使用 generated JSON。
 
 **Gyan 飞行 Dodai 特射移植（hash `0x7B65B9B7`）：** 先看 [2026-07-10 session handoff](/msc/msc-research/gyan-dodai-session-2026-07-10-handoff)（瞄准 yaw/pitch、惯性 `func_615`、RELEASE 卡死 `func_14` 门、DRIVER 只 `func_599`）。背景路由见 [gyan-dodai-special-shot-action-port.md](/msc/msc-research/gyan-dodai-special-shot-action-port)；瞄准字段对照见 [gyan-dodai-throw-aim-at-enemy-analysis.md](/msc/msc-research/gyan-dodai-throw-aim-at-enemy-analysis)。
 
@@ -87,11 +87,11 @@ Hyaku Shiki 当前 VS2 v27 的独立机体页见 [2002001 Hyaku Shiki MSC 研究
 
 工作树：`E:\XB\mod\040msc\001gundam_005gyan00_001_N2_rocket_mod\`（及历史 `gundam_005gyan00_modified`）；百式对照：`E:\XB\mod\040msc\002zgundm_002hyaksk_001\`。
 
-RX-78-2 当前 VS2 v27 的独立机体页见 [1001001 RX-78-2 Gundam MSC 研究](/msc/msc-research/units/1001001-rx-78-2/README)。该页从 Character ID Table 定位 `0xF22E425D + 0xA3D57845`，重新抽取并直接读取三份 `.c`，把主射、CS、Bazooka、assist、Hammer、Beam Javelin 三段和 Last Shooting projectile 段连到原始 arms/bullet Param row。
+RX-78-2 当前 OB v27 的独立机体页见 [1001001 RX-78-2 Gundam MSC 研究](/msc/msc-research/units/1001001-rx-78-2/README)。该页从 Character ID Table 定位 `0xF22E425D + 0xA3D57845`，重新抽取并直接读取三份 `.c`，把主射、CS、Bazooka、assist、Hammer、Beam Javelin 三段和 Last Shooting projectile 段连到原始 arms/bullet Param row。
 
-G-Self 当前 VS2 v27 的独立机体页见 [42001001 G-Self MSC 研究](/msc/msc-research/units/42001001-g-self/README)。该页直接读取 `0x72CD747F` 的 `0.c/1.c/2.c` 与 `0x23364E67` raw Param，证明 classic selector 下 Space / Reflector stored/deployed / Assault 四状态候选、主射、CS 与 Assault Pack 多段 projectile family；不使用 generated analysis JSON。
+G-Self 当前 OB v27 的独立机体页见 [42001001 G-Self MSC 研究](/msc/msc-research/units/42001001-g-self/README)。该页直接读取 `0x72CD747F` 的 `0.c/1.c/2.c` 与 `0x23364E67` raw Param，证明 classic selector 下 Space / Reflector stored/deployed / Assault 四状态候选、主射、CS 与 Assault Pack 多段 projectile family；不使用 generated analysis JSON。
 
-Mack Knife（Mask）当前 VS2 v27 的独立机体页见 [42002001 Mack Knife MSC 研究](/msc/msc-research/units/42002001-mack-knife-mask/README)。该页直接读取 `0xC33AA885` 的 `0.c/1.c/2.c` 与 `0x92C1929D` raw Param，证明 classic selector 下 normal / Long-Range Booster 两个本地状态、slot 1/2 loadout bridge，以及 Beam Vulcan、Plasma Claw、Grenade Launcher 候选链；不使用 generated analysis JSON。
+Mack Knife（Mask）当前 OB v27 的独立机体页见 [42002001 Mack Knife MSC 研究](/msc/msc-research/units/42002001-mack-knife-mask/README)。该页直接读取 `0xC33AA885` 的 `0.c/1.c/2.c` 与 `0x92C1929D` raw Param，证明 classic selector 下 normal / Long-Range Booster 两个本地状态、slot 1/2 loadout bridge，以及 Beam Vulcan、Plasma Claw、Grenade Launcher 候选链；不使用 generated analysis JSON。
 
 真正的 Aerial 是 `66001001`。独立机体页见 [66001001 Gundam Aerial MSC 研究](/msc/msc-research/units/66001001-gundam-aerial/README)。该页直接读取 `0x19CE466D` 的 `0.c/1.c/2.c` 与 `0x48357C75` raw Param，证明 46-action external Param table、动态 action/phase registry、slot-1/slot-5 多弹体族与 raw bullet rows；不使用 generated analysis JSON。
 
@@ -99,11 +99,11 @@ Gundam Pharact 是 `66002001`。独立机体页见 [66002001 Gundam Pharact MSC 
 
 Darilbalde 是 `66003001`。独立机体页见 [66003001 Darilbalde MSC 研究](/msc/msc-research/units/66003001-darilbalde/README)。该页直接读取 `0x39DD42B7` 的 `0.c/1.c/2.c` 与 `0x682678AF` raw Param，证明 43-action external Param table、四枚 Gusser Ishvara deployment/manual/auto-release 状态机、scatter/mine 分槽、Daya Ambicar detach/restore 屏障链与格斗派生图；不使用 generated JSON。
 
-Unicorn 当前 VS2 v27 的独立机体页见 [15001001 Unicorn MSC 研究](/msc/msc-research/units/15001001-unicorn/README)。该页直接读取 `0x0B180D9E` 的 `0.c/1.c/2.c` 与 `0x5AE33786` raw Param，证明 Unicorn/Destroy 主形态轴、两套 loadout、代表射击/援护、NT-D 和觉醒技强制换装链；不使用 generated analysis JSON。
+Unicorn 当前 OB v27 的独立机体页见 [15001001 Unicorn MSC 研究](/msc/msc-research/units/15001001-unicorn/README)。该页直接读取 `0x0B180D9E` 的 `0.c/1.c/2.c` 与 `0x5AE33786` raw Param，证明 Unicorn/Destroy 主形态轴、两套 loadout、代表射击/援护、NT-D 和觉醒技强制换装链；不使用 generated analysis JSON。
 
-Kshatriya 当前 VS2 v27 的独立机体页见 [15002001 Kshatriya MSC 研究](/msc/msc-research/units/15002001-kshatriya/README)。该页直接读取 `0x3724E360` 的 `0.c/1.c/2.c` 与 `0x66DFD978` raw Param，证明普通态/Besserung 状态轴、5-to-3 arms loadout、character/speed 双行切换，以及 98 个 projectile literal 全量命中；不使用 generated JSON。
+Kshatriya 当前 OB v27 的独立机体页见 [15002001 Kshatriya MSC 研究](/msc/msc-research/units/15002001-kshatriya/README)。该页直接读取 `0x3724E360` 的 `0.c/1.c/2.c` 与 `0x66DFD978` raw Param，证明普通态/Besserung 状态轴、5-to-3 arms loadout、character/speed 双行切换，以及 98 个 projectile literal 全量命中；不使用 generated JSON。
 
-Sinanju 当前 VS2 v27 的独立机体页见 [15003001 Sinanju MSC 研究](/msc/msc-research/units/15003001-sinanju/README)。该页直接读取 `0xCF8FC16A` 的 `0.c/1.c/2.c` 与 `0x9E74FB72` raw Param，证明 classic selector 下主射、CS、格斗 CS、四向 Bazooka、Rozen Zulu assist、Meteor Kick 与 `赤い彗星の再来` 时限强化的代表闭环；不使用 generated analysis JSON。
+Sinanju 当前 OB v27 的独立机体页见 [15003001 Sinanju MSC 研究](/msc/msc-research/units/15003001-sinanju/README)。该页直接读取 `0xCF8FC16A` 的 `0.c/1.c/2.c` 与 `0x9E74FB72` raw Param，证明 classic selector 下主射、CS、格斗 CS、四向 Bazooka、Rozen Zulu assist、Meteor Kick 与 `赤い彗星の再来` 时限强化的代表闭环；不使用 generated analysis JSON。
 
 如果当前问题是“右边第三槽为什么红、特射援护/浮游炮怎样扣槽、Delta Kai clone 后 slot 2 为什么不可用、背包浮游炮怎么发射和锁定”，看 [Delta Kai 浮游炮 / 援护 slot 2 调用链研究](/msc/msc-research/delta-kai-funnel-assist-slot2)。它把 `0.c` 输入 gate、`2.c` 特射 `sys_51`、slot 2 armsparam、HUD 红槽维护和 `connect funnel to backpack` 的风险放在同一页。
 
@@ -168,8 +168,8 @@ Sinanju 当前 VS2 v27 的独立机体页见 [15003001 Sinanju MSC 研究](/msc/
    - external Param action-table 样本；已经开始按 `0.c -> chrsysparam row -> 2.c group callback` 直接追代码。
 24. [1001001 RX-78-2 Gundam MSC 研究](/msc/msc-research/units/1001001-rx-78-2/README)
    - classic local selector 样本；直接按 `0.c input -> action hash -> 2.c callback -> arms/bullet row` 追代码。
-25. [RX-78-2 legacy 1011 与 VS2 v27 跨版本对比](/msc/msc-research/units/1001001-rx-78-2/legacy-1011-v27)
-   - 直接读取旧 `.c` 的 29 x 128 embedded B4AC、113-key resolver 与 VS2 selector/Param；明确旧文件是 MBON-derived、FB-compatible 且混入 VS2 Burst 的人工改造样本。
+25. [RX-78-2 legacy 1011 与 OB v27 跨版本对比](/msc/msc-research/units/1001001-rx-78-2/legacy-1011-vs-ob-v27)
+   - 直接读取旧 `.c` 的 29 x 128 embedded B4AC、113-key resolver 与 OB selector/Param；明确旧文件是 MBON-derived、FB-compatible 且混入 XB Burst 的人工改造样本。
 26. [15002001 Kshatriya MSC 研究](/msc/msc-research/units/15002001-kshatriya/README)
    - classic local selector 样本；普通态/Besserung runtime field、5-to-3 arms loadout、双 Param 行和 98/98 projectile literal bridge 已直接读 `.c` 与 raw Param。
 27. [2002001 Hyaku Shiki MSC 研究](/msc/msc-research/units/2002001-hyaku-shiki/README)

@@ -4,7 +4,7 @@ lang: "zh"
 category: "msc"
 tags: ["msc"]
 series: ["vs2"]
-source: "EXVS2MODTOOLS/docs/msc-research/notion-msc-cross-reference.md"
+source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/msc-research/notion-msc-cross-reference.md"
 imported: true
 ---
 # Notion MSC 页交叉索引
@@ -162,7 +162,7 @@ sys_51(0x20000, 0, 0x2, assistIndex, type)
 当前 `2.c` 对应证据：
 
 - 直接扫描当前 `2.c`，`sys_51` 静态调用共 36 次。
-- `ACTION_AC_SPECIAL_SHOT_DIRECTIONAL` 和 lock-switch special shot family 是优先检查区域，因为 VS2 wiki 的デルタプラス特射是ジェスタ呼出。
+- `ACTION_AC_SPECIAL_SHOT_DIRECTIONAL` 和 lock-switch special shot family 是优先检查区域，因为 OverBoost wiki 的デルタプラス特射是ジェスタ呼出。
 
 当前结论：
 

@@ -12,19 +12,21 @@ LICENSE-DOCS.md). Site code is MIT-licensed (see LICENSE).
 
 Attribution — imported documentation
 ------------------------------------
-234 research documents under wiki/pages/ are imported from the docs/ directory
-of EXVS2MODTOOLS. The author asked not to be named on this wiki, so the
-handle is intentionally omitted and the project name is used for attribution.
+234 research documents under wiki/pages/ are imported from:
 
-Each imported page keeps a `source:` frontmatter path pointing at the original
-file inside that project's docs/ directory. Author documentation there is published
+  EXVS Mod Project by kjjkjjzyayufqza
+  https://github.com/kjjkjjzyayufqza/exvs-mod-project
+  EXVS-MOD-PROJECT-AUTHOR:kjjkjjzyayufqza
+
+Each imported page keeps a `source:` frontmatter link to the original file in
+that repository's docs/ directory. Author documentation there is published
 under CC BY-NC-SA 4.0. The program source of that project is source-available
 under PolyForm Shield 1.0.0 (not OSI open source) and is NOT redistributed
 here; this wiki is not a competing product.
 
 Attribution — research and tooling
 -----------------------------------
-descatal — EXVS modding research and tools that made later VS2 work
+descatal — EXVS modding research and tools that made later Over Boost work
 possible. Every MBON format finding comes from BoostStudio (reimplemented, not
 copied). FB binary format specs referenced on the FB series page are the
 Kaitai .ksy files of that project.
@@ -40,7 +42,8 @@ and surrounding tooling. Credit belongs upstream.
   ultimate_tex            https://github.com/ScanMountGoat/ultimate_tex
   nutexb (upstream)       https://github.com/ScanMountGoat/nutexb
   SSBHLib (predecessor)   https://github.com/Ploaj/SSBHLib
-  forks used upstream     ssbh_lib, nutexb (same projects, forked for VS2)
+  forks used upstream     https://github.com/kjjkjjzyayufqza/ssbh_lib
+                          https://github.com/kjjkjjzyayufqza/nutexb
 
 jam1garner MSC series — MSC bytecode as a documented language; EXVS2 MSC tools
 start from that line.
@@ -54,6 +57,7 @@ inspired the model preview's visual style.
 
 Scope
 -----
-Covered revisions: FB, MBON, GVS, VS2. Revisions later than VS2 that are still
-operated as a live arcade or online service are out of scope; this repository
-does not publish or accept offsets, addresses or modification methods for them.
+Covered revisions: FB, MBON, GVS, VS2 (including XB and OB). Revisions later
+than OB that are still operated as a live arcade or online service are out of
+scope; this repository does not publish or accept offsets, addresses or
+modification methods for them.

@@ -4,7 +4,7 @@ lang: "zh"
 category: "msc"
 tags: ["msc", "ingame"]
 series: ["vs2"]
-source: "EXVS2MODTOOLS/docs/msc-research/msc-evidence-grade-and-ingame-audit-protocol.md"
+source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/msc-research/msc-evidence-grade-and-ingame-audit-protocol.md"
 imported: true
 ---
 # MSC 证据分级与实机审计协议

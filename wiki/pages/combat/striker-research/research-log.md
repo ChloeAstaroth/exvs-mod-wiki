@@ -4,7 +4,7 @@ lang: "en"
 category: "combat"
 tags: ["striker"]
 series: ["vs2"]
-source: "EXVS2MODTOOLS/docs/striker-research/research-log.md"
+source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/striker-research/research-log.md"
 imported: true
 ---
 # Striker research — step log
@@ -17,10 +17,10 @@ Reference roots used:
 |---|---|
 | `E:\XB\解包\vs2\x64` | EXVS2 (arcade VS2) unpacked tree, folder names intact |
 | `E:\XB\解包\vs2\meta` | `0xHASH_meta.bin` — original build paths per package |
-| `E:\OBHK0.3_v27\data\x64\dplcache_release` | VS2 v27 live package store (19119 `.fhm2d`) |
-| `E:\OBHK0.3_v27\data\x64\mod` | VS2 v27 mod override store (3734 files) |
-| `E:\XB\解包\com\file` | VS2 modding workspace (already-extracted packages) |
-| `E:\XB\mod\040msc` | VS2 MSC workspace, decompiled `0.c` / `2.c` per unit |
+| `E:\OBHK0.3_v27\data\x64\dplcache_release` | OB v27 live package store (19119 `.fhm2d`) |
+| `E:\OBHK0.3_v27\data\x64\mod` | OB v27 mod override store (3734 files) |
+| `E:\XB\解包\com\file` | OB modding workspace (already-extracted packages) |
+| `E:\XB\mod\040msc` | OB MSC workspace, decompiled `0.c` / `2.c` per unit |
 | `E:\ob_unit\ob_v27_unit.json` | unitId -> 6 package hashes (derived; verify before use) |
 
 ---
@@ -47,7 +47,7 @@ Every non-zero record value is `5xxxxxxxx`. **[PROVEN]** by the arithmetic
 identity `striker_id == 500000000 + unit_id` holding for the aliased rows
 (e.g. `28011001 -> 528001001`).
 
-## L-03 — VS2 v27 has its own, larger strikertable
+## L-03 — OB v27 has its own, larger strikertable
 
 Package `0xFEEB79F0` = `x64/041cpm/striker/strikertable` (from the generated
 name map, later confirmed against the vs2 meta path convention).
@@ -57,7 +57,7 @@ E:\OBHK0.3_v27\data\x64\dplcache_release\0xFEEB79F0.fhm2d   1339 B packed
 -> 1844 B  magic=0xCEABB8A9 count=151 stride=8
 ```
 
-VS2 = 78 rows, VS2 v27 = 151 rows.
+VS2 = 78 rows, OB v27 = 151 rows.
 
 `E:\XB\解包\com\file\0xFEEB79F0\0.bin` is a **modified** copy (152 rows:
 `+66004001, +66005001, -21013001`). The dplcache one is the base truth.
@@ -115,7 +115,7 @@ create new content — see L-09.
 
 ## L-06 — an "independent" striker is a complete unit
 
-`516001001` (= Wing Gundam Zero EW as a striker) in the live VS2 store:
+`516001001` (= Wing Gundam Zero EW as a striker) in the live OB store:
 
 | Route | Hash | Size |
 |---|---|---:|
@@ -140,7 +140,7 @@ carries `0.c` 66.9 KB and `2.c` 533.2 KB (host: 63.0 KB / 612.2 KB).
 `ob_v27_unit.json` marks `501705001` as `constModelExists: false`, but
 `E:\OBHK0.3_v27\data\x64\dplcache_release\0x00BC54B9.fhm2d` exists and is
 6 775 657 bytes. Re-checked every referenced striker directly against the
-directory instead: of the 154 strikers referenced by the vanilla VS2 table,
+directory instead: of the 154 strikers referenced by the vanilla OB table,
 **153 have all four own packages present**; only `520005001` is missing
 everything, and it is referenced only by the custom unit `999027001`.
 
@@ -184,7 +184,7 @@ Package `0x036B9E67` (project code already calls it that:
 `src/services/testEditorWorkspace/contentCatalog.test.ts`,
 `src/page/TestEditor/components/CharacterIdTableView.tsx`).
 
-Vanilla VS2 v27, extracted from `dplcache_release`:
+Vanilla OB v27, extracted from `dplcache_release`:
 
 ```
 magic=0xCEABB8A9  size=26940  count=961  entrySize=24
@@ -304,7 +304,7 @@ reduced at all.
 
 Nine GUI image kinds under `x64/009gui/image/ms/` are named
 `<kind>_<series3>_<unit3>_<variant3>`. Across 2280 VS2-meta packs the series
-buckets are `001..068` with **no `5xx`**, and no `unit >= 700`. The VS2
+buckets are `001..068` with **no `5xx`**, and no `unit >= 700`. The OB
 workspace `009gui/ms_ms_s_structure.json` (275 entries) agrees: series `016`
 only has units `001..004`.
 

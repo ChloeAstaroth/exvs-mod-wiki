@@ -4,7 +4,7 @@ lang: "zh"
 category: "msc"
 tags: ["unit", "porting"]
 series: ["vs2"]
-source: "EXVS2MODTOOLS/docs/msc-research/2026-08-09-wing-zero-rebellion-transform-port-plan.md"
+source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/msc-research/2026-08-09-wing-zero-rebellion-transform-port-plan.md"
 imported: true
 ---
 # Wing Gundam Zero Rebellion（900000004）移植 28001001 完整变形：深度执行计划
@@ -637,7 +637,7 @@ Sound 缺失不应阻塞形态/运动闭包验证，但最终“完整表现”�
 - source 六类资源的 size/SHA-256；
 - target 六目录的 before 清单。
 
-门槛：source 路径与结构已通过；进入写入阶段时补 target before 清单。不再混用 main、`_ad47e15a`、VS2、GX 变体。
+门槛：source 路径与结构已通过；进入写入阶段时补 target before 清单。不再混用 main、`_ad47e15a`、XB、GX 变体。
 
 ### Phase 1：source 复核与映射冻结
 

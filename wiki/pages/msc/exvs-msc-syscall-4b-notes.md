@@ -4,7 +4,7 @@ lang: "en"
 category: "msc"
 tags: ["msc", "syscall"]
 series: ["vs2"]
-source: "EXVS2MODTOOLS/docs/exvs-msc-syscall-4b-notes.md"
+source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/exvs-msc-syscall-4b-notes.md"
 imported: true
 ---
 # EXVS MSC Syscall 4B Investigation Notes

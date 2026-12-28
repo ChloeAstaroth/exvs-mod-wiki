@@ -1,19 +1,19 @@
 ---
-title: "VS2 援护（Striker）系统"
+title: "EXVS2 Over Boost 援护（Striker）系统"
 lang: "zh"
 category: "combat"
 tags: ["striker"]
 series: ["vs2"]
-source: "EXVS2MODTOOLS/docs/striker-research/exvs2-striker-system.md"
+source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/striker-research/exvs2-striker-system.md"
 imported: true
 ---
-# VS2 援护（Striker）系统
+# EXVS2 Over Boost 援护（Striker）系统
 
 目标读者：要在 **Wing Gundam Zero EW（`16001001`）** 上再挂一台援护机的 modder。
 
 证据等级见 `README.md`。本文所有 **[PROVEN]** 条目的复现命令在 `research-log.md`。
 
-> **术语更正（重要）**：本文里说的「VS2 v27」指
+> **术语更正（重要）**：本文里说的「OB v27」指
 > `E:\OBHK0.3_v27\data\x64\dplcache_release`。它**不是纯净街机数据** ——
 > 它的 `character_id_table` 里已经有 `999001001 … 999704001` 一整段自定义 id，
 > `strikertable` 里也已经有 `999022001 / 999027001 / 999047001` 三行。
@@ -24,7 +24,7 @@ imported: true
 
 ## 0. 一句话结论
 
-> 在 VS2 v27 里，**一台援护机 = 一个独立的角色 ID（`5` 开头 9 位）**，它在
+> 在 OB v27 里，**一台援护机 = 一个独立的角色 ID（`5` 开头 9 位）**，它在
 > `character_id_table` 里拥有和普通机体**完全同构的 6 个资源包引用**，在
 > `strikertable` 里被某台主机体的 slot1/slot2 引用，在
 > `foroutgamearmsparam_striker` 里拥有一行出场配置。
@@ -84,7 +84,7 @@ imported: true
 每行两个 u32 = **援护栏位 1 / 栏位 2 的 striker id**，`0` 表示该栏位空。
 两个值相同表示两个栏位放同一台（游戏里就是「只有一个选择」）。
 
-文件长度必须精确等于 `0x20 + count*4 + count*8`；VS2 的 968B / VS2 的 1844B
+文件长度必须精确等于 `0x20 + count*4 + count*8`；VS2 的 968B / OB 的 1844B
 都精确闭合。**[PROVEN]**
 
 版本对比：
@@ -92,7 +92,7 @@ imported: true
 | 版本 | 文件 | 行数 |
 |---|---|---:|
 | EXVS2 (VS2) | `E:\XB\解包\vs2\x64\041cpm\striker\strikertable.vgsht1` | 78 |
-| VS2 v27 | `dplcache_release\0xFEEB79F0.fhm2d` | 151 |
+| OB v27 | `dplcache_release\0xFEEB79F0.fhm2d` | 151 |
 
 > ⚠️ `E:\XB\解包\com\file\0xFEEB79F0\0.bin` 是**已被改过**的副本（152 行，
 > 多了 `66004001`/`66005001`，少了 `21013001`）。做基线对比请用 dplcache 里的。
@@ -143,7 +143,7 @@ imported: true
 
 | 来源 | 行数 | 其中 striker id |
 |---|---:|---:|
-| **vanilla VS2 v27**（`dplcache_release\0x036B9E67.fhm2d` → 26 940 B） | **961** | 406 |
+| **vanilla OB v27**（`dplcache_release\0x036B9E67.fhm2d` → 26 940 B） | **961** | 406 |
 | 工作区改造版（`E:\XB\解包\com\file\012list\character_id_table\`，47 492 B） | 1695 | 406 |
 
 `0x20 + count*4 + count*0x18 == file_size` 在两份上都精确闭合，id 数组均严格升序。
@@ -267,7 +267,7 @@ CRC32.str(`${id}_ALEO`) / `_AMMO` / `_MSC` / `_ANIME`
 
 ### 6.1 独立援护（游戏本体的标准做法）
 
-`516001001`（Wing Zero EW 作为援护）在 VS2 v27 实盘里：
+`516001001`（Wing Zero EW 作为援护）在 OB v27 实盘里：
 
 | 槽位 | 哈希 | 大小 |
 |---|---|---:|
@@ -289,7 +289,7 @@ hitgroupiddef  interactionid  projectile_depiction_table  speedparam
 （`E:\XB\mod\040msc\516gundmw_001wgzero_001`）`0.c` 66.9 KB、`2.c` 533.2 KB —— 与
 主机体（63.0 KB / 612.2 KB）同一量级。**[PROVEN]**
 
-vanilla VS2 v27 里 strikertable 引用的 154 台援护，**153 台**都是这种形态。
+vanilla OB v27 里 strikertable 引用的 154 台援护，**153 台**都是这种形态。
 （唯一例外 `520005001` 四个包全缺，且只被自定义机体 `999027001` 引用 ——
 那是一条坏掉的 mod 行，可作反面教材。）
 
@@ -487,7 +487,7 @@ play 49004001 74/304  arms=12  bullet=47      STRK 549002001  69/284  arms=1  bu
 
 ## 8. Wing Zero EW 的现状
 
-vanilla VS2 v27 `strikertable`：
+vanilla OB v27 `strikertable`：
 
 ```
 16001001  ウイングガンダムゼロ（EW版）  →  slot1 = 516003001（トールギスⅢ 援护）
@@ -713,7 +713,7 @@ dplcache_release\0xDFD38C70.fhm2d -> 解出 0.bin  216.7 KB
    * `009gui/image/ms/*` 的九类图标（`ms_crs / ms_igh_r / ms_mn / ms_ms_l /
      ms_ms_s / ms_vs_l / ms_vs_r / ms_vs_s_l / ms_vs_s_r`）一律按
      `<kind>_<系列3位>_<机体3位>_<变体3位>` 命名，**没有任何 `5xx` 系列、
-     也没有任何 `>=700` 的机体位**。VS2 名表（2280 个包）和 VS2 的
+     也没有任何 `>=700` 的机体位**。VS2 名表（2280 个包）和 OB 的
      `ms_ms_s_structure.json`（275 项）双向确认。**[PROVEN]**
    * ⇒ 援护要么复用「去掉首位 5」得到的基础机体图标（对 `516003001` 成立，
      但对 `528705001` 这种没有可选版本的就不成立），要么另有一套没找到的资产。

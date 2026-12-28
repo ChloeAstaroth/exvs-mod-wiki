@@ -4,7 +4,7 @@ lang: "en"
 category: "missions"
 tags: ["param", "porting"]
 series: ["vs2", "gvs"]
-source: "EXVS2MODTOOLS/docs/gvs-map-parameter-migration-notes.md"
+source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/gvs-map-parameter-migration-notes.md"
 imported: true
 ---
 # GVS Map Parameter Migration Notes

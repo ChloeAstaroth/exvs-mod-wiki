@@ -22,21 +22,21 @@ EXVS MOD 指修改《机动战士高达 EXTREME VS.》系列游戏的数据，�
 ## 需要准备什么
 
 - 一份自有的游戏 dump。本库不提供，也不托管游戏本体、密钥或提取出来的原始资源。
-- 编辑器与命令行工具：EXVS2MODTOOLS，带 `mscdec` / `msclang`、`exvs2-json`、`fhm2d-extract` 等工具。
+- 编辑器与命令行工具：[exvs-mod-project](https://github.com/kjjkjjzyayufqza/exvs-mod-project)，带 `mscdec` / `msclang`、`exvs2-json`、`fhm2d-extract` 等工具。
 - Blender，用于模型 / 动作的 FBX 往返；可选 IDA 或 Ghidra 做原生层验证。
 - 耐心与备份：改之前先备份，先在训练场 / 离线验证，确认没问题再谈联机。
 
 ## 本库覆盖哪些作品
 
-FB、MBON、GVS、VS2。凡是共用 **VS2 架构**（同一套 0c/1c/2c 脚本分层与 SSBH 容器）的内容，统一写进 [VS2](/series/vs2)，不再按修订分家；各代平台、格式与工具的差异见 [系列总览与对照](/series/)。
+FB、MBON、GVS、VS2。其中 **XB、OB 与 VS2 是同一套架构**（同一套 0c/1c/2c 脚本分层与 SSBH 容器），所以本库统一写进 [VS2](/series/vs2)，不再单开页面；各代平台、格式与工具的差异见 [系列总览与对照](/series/)。
 
 ::: warning 范围声明
-本库**只覆盖 VS2 及更早的修订**（FB / MBON / GVS / VS2）。晚于 VS2、仍在运营的版本不在覆盖范围内，本库不提供、也不接受针对它的地址、偏移或修改方法。这与上游 EXVS2MODTOOLS 的 `ACCEPTABLE_USE.md` 一致。
+本库**只覆盖 Over Boost 及更早的修订**（FB / MBON / GVS / VS2 及 XB / OB）。晚于 OB、仍在运营的版本不在覆盖范围内，本库不提供、也不接受针对它的地址、偏移或修改方法。这与上游 exvs-mod-project 的 `ACCEPTABLE_USE.md` 一致。
 :::
 
 ## 非官方声明
 
-本库是爱好者资料，与万代南梦宫、日升无关。文档内容来自 EXVS2MODTOOLS 的 docs（CC BY-NC-SA 4.0）以及 [descatal/BoostStudio](https://github.com/descatal/BoostStudio) 等社区成果，转载引用请保留署名。
+本库是爱好者资料，与万代南梦宫、日升无关。文档内容来自 [exvs-mod-project](https://github.com/kjjkjjzyayufqza/exvs-mod-project) 的 docs（CC BY-NC-SA 4.0）以及 [descatal/BoostStudio](https://github.com/descatal/BoostStudio) 等社区成果，转载引用请保留署名。
 
 ## 接下来
 

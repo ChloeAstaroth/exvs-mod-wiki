@@ -4,12 +4,12 @@ lang: "en"
 category: "combat"
 tags: ["striker"]
 series: ["vs2"]
-source: "EXVS2MODTOOLS/docs/striker-research/README.md"
+source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/striker-research/README.md"
 imported: true
 ---
 # EXVS2 Striker (援护) System Research
 
-Research home for the VS2 striker/assist system.
+Research home for the EXVS2 Over Boost striker/assist system.
 
 | File | Role |
 |---|---|

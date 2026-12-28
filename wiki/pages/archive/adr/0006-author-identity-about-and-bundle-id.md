@@ -4,18 +4,19 @@ lang: "en"
 category: "archive"
 tags: []
 series: ["vs2"]
-source: "EXVS2MODTOOLS/docs/adr/0006-author-identity-about-and-bundle-id.md"
+source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/adr/0006-author-identity-about-and-bundle-id.md"
 imported: true
 ---
 # Author identity in the app: handle, About page, bundle id, avatar icon
 
 Status: accepted (2026-09-01)
 
-The shipped app is **ProductName** EXVS2MODTOOLS by its author (handle omitted). The native **BundleId** changes from the generic Tauri
-`com.tauri.app.extract` to `com.exvsmod.app`. Identity is a
+The shipped app is **ProductName** EXVS Mod Project by **AuthorHandle**
+kjjkjjzyayufqza. The native **BundleId** changes from the generic Tauri
+`com.tauri.app.extract` to `com.kjjkjjzyayufqza.exvsmod`. Identity is a
 dedicated **AboutPage**, not a Config subsection, not the window title, and
 not the top bar. **SupportHome** is the GitHub repository.
-**BuyMeACoffee** (`tip link omitted`) is the GitHub tip
+**BuyMeACoffee** (`https://buymeacoffee.com/kjjkjj`) is the GitHub tip
 channel: README button, `.github/FUNDING.yml` Sponsor listing, and the
 repository website. It is not an About-page control and does not replace
 SupportHome.

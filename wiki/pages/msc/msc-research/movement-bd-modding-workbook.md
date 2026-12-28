@@ -4,7 +4,7 @@ lang: "zh"
 category: "msc"
 tags: []
 series: ["vs2"]
-source: "EXVS2MODTOOLS/docs/msc-research/movement-bd-modding-workbook.md"
+source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/msc-research/movement-bd-modding-workbook.md"
 imported: true
 ---
 # BD / 移动 / `sys_46` 模组开发工作簿
@@ -44,7 +44,7 @@ E:\XB\解包\com\file\0xBDBE6FEA\2.c
 
 ## 1. 玩家语义到脚本层
 
-VS2 wiki 的玩家语义可以作为命名参照：
+OverBoost wiki 的玩家语义可以作为命名参照：
 
 - BD 是跳键二连，能取消大多数射击 / 格斗，并消耗 boost。
 - step 是同方向输入二连，用来切诱导和枪口修正。
@@ -86,8 +86,8 @@ raw input / boost gauge / step / BD
 | boost 上限 | `boost_gauge_capacity` | `0x0B9EBECE` | `[0,500]` |
 | BD 初速 | `boost_dash_initial_speed` | `0x11FFDDB4` | `[60,220]` |
 | BD 持续速度 | `boost_dash_sustained_speed` | `0x2EAE942B` | `[220,312]` |
-| BD 起始帧 | `boost_dash_startup_frame` | `0x4031CB84` | VS2-only |
-| BD 恢复帧 | `boost_dash_recovery_frame` | `0x41DABEC5` | VS2-only |
+| BD 起始帧 | `boost_dash_startup_frame` | `0x4031CB84` | OB-only |
+| BD 恢复帧 | `boost_dash_recovery_frame` | `0x41DABEC5` | OB-only |
 | BD 距离 | `boost_dash_distance` | `0x5481CCF4` | `[140,330]` |
 | BD 持续帧 | `boost_dash_duration_frame` | `0xA49287B9` | `[240,588]` |
 | BD 次数上限 | `boost_dash_count` | `0xE590DFE2` | `[0,8]` |
@@ -588,9 +588,9 @@ tests:
 - 当前源码：`E:\XB\解包\com\file\0xBDBE6FEA\2.c`
 - `speed_param` 字段：[command_mapping.md](/msc/command_mapping)
 - Notion MSC 页：`https://app.notion.com/p/1601ebad394d8027a042df115e61b6dd`
-- VS2 wiki システム：`https://w.atwiki.jp/exvs2ob/pages/593.html`
-- VS2 wiki テクニック：`https://w.atwiki.jp/exvs2ob/pages/683.html`
-- VS2 wiki 初心者指南：`https://w.atwiki.jp/exvs2ob/pages/560.html`
+- OverBoost wiki システム：`https://w.atwiki.jp/exvs2ob/pages/593.html`
+- OverBoost wiki テクニック：`https://w.atwiki.jp/exvs2ob/pages/683.html`
+- OverBoost wiki 初心者指南：`https://w.atwiki.jp/exvs2ob/pages/560.html`
 - [2.c 移动 / BD / `sys_46` / `func_11` 地图](/msc/msc-research/movement-boost-sys46-func11-map)
 - `sys_46` 脚本侧参数地图：动作内移动怎么读、怎么改
 - [`func_11` / `0xc000*` boost gate 状态槽地图](/msc/msc-research/func11-c000-boost-gate-map)

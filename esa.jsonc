@@ -1,8 +1,0 @@
-{
-  "name": "exvs-mod-wiki",
-  "description": "EXVS Mod Wiki - bilingual knowledge library for Gundam Extreme Vs. modding",
-  "assets": {
-    "directory": "./dist",
-    "notFoundStrategy": "404Page"
-  }
-}

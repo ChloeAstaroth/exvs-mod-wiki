@@ -4,7 +4,7 @@ lang: "en"
 category: "missions"
 tags: ["stage"]
 series: ["vs2"]
-source: "EXVS2MODTOOLS/docs/scene-stage-disk-layout.md"
+source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/scene-stage-disk-layout.md"
 imported: true
 ---
 # Scene Stage Disk Layout & File Reorganization

@@ -4,16 +4,16 @@ lang: "en"
 category: "msc"
 tags: ["tool"]
 series: ["vs2"]
-source: "EXVS2MODTOOLS/docs/msc-research/camera-clip-bst-loader.md"
+source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/msc-research/camera-clip-bst-loader.md"
 imported: true
 ---
 # Camera clip BST loader (battle path)
 
 **Date:** 2026-09-05  
-**Status:** E2 VS2 IDA (`vsac27_Release.exe`) + disk tables; L3 playback untested  
+**Status:** E2 OB IDA (`vsac27_Release.exe`) + disk tables; L3 playback untested  
 **Kind:** native camera loader (not MSC `X.c`, not a Three.js preview)  
-**Do not unpack FHM2D.** Named VS2 camera pack already exists.  
-**IDA:** `ida-47280` / `E:\OBHK0.3_v27\vsac27_Release.exe.i64` (in-scope VS2 only).
+**Do not unpack FHM2D.** Named OB camera pack already exists.  
+**IDA:** `ida-47280` / `E:\OBHK0.3_v27\vsac27_Release.exe.i64` (in-scope OB only).
 
 Victory-camera *selection* stays in [wing-zero-rebellion-victory-camera.md](/msc/msc-research/wing-zero-rebellion-victory-camera). This note is the **payload / BST** question: what `sys_53(0x4, hash)` actually binds.
 
@@ -26,13 +26,13 @@ Victory-camera *selection* stays in [wing-zero-rebellion-victory-camera.md](/msc
 | **Menu / god** | `sub_140987F20(this, resourceHandle, …)` → `sub_140677410` → `sub_140677450` | loose `*.nuanmb` + `camera_motion.nusktb` (`camera1` / `cameraShape1`) | `VDK::GAM::CCameraMotion` |
 | **Battle / winlose / waza** | `sys_53(0x4)` → `sub_140682BF0` case 4 → `sub_14063F270(controller, 3)` → `sub_140646AD0(player, clip_hash, strength, 0)` | four `camera/parameters/*.vgsht2` **only** | clip BST at `qword_1421155D0+0x268D28` |
 
-VS2 pack: `E:\XB\mod\002chara\000common_000common_001\camera\`.
+OB pack: `E:\XB\mod\002chara\000common_000common_001\camera\`.
 
 `big.nuanmb` strings are `camera1`, `FarClip`, `FieldOfView`, `NearClip`, `Rotate`, `Translate`. That is the **menu** skeleton, not a winlose clip.
 
 ---
 
-## 2. Disk scan (E1, VS2 files)
+## 2. Disk scan (E1, OB files)
 
 Script: `tmp/camera-bst/scan_bst_payload.py`. Report: `tmp/camera-bst/bst_payload_scan.txt`.
 
@@ -95,7 +95,7 @@ call sub_1405DD890                ; rcx=tree, rdx=begin, r8=end
 - `entryBase[i] = compiled_row*`; `entryBase[20]` = count; **throws `bad_alloc` if count >= 20**
 - destructor `sub_1405A87D0` tears down `a1+2526376` (same offset on the singleton)
 
-So: one BST node per clip hash, one segment pointer per compiled shot, max **20** shots per hash. VS2 `02winlose` max pack length 13 sits under that cap. POC `ValidateAnimEntry`’s “count > 8192” is the **linear pool** limit, not the per-key cap.
+So: one BST node per clip hash, one segment pointer per compiled shot, max **20** shots per hash. OB `02winlose` max pack length 13 sits under that cap. POC `ValidateAnimEntry`’s “count > 8192” is the **linear pool** limit, not the per-key cap.
 
 `sub_140646AD0` stores `entryBase` at `player+5952`, then scans `*(row+8)` (compiled firstShot `0x4AF79689`) into `player+184`.
 
@@ -111,7 +111,7 @@ So: one BST node per clip hash, one segment pointer per compiled shot, max **20*
 | +20 | `0xC27FA594` | f32; NaN→0 |
 | +24 | `0x0C779808` | 7-way remap |
 | +28 | `0x42ACFE7D` | **segment duration**; `647290` compares segment clock to this |
-| +32 | `0xC488848F` | `646C20` `elem+32`; **VS2 all four families are 0** |
+| +32 | `0xC488848F` | `646C20` `elem+32`; **OB all four families are 0** |
 | +36 | `0x9C5FA5E6` | `647290`: `== 10` picks an alternate look-at path |
 | +40 | `0x796CB7B3` | |
 | +44 | `0xE4DE8A17` | `646C20` compares `== 1` / `== 2` |
@@ -194,7 +194,7 @@ Later segments with NaN v0 (`block+24 == 1`) keep the previous live value.
 
 If **any** of pitch/yaw/FOV `+24` is set, `646C20` rebuilds a basis via `644930` + `atan2`. If the FOV block’s v0 was NaN (`row+152`), that path **overwrites** `+472` with look-at **distance** (optionally scaled when `row+68 == 1`). Authored FOV (Rebellion first shot = 11) does not take that overwrite.
 
-VS2 disk: `0xC488848F` is **0 on every row** of all four families. Shipped battle clips never start `CCameraMotion` here. Menu/god stays `sub_140987F20`.
+OB disk: `0xC488848F` is **0 on every row** of all four families. Shipped battle clips never start `CCameraMotion` here. Menu/god stays `sub_140987F20`.
 
 `646C20` snapshots `a1[29/30]` into `a1[32/33].i32[0]` (`+512..+528`) for the mode-1 interpolators.
 
@@ -204,7 +204,7 @@ Skip if `player+580 == 2` (done).
 
 Each tick:
 
-1. `player+536 += dt` (segment clock) and `player+532 += dt` (clip clock). `dt` is `player+540` (`a1[33].f32[3]`). **Not written by `646C20` / `646AD0`.** Same addend is used for duration, so duration is in dt-units. VS2 table integers (60 / 25 / 430) look like frame counts **if** the outer tick stores `~1` per call; that store is still L2. Do not ship “seconds”.
+1. `player+536 += dt` (segment clock) and `player+532 += dt` (clip clock). `dt` is `player+540` (`a1[33].f32[3]`). **Not written by `646C20` / `646AD0`.** Same addend is used for duration, so duration is in dt-units. OB table integers (60 / 25 / 430) look like frame counts **if** the outer tick stores `~1` per call; that store is still L2. Do not ship “seconds”.
 2. If `player+5960` (CCameraMotion*) is set, `6783B0(motion, segment_clock)` — dead on shipped tables.
 3. `row = entryBase[currentIndex]`; `647590(player, row)` updates the five channels.
 4. Optional early-out `644D70`: if compiled `+64 > 0` (and inner `+60` missing or smaller), end the clip when world distance² exceeds `(int)(+64)²`. Flag byte includes `*(row+56) | controller`.
@@ -277,7 +277,7 @@ POC default hook hash `0x7EB6FE0E` is an `00system` clip (3 shots), not a winlos
 2. Resolved in §5.1: dest `+128` (the "FOV" overlay) is the eye distance, the third-radian block is a roll, block4 is the field of view.
 3. Resolved in §5.1: the look-at is origin + offset (Y up is `0xD20F0173`); "FOV 11" was a distance of 11.
 4. L3: in-match `entryBase[20]` for `0xFD5FD16A` should be **5**; `player+5960` should stay 0.
-5. Whether a **modded** nonzero `0xC488848F` can attach a real `CCameraMotion` / nuanmb. Shipped VS2 rows never do.
+5. Whether a **modded** nonzero `0xC488848F` can attach a real `CCameraMotion` / nuanmb. Shipped OB rows never do.
 
 ---
 
@@ -292,7 +292,7 @@ The table editor's viewport follows §5.1 (`evalCameraClip.ts`):
 - Editor **view zoom** (`cameraTablePreviewViewZoom`) narrows the rendered field of view only; it never changes authored data.
 - The legacy key names `fov*` / `ch3*` / `ch4*` / `offset` in `CAM_CMD` stay because they are exported JSON field names; their meaning is distance / roll / field of view / offset Y start.
 
-Shipped VS2 battle clips are compiled 0x134 parameter playback. `646C20` does not start `CCameraMotion` when `0xC488848F == 0`, and every VS2 row is 0. Channel eval (`646C20` copies + `647590`) is E2 from asm; dt units are still L2. Keep the table editor as the shipped surface until an in-game H/P/F on framing.
+Shipped OB battle clips are compiled 0x134 parameter playback. `646C20` does not start `CCameraMotion` when `0xC488848F == 0`, and every OB row is 0. Channel eval (`646C20` copies + `647590`) is E2 from asm; dt units are still L2. Keep the table editor as the shipped surface until an in-game H/P/F on framing.
 
 Do **not**: invent clip hashes; pass row ids to `sys_53`; treat menu nuanmb as winlose clips; flip common-pack `read_only`; unpack `0xCB665375` again.
 

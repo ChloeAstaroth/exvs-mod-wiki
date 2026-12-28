@@ -4,7 +4,7 @@ lang: "zh"
 category: "msc"
 tags: ["msc", "syscall", "ida"]
 series: ["vs2"]
-source: "EXVS2MODTOOLS/docs/exvs-msc-syscall-4f-native-handler.md"
+source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/exvs-msc-syscall-4f-native-handler.md"
 imported: true
 ---
 # EXVS MSC Syscall 4F Native Handler Notes

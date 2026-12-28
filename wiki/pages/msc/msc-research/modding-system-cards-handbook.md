@@ -4,7 +4,7 @@ lang: "zh"
 category: "msc"
 tags: ["msc"]
 series: ["vs2"]
-source: "EXVS2MODTOOLS/docs/msc-research/modding-system-cards-handbook.md"
+source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/msc-research/modding-system-cards-handbook.md"
 imported: true
 ---
 # MSC 模组开发系统卡片手册
@@ -394,7 +394,7 @@ ACTION_B_MELEE
 BD、step、boost、overheat 和取消路线怎么落到脚本？
 ```
 
-VS2 wiki 语义：
+OverBoost wiki 语义：
 
 - BD 用跳键二连触发，能取消多数射击和格斗。
 - BD、step、上升、变形、部分武装都会消耗 boost。
@@ -706,8 +706,8 @@ Overlay 记录建议：
 - 当前样本：`E:\XB\解包\com\file\0xBDBE6FEA\2.c`
 - 当前源码：`E:\XB\解包\com\file\0xBDBE6FEA\2.c`
 - Notion MSC 页：`https://app.notion.com/p/1601ebad394d8027a042df115e61b6dd`
-- VS2 wiki 系统页：`https://w.atwiki.jp/exvs2ob/pages/593.html`
-- VS2 wiki 初心者指南 / BR ズンダ：`https://w.atwiki.jp/exvs2ob/pages/560.html`
+- OverBoost wiki 系统页：`https://w.atwiki.jp/exvs2ob/pages/593.html`
+- OverBoost wiki 初心者指南 / BR ズンダ：`https://w.atwiki.jp/exvs2ob/pages/560.html`
 - [逆向者第一小时：打开 `2.c` 后怎么读到可改点](/msc/msc-research/2c-first-hour-source-reading-roadmap)
 - [2.c 逐帧生命周期：从玩家动作到 MSC 输出](/msc/msc-research/2c-frame-lifecycle-human-trace)
 - `sys_46` 脚本侧参数地图：动作内移动怎么读、怎么改

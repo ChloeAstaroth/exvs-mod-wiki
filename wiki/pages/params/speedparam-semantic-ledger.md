@@ -4,7 +4,7 @@ lang: "en"
 category: "params"
 tags: ["param"]
 series: ["vs2"]
-source: "EXVS2MODTOOLS/docs/speedparam-semantic-ledger.md"
+source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/speedparam-semantic-ledger.md"
 imported: true
 ---
 # speedparam complete semantic ledger
@@ -26,7 +26,7 @@ imported: true
 > `python tools/check_param_name_evidence.py` after touching any of these files.
 
 Date: 2026-07-14  
-Scope: all 74 descriptors in the VS2 304-byte `speedparam` row  
+Scope: all 74 descriptors in the OB 304-byte `speedparam` row  
 Status: **historical** — pre-audit claim record, retained for provenance only
 
 ## Evidence model
@@ -136,7 +136,7 @@ descriptor offsets rather than deriving offsets from `index * 4`.
 
 ## Transform-unit cross-check
 
-The real VS2 Hyaku Shiki file supplies a positive/negative control pair:
+The real OB Hyaku Shiki file supplies a positive/negative control pair:
 
 | Row | Action label | Transform status | Ten transform-control fields |
 |---|---|---|---|
@@ -175,7 +175,7 @@ speed = speed + 0x0CF37AD7
 speed = min(speed, 0x95FA2B6D)
 ```
 
-Three read-only real VS2 rows (`DIJEH0`, `PHARCT`, and `DABALD`) contain the
+Three read-only real OB rows (`DIJEH0`, `PHARCT`, and `DABALD`) contain the
 same values: initial `30`, delta `320`, terminal `350`. Their one-step closure
 supports the arithmetic roles without assigning an unproven physical unit.
 Gedlav and GP01FB also consume the two hashes in special free-flight handlers,

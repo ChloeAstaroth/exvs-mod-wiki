@@ -1,13 +1,13 @@
 ---
-title: "RX-78-2 legacy 1011 与 VS2 v27 MSC 跨版本对比"
+title: "RX-78-2 legacy 1011 与 OB v27 MSC 跨版本对比"
 lang: "en"
 category: "msc"
 tags: ["msc"]
 series: ["vs2", "mbon", "fb"]
-source: "EXVS2MODTOOLS/docs/msc-research/units/1001001-rx-78-2/legacy-1011-vs-ob-v27.md"
+source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/msc-research/units/1001001-rx-78-2/legacy-1011-vs-ob-v27.md"
 imported: true
 ---
-# RX-78-2 legacy 1011 与 VS2 v27 MSC 跨版本对比
+# RX-78-2 legacy 1011 与 OB v27 MSC 跨版本对比
 
 生成日期：2026-06-21
 
@@ -21,18 +21,18 @@ imported: true
 
 这不是两份“官方原版 MSC”的干净 diff。
 
-- VS2 侧是可回溯到 v27 源 FHM2D 的 `0.c / 1.c / 2.c + raw Param`。
+- OB 侧是可回溯到 v27 源 FHM2D 的 `0.c / 1.c / 2.c + raw Param`。
 - legacy 侧只有 `G:\1. Gundam - 1011.c`。文件注释明确说其 B4AC 来自
-  MBON `011.bin`，但主体又做了大量 FB 兼容修改，并混入 VS2 风格 Burst 逻辑。
+  MBON `011.bin`，但主体又做了大量 FB 兼容修改，并混入 XB 风格 Burst 逻辑。
 - legacy 没有对应 MSC binary、FHM2D、`011.bin` 或同目录 `0/1/2.c`，因此只能证明
   “这份磁盘代码当前怎样工作”，不能把所有代码都当作某一官方版本的原始实现。
 
 在这个边界内，仍然得到两个可靠结论：
 
-1. 同一机体从 legacy embedded B4AC 变成 VS2 classic local selector；VS2 RX 的
+1. 同一机体从 legacy embedded B4AC 变成 OB classic local selector；OB RX 的
    `chrsysparam.csyspm` 是 68-byte 空表，并没有简单迁移成 external Param action-table。
 2. Beam Rifle、双 CS、Bazooka、三段 Javelin、方向 assist 和 Last Shooting 能按
-   函数行为对齐，但 29 个 legacy action hash 与 VS2 `func_1058()` 的 55 个 action hash
+   函数行为对齐，但 29 个 legacy action hash 与 OB `func_1058()` 的 55 个 action hash
    精确交集为 `0`。跨版本不能复用 action hash 字典。
 
 本页直接读取 `.c` 与 raw Param，不使用 generated analysis JSON。
@@ -64,11 +64,11 @@ imported: true
 
 所以本页使用以下名称：
 
-> **MBON-derived、FB-compatible legacy 1011.c，含 VS2-style Burst 人工改造**
+> **MBON-derived、FB-compatible legacy 1011.c，含 XB-style Burst 人工改造**
 
 不再称为“EXVS1 原版”或“纯 MBON 原版”。
 
-### VS2 v27
+### OB v27
 
 | Source | Bytes | MTime | SHA-256 |
 |---|---:|---|---|
@@ -82,7 +82,7 @@ Msc   E:\XB\解包\com\file\040msc\0xF22E425D
 Param E:\XB\解包\com\file\041cpm\0xA3D57845
 ```
 
-VS2 三脚本快照：
+OB 三脚本快照：
 
 | Script | Binary bytes | C lines | Functions | C SHA-256 |
 |---|---:|---:|---:|---|
@@ -92,7 +92,7 @@ VS2 三脚本快照：
 
 ## 架构差异
 
-| Layer | Legacy 1011.c | VS2 v27 RX-78-2 |
+| Layer | Legacy 1011.c | OB v27 RX-78-2 |
 |---|---|---|
 | Available artifact | one mixed `.c`; old siblings/binary absent | verified `0/1/2` binaries, `.c`, Msc/Param FHM2D |
 | Base globals/functions | `882` `globalN`; `main` + `1091` `func_N` definitions | `145 + 6 + 1062` functions across `0/1/2.c` |
@@ -104,7 +104,7 @@ VS2 三脚本快照：
 | Param boundary | source `011.bin` absent; raw weapon/projectile values unavailable | arms/bullet/character/speed and other Param files present |
 
 legacy 文件本身不能证明旧版本是否也有其它 `0/1` 脚本。当前这一个 artifact 的职责最接近
-VS2 `2.c` 的 common runtime + unit phase body，但不要把“只拿到一个文件”误写成“旧引擎一定
+OB `2.c` 的 common runtime + unit phase body，但不要把“只拿到一个文件”误写成“旧引擎一定
 只有一个脚本”。
 
 ## Legacy 启动与 embedded B4AC
@@ -191,27 +191,27 @@ field `0x2E`。语义只在后续有代码和 wiki 双重证据的行上命名�
 
 ## 可证明的同动作映射
 
-| Gameplay role | Legacy code | VS2 v27 code | Result |
+| Gameplay role | Legacy code | OB v27 code | Result |
 |---|---|---|---|
-| Beam Rifle | row 2 `0x175B75F6`; `func_989/990/991` | `0.c func_143 -> 0xF48D2D49/0xAE6D509D -> func_915/919` | same role; VS2 splits front/back state |
+| Beam Rifle | row 2 `0x175B75F6`; `func_989/990/991` | `0.c func_143 -> 0xF48D2D49/0xAE6D509D -> func_915/919` | same role; OB splits front/back state |
 | N shooting CS | row 3 `0x763C44AB`; `func_992/993/994` | `0x868B9026 -> func_925/928` | role retained, hash replaced |
-| directional CS / Super Napalm | row 4 `0xA49D5F6B`; `func_995/996/997` | `0x4D9D0C32 -> func_931/934` | role retained; VS2 selector accepts a wider direction mask |
-| Hyper Bazooka | row 5 `0x85E6880D`; `func_998/999/1000` | N `0x6E6EB5C3`; side `0x8F35CBC3` | VS2 adds a separate moving side action |
+| directional CS / Super Napalm | row 4 `0xA49D5F6B`; `func_995/996/997` | `0x4D9D0C32 -> func_931/934` | role retained; OB selector accepts a wider direction mask |
+| Hyper Bazooka | row 5 `0x85E6880D`; `func_998/999/1000` | N `0x6E6EB5C3`; side `0x8F35CBC3` | OB adds a separate moving side action |
 | Javelin charge | row 6 `0xB0E5A52F`; `func_1003/1004/1005` | `0x91D361B9 -> func_966/968` | three-stage mechanism retained |
 | Javelin release | row 7 `0x1AE4752E`; `func_1006/1007/1008` | `0x031F9F7C -> func_969/972` | role retained, hash and thresholds changed |
 | F/B assist | row 8 `0x7C158C93` | folded into `0xE7D67E59 -> func_950/953` | assist composition reworked |
 | side assist | row 9 `0x8D581791` | folded into `0xE7D67E59 -> func_950/953` | assist composition reworked |
 | N assist | row 10 `0xB3C288ED` | folded into `0xE7D67E59 -> func_950/953` | standalone Core Fighter removed |
-| Burst Attack / Last Shooting | row 17 `0x0A115E73`; `func_1039/1040/1041` | `0x3AC14535 -> func_1008` then four derived action hashes | same cinematic role; VS2 graph is explicitly multi-action |
+| Burst Attack / Last Shooting | row 17 `0x0A115E73`; `func_1039/1040/1041` | `0x3AC14535 -> func_1008` then four derived action hashes | same cinematic role; OB graph is explicitly multi-action |
 
 row 17 的识别强于单纯 wiki 猜测：`field 0x03=0x12C` 在
 `assign_B4AC_Weapon_Inputs()` 中被单独转成 `0x2000` input flag；`func_1040()` 又包含
 多 phase、camera/effect 与强制动作流程，且该机体的 MBON Burst Attack 只有 Last Shooting。
-但旧 projectile Param 缺失，无法像 VS2 一样闭环到 bullet row。
+但旧 projectile Param 缺失，无法像 OB 一样闭环到 bullet row。
 
 ## Action hash 不能跨版本搬运
 
-legacy 29 个 field `0x2E` action hashes 与 VS2 `2.c func_1058()` 的 55 个注册 hash：
+legacy 29 个 field `0x2E` action hashes 与 OB `2.c func_1058()` 的 55 个注册 hash：
 
 ```text
 legacy unique action hashes: 29
@@ -247,7 +247,7 @@ row 6 / field03=0x08
        < 0x7D0 / < 0x1770 / otherwise: three output branches
 ```
 
-VS2 v27：
+OB v27：
 
 ```text
 0.c global48 & 0x20
@@ -265,10 +265,10 @@ VS2 v27：
 
 代码级变化：
 
-- input 从 legacy special shooting 移到 VS2 back melee。
+- input 从 legacy special shooting 移到 OB back melee。
 - charge/release 两 action 结构保留，但 action hash 全换。
-- legacy release 的 Lv3 raw threshold 是 `0x1770`；VS2 release 是 `0x12C0`。
-- VS2 能直接连到三个 raw bullet rows；legacy 缺 `011.bin`/projectile Param，不能比较弹速、
+- legacy release 的 Lv3 raw threshold 是 `0x1770`；OB release 是 `0x12C0`。
+- OB 能直接连到三个 raw bullet rows；legacy 缺 `011.bin`/projectile Param，不能比较弹速、
   range 或 debuff 数值。
 
 ## Assist：三选一变成双机组合
@@ -284,7 +284,7 @@ row 10 mask 0x00 -> neutral assist candidate -> Core Fighter
 `func_963()` 还分别用 `0x7C158C93 / 0x8D581791 / 0xB3C288ED` 做正在场上的
 assist input suppression。MBON wiki 对应三种独立召唤、共用 3 发。
 
-VS2 只有一个 selector action `0xE7D67E59`。`func_953()` 按方向分支，但每次都做两次
+OB 只有一个 selector action `0xE7D67E59`。`func_953()` 按方向分支，但每次都做两次
 `sys_51(0x20000,0,2,...)`，然后扣 slot 2：
 
 ```text
@@ -298,7 +298,7 @@ ammo:      2
 ## Hammer 与 Last Shooting
 
 MBON 的 Gundam Hammer 是 side melee，本身属于后半 melee action graph；不能仅凭 B4AC
-row 顺序确定唯一 hash。VS2 把 Hammer 提升为明确的 special-melee family：
+row 顺序确定唯一 hash。OB 把 Hammer 提升为明确的 special-melee family：
 
 ```text
 N:    0x9AA23C82 -> func_955/958 -> bullet 0xB2B3E293
@@ -309,26 +309,26 @@ Last Shooting 在两个版本都存在，但实现图不同：
 
 - legacy row 17 由一个 action row 的三相 callbacks 驱动，内部按 `global733/734`
   的 `0x835/0x836/0x838` phase 执行。
-- VS2 从 `0x3AC14535` 起手，依次投递
+- OB 从 `0x3AC14535` 起手，依次投递
   `0x6B9EBE62 -> 0x19F1EA82 -> 0xEC743522 -> 0x7210A081`；BR 段交替输出
   bullet rows `27/2`。
 
-所以 VS2 的 Last Shooting 是显式多 action graph；legacy 的分段更多藏在同一 row body 与
+所以 OB 的 Last Shooting 是显式多 action graph；legacy 的分段更多藏在同一 row body 与
 内部 phase 状态中。
 
 ## 玩家可见变化与代码对齐
 
-| Feature | MBON-derived legacy | VS2 v27/current wiki vocabulary | Code-level change |
+| Feature | MBON-derived legacy | OB v27/current wiki vocabulary | Code-level change |
 |---|---|---|---|
-| Main ammo | 7 | 8 | VS2 raw arms row `0xE4FAB738` ammo `8` |
+| Main ammo | 7 | 8 | OB raw arms row `0xE4FAB738` ammo `8` |
 | Shooting CS | N high-output BR; back Super Napalm | N high-output BR; lever Super Napalm | two roles retained, selector direction broadened |
-| Bazooka | 3, stationary | 2; N stationary + side moving | one old action becomes two VS2 actions |
+| Bazooka | 3, stationary | 2; N stationary + side moving | one old action becomes two OB actions |
 | Javelin | special shooting | back melee | charge/release graph retained, hashes and threshold changed |
 | Assist | Core Fighter/Guncannon/Guntank, three choices, ammo 3 | two paired variants, ammo 2 | three rows collapse into one selector family with two summons per use |
 | Hammer | side melee | N/side special melee | promoted into a dedicated command family |
-| Burst | Last Shooting | Last Shooting | role retained; VS2 uses five linked action hashes |
+| Burst | Last Shooting | Last Shooting | role retained; OB uses five linked action hashes |
 
-VS2 raw `armsparam.bin` 进一步给出当前数值：
+OB raw `armsparam.bin` 进一步给出当前数值：
 
 | Entry | Ammo | reload type | reload frames | Role |
 |---|---:|---:|---:|---|
@@ -341,7 +341,7 @@ legacy 的对应 `011.bin`/arms/projectile binary 不在硬盘，旧 ammo 数值
 
 ## 对编辑器与研究方法的影响
 
-1. action hash mapping 必须带版本和机体作用域，不能把 MBON-derived hash 写进 VS2 通用映射。
+1. action hash mapping 必须带版本和机体作用域，不能把 MBON-derived hash 写进 OB 通用映射。
 2. `field 0x7C/0x02/0x7D` 的 setup/body/cleanup 模型可以跨代复用；实际 key 和函数不可复用。
 3. 不能把 action storage 简化为“旧 embedded、新 external”。RX 的实际路径是：
 
@@ -369,6 +369,6 @@ callback、syscall 和 Param row 结论都以本地磁盘代码为主。
 - legacy 原始 repository/commit、MSC binary、FHM2D、MBON `011.bin` 未找到。
 - 43 处 `FB Change` 证明文件已修改，但没有基线，无法自动剥离所有 port patch。
 - legacy 后半 melee rows 的精确动作名仍需 clean binary、motion/resource table 或实机 trace。
-- VS2 assist `0x8880B9CF` 到 slot 2 的 native 初始化仍未从 MSC 证明。
+- OB assist `0x8880B9CF` 到 slot 2 的 native 初始化仍未从 MSC 证明。
 - 两侧 native syscall ABI 不同；同名 `sys_N` 也不能默认语义完全相同。
 

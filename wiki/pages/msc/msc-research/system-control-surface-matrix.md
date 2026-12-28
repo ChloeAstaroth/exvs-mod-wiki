@@ -4,7 +4,7 @@ lang: "zh"
 category: "msc"
 tags: ["msc"]
 series: ["vs2"]
-source: "EXVS2MODTOOLS/docs/msc-research/system-control-surface-matrix.md"
+source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/msc-research/system-control-surface-matrix.md"
 imported: true
 ---
 # MSC 系统控制面矩阵：BD / 移动 / 镜头 / 动作 / 射击 / 格斗怎么改
@@ -34,7 +34,7 @@ E:\XB\解包\com\file\0xBDBE6FEA\2.c
 
 ### 玩家操作不是脚本函数
 
-VS2 wiki 的玩家系统语义大致是：
+OverBoost wiki 的玩家系统语义大致是：
 
 - BD 是方向输入加跳跃键两次，能取消绝大多数射击和格斗动作，会消耗 boost。
 - step 是同方向输入两次，能切一次诱导和枪口补正，也会消耗 boost。
@@ -123,7 +123,7 @@ sys_1(0x60008, 0x1b12ae7d)
 
 | 层 | 人话 | 当前样本证据 | 模组意义 |
 |---|---|---|---|
-| 玩家语义层 | 玩家按射击、格斗、跳、方向，看到 BD、step、BR ズンダ、格斗派生、镜头演出 | VS2 wiki 系统页、初心者指南、テクニック页、用语集 | 用来定义“我要改什么”，但不能直接当脚本函数名 |
+| 玩家语义层 | 玩家按射击、格斗、跳、方向，看到 BD、step、BR ズンダ、格斗派生、镜头演出 | OverBoost wiki 系统页、初心者指南、テクニック页、用语集 | 用来定义“我要改什么”，但不能直接当脚本函数名 |
 | input/action 选择层 | engine 把输入、状态、武装可用性、cancel route 变成 action hash 或状态槽 | `sys_0(0x10000,...)`、`sys_1(0x10001,...)`、`sys_1(0x10002,...)` | 不要把 hash 当按钮；先确认 action 从哪里进入 |
 | 初始化和注册层 | 启动时建立 action 表、slot 表、资源表、shell 初始状态 | `func_1 -> func_386/272/877 -> func_1042/1043/1044/1045/1046` | 不适合直接调手感，但适合定位 action 和资源 |
 | 每帧 gate / dispatch 层 | 每帧读状态，处理 boost/cancel/外部转移，把 pending action commit 到 callback | `func_4 -> func_20/21/22/23 -> func_11/12/13 -> func_44/52` | 改全局 cancel、OH 边界、强制中断时才优先碰 |
@@ -637,9 +637,9 @@ patchRole: action-local fire output
 - input/action 研究：[../exvs-msc-input-action-weapon-pipeline.md](/msc/exvs-msc-input-action-weapon-pipeline)
 - camera syscall 研究：[../exvs-msc-syscall-53-notes.md](/msc/exvs-msc-syscall-53-notes)
 - 资源字段映射：[../command_mapping.md](/msc/command_mapping)
-- VS2 wiki システム：https://w.atwiki.jp/exvs2ob/pages/593.html
-- VS2 wiki テクニック：https://w.atwiki.jp/exvs2ob/pages/683.html
-- VS2 wiki 初心者指南：https://w.atwiki.jp/exvs2ob/pages/559.html
-- VS2 wiki ブースト/硬直相关指南：https://w.atwiki.jp/exvs2ob/pages/560.html
-- VS2 wiki 用语集：https://w.atwiki.jp/exvs2ob/pages/82.html
+- OverBoost wiki システム：https://w.atwiki.jp/exvs2ob/pages/593.html
+- OverBoost wiki テクニック：https://w.atwiki.jp/exvs2ob/pages/683.html
+- OverBoost wiki 初心者指南：https://w.atwiki.jp/exvs2ob/pages/559.html
+- OverBoost wiki ブースト/硬直相关指南：https://w.atwiki.jp/exvs2ob/pages/560.html
+- OverBoost wiki 用语集：https://w.atwiki.jp/exvs2ob/pages/82.html
 

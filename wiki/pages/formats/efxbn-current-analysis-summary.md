@@ -4,7 +4,7 @@ lang: "en"
 category: "formats"
 tags: ["efxbn"]
 series: ["vs2"]
-source: "EXVS2MODTOOLS/docs/efxbn-current-analysis-summary.md"
+source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/efxbn-current-analysis-summary.md"
 imported: true
 ---
 # EFXBN Current Analysis Pickup
@@ -64,7 +64,7 @@ model folders and the efxbn items. If the nutexb is listed after an efxbn that
 samples it, that efxbn draws white, even though the nutexb, its hash and the
 efxbn bytes are all correct.
 
-How the exe reads the pack (VS2 v27 `vsac27_Release.exe`):
+How the exe reads the pack (OB v27 `vsac27_Release.exe`):
 
 - `sub_1408EF9E0` registers the pack's entries in tree order.
 - A texture goes into the texture table (`+552`), keyed by pack id and hash.

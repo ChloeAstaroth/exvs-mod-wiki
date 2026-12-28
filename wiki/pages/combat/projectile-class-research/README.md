@@ -1,15 +1,15 @@
 ---
-title: "弹体类（Projectile UnitTask Class）全目录与机制报告（VS2 v27）"
+title: "弹体类（Projectile UnitTask Class）全目录与机制报告（OB v27）"
 lang: "zh"
 category: "combat"
 tags: ["projectile", "unit"]
 series: ["vs2"]
-source: "EXVS2MODTOOLS/docs/projectile-class-research/README.md"
+source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/projectile-class-research/README.md"
 imported: true
 ---
-# 弹体类（Projectile UnitTask Class）全目录与机制报告（VS2 v27）
+# 弹体类（Projectile UnitTask Class）全目录与机制报告（OB v27）
 
-> 对象：`vsac27_Release.exe`（VS2 v27），基址 `0x140000000`。
+> 对象：`vsac27_Release.exe`（OB v27），基址 `0x140000000`。
 > 证据等级：**E2** = 在 exe 里直接读到（反编译 / 反汇编 / 模拟执行）；**E3** = 只从调用上下文推断，未单独验证。
 > 本目录只含元数据（类名、地址、hash、计数），不含代码字节或反编译清单。
 
@@ -48,7 +48,7 @@ grep '^150080102,' docs/projectile-class-research/projectile-classes.csv
 ## 1. 核心结论
 
 1. **bulletparam 列 `0x0D6A5CD5` 是类 ID**，它决定这一行用哪个 C++ 类。类决定行为，行里其余列只是这个类读的参数。同一列在不同类里意义可能完全不同（见 §7）。 **E2**
-2. VS2 里共有 **1426 个弹体类**，其中 **1407 个有类 ID**；剩下 19 个是抽象基类。 **E2**
+2. OB 里共有 **1426 个弹体类**，其中 **1407 个有类 ID**；剩下 19 个是抽象基类。 **E2**
 3. 分两大家族：
    - **ActorProj 通用子弹**：28 个类，类 ID 只有 1–81（普通光束、火箭弹、散弹、激光、爆风……）。
    - **Automata 机体专用弹体**：1396 个类，全部挂在 `Radicon → RadiconParentActor` 下，再分成 Funnel、Throw、Summon 等原型。 **E2**

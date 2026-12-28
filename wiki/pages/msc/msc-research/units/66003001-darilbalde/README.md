@@ -4,7 +4,7 @@ lang: "en"
 category: "msc"
 tags: ["msc"]
 series: ["vs2"]
-source: "EXVS2MODTOOLS/docs/msc-research/units/66003001-darilbalde/README.md"
+source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/msc-research/units/66003001-darilbalde/README.md"
 imported: true
 ---
 # 66003001 Darilbalde MSC 研究
@@ -410,7 +410,7 @@ enable/disable、barrier detach/restore 和 shell fade。syscall count 不能替
 
 ## 当前结论
 
-VS2 v27 Darilbalde 是 43-action external-table unit。`0.c` 使用与 Aerial/Pharact 完全相同
+OB v27 Darilbalde 是 43-action external-table unit。`0.c` 使用与 Aerial/Pharact 完全相同
 的 input adapter；`2.c func_849/873/967` 把 raw rows、group runtime 与 120 个实际 phase
 keys 接起来。单位专属核心不是单一“形态值”，而是两个持久系统：四枚 Gusser Ishvara
 的 deployment/manual/auto-release 状态机，以及 Daya Ambicar 的 slot-4 consumption、

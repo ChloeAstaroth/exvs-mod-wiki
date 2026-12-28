@@ -4,7 +4,7 @@ lang: "zh"
 category: "msc"
 tags: ["msc", "unit"]
 series: ["vs2", "fb"]
-source: "EXVS2MODTOOLS/docs/msc-research/units/1001001-rx-78-2/README.md"
+source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/msc-research/units/1001001-rx-78-2/README.md"
 imported: true
 ---
 # 1001001 RX-78-2 Gundam MSC 研究
@@ -16,7 +16,7 @@ imported: true
 - [跨机体 MSC 研究总览](/msc/msc-research/cross-unit-msc-research-overview)
 - [首批跨机体 MSC 对比](/msc/msc-research/cross-unit-first-batch-comparison)
 - [MSC 代际与 Param Action Bridge 对比](/msc/msc-research/msc-generation-param-bridge-comparison)
-- [Legacy 1011 与 VS2 v27 跨版本对比](/msc/msc-research/units/1001001-rx-78-2/legacy-1011-v27)
+- [Legacy 1011 与 OB v27 跨版本对比](/msc/msc-research/units/1001001-rx-78-2/legacy-1011-vs-ob-v27)
 - [Delta Plus 主射与 RX-78-2 自动装填对比](/msc/msc-research/delta-plus-main-shot-rx78-style-auto-reload)
 
 ## 身份与来源
@@ -57,9 +57,9 @@ imported: true
 本页不使用 generated analysis JSON。结构统计来自完整 `.c` 扫描；行为结论来自下面
 列出的实际函数体、syscall 和原始 Param row。
 
-旧对照 `G:\1. Gundam - 1011.c` 的 embedded B4AC、人工 FB/VS2 patch 边界和同动作
-hash 迁移见[跨版本对比](/msc/msc-research/units/1001001-rx-78-2/legacy-1011-v27)。该文件不是可回溯到原始 FHM2D 的
-官方 clean build，不能和本页 VS2 v27 源证据等量看待。
+旧对照 `G:\1. Gundam - 1011.c` 的 embedded B4AC、人工 FB/XB patch 边界和同动作
+hash 迁移见[跨版本对比](/msc/msc-research/units/1001001-rx-78-2/legacy-1011-vs-ob-v27)。该文件不是可回溯到原始 FHM2D 的
+官方 clean build，不能和本页 OB v27 源证据等量看待。
 
 ## Action storage 分类
 
@@ -167,7 +167,7 @@ MSC 只负责按键 gate、assist summon、扣槽和 HUD gate。不能把 Delta 
 | `0x8880B9CF` | `2` | `1` | `720` | start `480`、total `160`、wait `160`、cooldown `480` | wiki assist 消灭后 12 秒；脚本 slot 2 绑定仍待证明 |
 
 `180/270/720` 帧分别对应 `3/4.5/12` 秒，三项都与 wiki 的玩家可见 reload
-一致。当前 VS2 v27 主射 `reload_lock=90`；旧研究副本曾记录 `120`，本页以当前源 FHM2D
+一致。当前 OB v27 主射 `reload_lock=90`；旧研究副本曾记录 `120`，本页以当前源 FHM2D
 重新抽取值为准。
 
 `bulletparam.bin` 是 28 entries、85 fields、entry size `340`。关键 `.c` 输出已直接命中：

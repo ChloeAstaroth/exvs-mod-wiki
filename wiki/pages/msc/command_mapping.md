@@ -4,7 +4,7 @@ lang: "en"
 category: "msc"
 tags: ["input"]
 series: ["vs2"]
-source: "EXVS2MODTOOLS/docs/command_mapping.md"
+source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/command_mapping.md"
 imported: true
 ---
 # EXVS2 Command Hash Mapping
@@ -44,7 +44,7 @@ The `kind` value determines how the field is interpreted:
 
 ---
 
-## character_list (012list, vs2: cmd=61, VS2: cmd=103)
+## character_list (012list, vs2: cmd=61, OB: cmd=103)
 _Field keys for character entries_
 
 | Hash (LE hex) | Decimal | Field Name | Kind | Notes |
@@ -207,7 +207,7 @@ _Character gameplay parameter fields. RTTI: Character@GAM@VDK_
 | Hash | Offset | Kind | Field Name | Notes |
 |------|--------|------|------------|-------|
 | 0x00D7CEDB | 0x000 | int | damage_dispatch_value_selector_8 | IDA:sub_1405F9010 case 8; not max HP |
-| 0x00EC483C | 0x004 | float | damage_calculation_multiplier_slot_4 | helper supports slot 4; sole VS2 caller supplies only slots 0-3 |
+| 0x00EC483C | 0x004 | float | damage_calculation_multiplier_slot_4 | helper supports slot 4; sole OB caller supplies only slots 0-3 |
 | 0x01F15731 | 0x008 | float | boost_gauge_pct | boost gauge percentage |
 | 0x04371326 | 0x00C | int | base_unit_cost | IDA:case14,15,18; unit deployment cost |
 | 0x07B8E157 | 0x010 | int | ammo_count_main | main weapon ammo count |
@@ -413,7 +413,7 @@ _Movement speed parameter fields. All kind=2 (int) except action_label and resou
 | 0x086B475D | 0x004 | int | walk_speed_base | [40,60] base walk speed |
 | 0x0B6480D5 | 0x008 | int | walk_speed_backward | [50,100] backward walk speed |
 | 0x0B9EBECE | 0x00C | int | boost_gauge_capacity | [0,500] boost gauge max |
-| 0x0CF37AD7 | 0x010 | int | alternate_free_flight_speed_delta | special free-flight per-update speed delta; `320` in three real VS2 rows |
+| 0x0CF37AD7 | 0x010 | int | alternate_free_flight_speed_delta | special free-flight per-update speed delta; `320` in three real OB rows |
 | 0x0D5BB2EF | 0x014 | int | boost_recovery_speed | [198,303] recovery speed |
 | 0x0E682BA8 | 0x018 | int | ground_run_speed | [100,180] ground run speed |
 | 0x11FFDDB4 | 0x01C | int | boost_dash_initial_speed | [60,220] BD initial speed |
@@ -427,8 +427,8 @@ _Movement speed parameter fields. All kind=2 (int) except action_label and resou
 | 0x32FD1EDC | 0x03C | int | dash_cancel_type | [1,10] dash cancel enum |
 | 0x37D1D056 | 0x040 | int | fall_gravity | [-20,-10] fall gravity |
 | 0x3BF9E21E | 0x044 | int | max_ground_speed | always 100 |
-| 0x4031CB84 | 0x048 | int | boost_dash_startup_frame | VS2-only |
-| 0x41DABEC5 | 0x04C | int | boost_dash_recovery_frame | VS2-only |
+| 0x4031CB84 | 0x048 | int | boost_dash_startup_frame | OB-only |
+| 0x41DABEC5 | 0x04C | int | boost_dash_recovery_frame | OB-only |
 | 0x459455EA | 0x050 | int | landing_recovery_frame | [0,300] landing recovery |
 | 0x4D4B65EA | 0x054 | int | air_brake_speed | [0,30] air brake decel |
 | 0x4D601E55 | 0x058 | int | step_speed | [25,35] step movement speed |
@@ -444,15 +444,15 @@ _Movement speed parameter fields. All kind=2 (int) except action_label and resou
 | 0x7242066A | 0x080 | int | air_dash_distance | [0,240] air dash distance |
 | 0x737D64F4 | 0x084 | int | air_speed_max | [50,70] max air speed |
 | 0x77749DD2 | 0x088 | int | speed_decay_base | always 92 |
-| 0x7BF44A41 | 0x08C | int | alternate_free_flight_speed_initial | special free-flight initial speed; `30` in three real VS2 rows |
+| 0x7BF44A41 | 0x08C | int | alternate_free_flight_speed_initial | special free-flight initial speed; `30` in three real OB rows |
 | 0x7C2572A1 | 0x090 | int | rotation_speed | [12,80] turning rotation |
-| 0x7C3CF4DD | 0x094 | int | gauge_recovery_rate | VS2-only |
+| 0x7C3CF4DD | 0x094 | int | gauge_recovery_rate | OB-only |
 | 0x7CD3A712 | 0x098 | int | boost_consumption_base | [50,60] boost use rate |
 | 0x7D79F6FA | 0x09C | int | boost_dash_max_speed | [280,380] BD max speed |
 | 0x7E5878A3 | 0x0A0 | int | turning_speed | [20,80] turning speed |
 | 0x8173DA19 | 0x0A4 | int | jump_type | [3,4] jump behavior type |
 | 0x84043A2D | 0x0A8 | int | fall_type | [3,6] fall behavior type |
-| 0x8D0A9843 | 0x0AC | int | aerial_correction | VS2-only |
+| 0x8D0A9843 | 0x0AC | int | aerial_correction | OB-only |
 | 0x8EDC8D6E | 0x0B0 | int | air_efficiency | [85,99] air efficiency % |
 | 0x9297EF74 | 0x0B4 | int | air_gravity | [-5,0] air gravity |
 | 0x95FA2B6D | 0x0B8 | int | air_dash_max_distance | [0,350] air dash max dist |
@@ -478,7 +478,7 @@ _Movement speed parameter fields. All kind=2 (int) except action_label and resou
 | 0xEC580BCC | 0x10C | int | turn_rate | [15,25] turn rate |
 | 0xF3B9AD85 | 0x110 | int | air_steer_speed | [0,40] air steer speed |
 | 0xF3C4CAE9 | 0x114 | string | resource_label | resource label string ref (shared) |
-| 0xF559DCF1 | 0x11C | int | boost_extension_rate | VS2-only |
+| 0xF559DCF1 | 0x11C | int | boost_extension_rate | OB-only |
 | 0xF44C9D4E | 0x120 | int | boost_efficiency_air | [59,92] air boost efficiency |
 | 0xF8B9B46E | 0x124 | int | boost_cap_rate | [0,95] boost cap rate |
 | 0xFEC6069F | 0x128 | int | boost_dash_distance_max | [40,145] BD max distance |
@@ -492,7 +492,7 @@ _Related: CCmdActionManager_SummonGrap@GAM@VDK, CUnitTaskAutomataSummonGrap@GAM@
 _NOTE: Param hashes are NOT in EXE — loaded from .fhm2d data files at runtime via generic command table parser._
 _Hash function is proprietary VDK engine hash (not standard CRC32/FNV). Field names below are inferred from value analysis + EXVS2 combat mechanics._
 
-| Hash | Offset | Kind | Value Range (30-file) | VS2 Range | Confidence | Inferred Name | Reasoning |
+| Hash | Offset | Kind | Value Range (30-file) | OB Range | Confidence | Inferred Name | Reasoning |
 |------|--------|------|-----------------------|----------|------------|---------------|-----------|
 | 0x17A9E2E1 | 0x000 | int | [-6, 60] 25 unique | 5-23 | Medium | down_value | Signed small param; in EXVS2 down values range 5-60, can be negative for special properties |
 | 0x2272E3D6 | 0x004 | int | [0, 300] 9 unique | 0,120 | Medium | charge_frame | Mostly 0 (no charge), rare non-zero = charge time; matches ICON_CHARGE_GRAP |
@@ -501,8 +501,8 @@ _Hash function is proprietary VDK engine hash (not standard CRC32/FNV). Field na
 | 0x534643A2 | 0x010 | int | [0, 60] 7 unique | always 10 | Low | grap_priority | Few unique values, often fixed; could be grap clash priority |
 | 0x550BCFAD | 0x014 | int | [0, 350] 13 unique | 30-320 | High | startup_frame | Frame count before grab becomes active |
 | 0x55B8FC51 | 0x018 | int | [0, 300] 20 unique | 0-320 | High | tracking_frame | Frame count for homing/tracking toward target |
-| 0x6906F0F4 | 0x01C | int | [0, 600] 21 unique | 300-480 | **High** | **damage** | Largest values (300-480 in VS2); main grap damage |
-| 0x7755981E | 0x020 | int | [0, 100] 9 unique | always 98 | **High** | **correction_pct** | Always 98 in VS2 = 98% combo correction (standard grap proration in EXVS2) |
+| 0x6906F0F4 | 0x01C | int | [0, 600] 21 unique | 300-480 | **High** | **damage** | Largest values (300-480 in OB); main grap damage |
+| 0x7755981E | 0x020 | int | [0, 100] 9 unique | always 98 | **High** | **correction_pct** | Always 98 in OB = 98% combo correction (standard grap proration in EXVS2) |
 | 0x83E900CD | 0x024 | int | [0, 40] 15 unique | 5-40 | Medium | reach | Grab reach/range distance |
 | 0x976F9803 | 0x028 | int | [0, 40] 12 unique | 4-15 | Medium | cancel_frame | Small range; melee cancel window in frames |
 | 0x99D42DBB | 0x02C | int | [0, 60] 28 unique | 30-60 | Medium | recovery_frame | Recovery after grap ends; 30-60 is typical recovery |
@@ -526,7 +526,7 @@ _Interaction/collision parameter fields. RTTI: Interaction@GAM@VDK_
 | 0x22C412CA | 0x01C | int | stun_value | stun inflicted |
 | 0x270D2FD5 | 0x020 | u32 | hit_effect_id | hit visual effect type |
 | 0x2A6A7D8F | 0x024 | int | down_value | down gauge contribution |
-| 0x2EBC0DC3 | 0x028 | u32 | guard_interact_hash | guard interaction hash; VS2-only |
+| 0x2EBC0DC3 | 0x028 | u32 | guard_interact_hash | guard interaction hash; OB-only |
 | 0x3626F732 | 0x02C | int | stun_frame | stun duration frames |
 | 0x3D457926 | 0x030 | u32 | se_hash | sound effect hash |
 | 0x477C2470 | 0x034 | int | knockback_force | knockback force value |
@@ -536,8 +536,8 @@ _Interaction/collision parameter fields. RTTI: Interaction@GAM@VDK_
 | 0x66957C67 | 0x044 | u32 | attack_property | attack attribute/element type |
 | 0x6A0CCB8A | 0x048 | u32 | interact_id | unique interaction identifier |
 | 0x720584BA | 0x04C | u32 | is_blockable | {0,1} can be blocked |
-| 0x8029185D | 0x050 | u32 | wall_bounce_type | wall bounce behavior; VS2-only |
-| 0x90E41A78 | 0x054 | u32 | slide_type | ground slide behavior; VS2-only |
+| 0x8029185D | 0x050 | u32 | wall_bounce_type | wall bounce behavior; OB-only |
+| 0x90E41A78 | 0x054 | u32 | slide_type | ground slide behavior; OB-only |
 | 0xA1A98180 | 0x058 | int | hitstop_frame | hit-freeze duration frames |
 | 0xAD173242 | 0x05C | int | knockback_distance | knockback travel distance |
 | 0xB69B7051 | 0x060 | int | ground_bounce | ground bounce behavior |
@@ -545,7 +545,7 @@ _Interaction/collision parameter fields. RTTI: Interaction@GAM@VDK_
 | 0xC1361D23 | 0x068 | int | can_tech | can recover/tech after hit |
 | 0xD5D4F8DB | 0x06C | int | hit_level | hit priority level |
 | 0xEFEA436F | 0x070 | int | guard_break_level | guard break strength |
-| 0xFA03CBDA | 0x074 | int | untechable_frame | forced untechable duration; VS2-only |
+| 0xFA03CBDA | 0x074 | int | untechable_frame | forced untechable duration; OB-only |
 | 0xFABCA946 | 0x078 | u32 | interact_category | interaction category enum |
 
 ## hitgroupiddef (041cpm, cmd=15, entry_size=60)

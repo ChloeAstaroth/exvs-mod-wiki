@@ -4,7 +4,7 @@ lang: "zh"
 category: "msc"
 tags: ["msc"]
 series: ["vs2", "mbon", "fb"]
-source: "EXVS2MODTOOLS/docs/msc-research/20260621-215819-msc-research-summary.md"
+source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/msc-research/20260621-215819-msc-research-summary.md"
 imported: true
 ---
 # MSC 研究汇总（截至 2026-06-21）
@@ -19,7 +19,7 @@ imported: true
 
 ## 一、一共分析了多少机体
 
-正文逐台读 `.c` 的真实 VS2 v27 源样本共 **13 台**（均完成 `0/1/2.c` 解包 + 反编译 + SHA-256 快照 + raw Param 对照），另有 2 个旁证样本。
+正文逐台读 `.c` 的真实 OB v27 源样本共 **13 台**（均完成 `0/1/2.c` 解包 + 反编译 + SHA-256 快照 + raw Param 对照），另有 2 个旁证样本。
 
 | # | 机体 | Character ID | Msc hex | Param hex | action 存储形态 |
 |---:|---|---:|---|---|---|
@@ -40,7 +40,7 @@ imported: true
 旁证样本：
 
 - **Delta Kai 改造工作副本** `0xBDBE6FEA`（1047 funcs / 29664 行）：源 FHM2D 缺失，`2.c` 含 2026-06-19 AI patch。它是所有“函数角色/可改点”文档的主样本（`ACTION_*` 名称就是在它上面标的），但不能当官方版本证据。
-- **RX-78-2 legacy 1011 对照**（`G:\1. Gundam - 1011.c`）：MBON 衍生、FB 兼容、含 VS2 风 Burst 改造的混合码，是唯一命中 embedded B4AC 的样本，无对应 binary/FHM2D。
+- **RX-78-2 legacy 1011 对照**（`G:\1. Gundam - 1011.c`）：MBON 衍生、FB 兼容、含 XB 风 Burst 改造的混合码，是唯一命中 embedded B4AC 的样本，无对应 binary/FHM2D。
 
 ### 三种 action 存储形态（早期“新=chrsysparam、旧=B4AC”二分已被推翻）
 
@@ -200,7 +200,7 @@ external-table 主链（差异）：`0.c func_143 → sys_41 → row → func_14
 - 行为结论**只引用** `.c` 文件 + 函数行号 + 注册 hash + raw Param row 字段 + syscall/resource 输出。
 - **不用** generated analysis JSON、semantic overlay、resolved-label 缓存当证据（旧工作流已废弃）。
 - wiki 只给“玩家可见名称候选”，必须先 `.c → syscall → raw Param row` 再贴名字；版本时间不一致时（如 Darilbalde 源 2024-08-08 vs wiki 2024-08-28 调整）wiki 数值不能反证本包帧数/弹数。
-- `func_N` **不能当跨机体主键**（不同样本编号会漂移：Unicorn tail registry 是 `func_1065`、Sinanju `func_1095`、NEXA `func_1219`）。跨样本用 **semanticId + evidence shape**（读哪些 global、写哪些 global、调哪些 syscall、resource hash）重新识别。同一 action hash 也不能跨机体复名（`0xD02D6AD4` 在 Pharact=row32 临时锁定态、在 Aerial=row46 多弹体齐射；legacy 29 个 hash 与 VS2 55 个 hash 交集为 0）。
+- `func_N` **不能当跨机体主键**（不同样本编号会漂移：Unicorn tail registry 是 `func_1065`、Sinanju `func_1095`、NEXA `func_1219`）。跨样本用 **semanticId + evidence shape**（读哪些 global、写哪些 global、调哪些 syscall、resource hash）重新识别。同一 action hash 也不能跨机体复名（`0xD02D6AD4` 在 Pharact=row32 临时锁定态、在 Aerial=row46 多弹体齐射；legacy 29 个 hash 与 OB 55 个 hash 交集为 0）。
 - parser 字段名（reload_type/max_hp/team_cost 等）标记为 native-unverified，不能直接当玩家 UI 值。
 
 ---

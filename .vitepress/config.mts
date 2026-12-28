@@ -6,7 +6,7 @@ import { CATEGORIES, SERIES } from '../scripts/taxonomy.mjs'
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 const siteConfig = JSON.parse(fs.readFileSync(path.join(ROOT, 'site.config.json'), 'utf8'))
-const GITHUB_URL = siteConfig.contact.github
+const REPO_URL = `https://github.com/${siteConfig.repo.owner}/${siteConfig.repo.name}`
 
 function loadManifest() {
   const p = path.join(ROOT, '.vitepress', 'generated', 'manifest.json')
@@ -44,7 +44,6 @@ function buildSidebar(manifest, lang) {
         { text: t('工具与资源下载', 'Tools & downloads'), link: `${prefix}/downloads` },
         { text: t('参与贡献', 'Contributing'), link: `${prefix}/contributing` },
         { text: t('致谢与许可', 'Credits & license'), link: `${prefix}/credits` },
-        { text: t('联系', 'Contact'), link: `${prefix}/contact` },
       ],
     },
   ]
@@ -78,7 +77,6 @@ function navFor(lang) {
     { text: t('标签', 'Tags'), link: `${p}/tags/` },
     { text: t('下载', 'Downloads'), link: `${p}/downloads` },
     { text: t('参与贡献', 'Contribute'), link: `${p}/contributing` },
-    { text: t('联系', 'Contact'), link: `${p}/contact` },
   ]
 }
 
@@ -192,7 +190,7 @@ export default defineConfig({
   themeConfig: {
     logo: '/logo.svg',
     siteTitle: siteConfig.name,
-    socialLinks: [{ icon: 'github', link: GITHUB_URL }],
+    socialLinks: [{ icon: 'github', link: REPO_URL }],
     search: {
       provider: 'local',
       options: {

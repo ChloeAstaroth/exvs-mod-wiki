@@ -4,7 +4,7 @@ lang: "en"
 category: "msc"
 tags: []
 series: ["vs2"]
-source: "EXVS2MODTOOLS/docs/msc-research/gyan-dodai-session-2026-07-10-handoff.md"
+source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/msc-research/gyan-dodai-session-2026-07-10-handoff.md"
 imported: true
 ---
 # Gyan Dodai Session Handoff (2026-07-10)

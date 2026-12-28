@@ -4,7 +4,7 @@ lang: "en"
 category: "msc"
 tags: []
 series: ["vs2"]
-source: "EXVS2MODTOOLS/docs/msc-research/2c-key-function-atlas-for-patching.md"
+source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/msc-research/2c-key-function-atlas-for-patching.md"
 imported: true
 ---
 # 2.c 关键函数职责表：给模组 patch 用的工作名
@@ -257,6 +257,6 @@ shell：找到进入点以后必须找恢复点。
 - [2.c 函数角色地图：把 `func_N` 翻成人话](/msc/msc-research/2c-function-role-map-for-modders)
 - [MSC 模组开发 worked traces：从目标到 patch 点](/msc/msc-research/modder-worked-traces)
 - Notion MSC 页：`https://app.notion.com/p/1601ebad394d8027a042df115e61b6dd`
-- VS2 wiki システム：`https://w.atwiki.jp/exvs2ob/pages/593.html`
-- VS2 wiki テクニック：`https://w.atwiki.jp/exvs2ob/pages/683.html`
+- OverBoost wiki システム：`https://w.atwiki.jp/exvs2ob/pages/593.html`
+- OverBoost wiki テクニック：`https://w.atwiki.jp/exvs2ob/pages/683.html`
 

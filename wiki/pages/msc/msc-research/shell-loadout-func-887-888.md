@@ -4,7 +4,7 @@ lang: "zh"
 category: "msc"
 tags: []
 series: ["vs2"]
-source: "EXVS2MODTOOLS/docs/msc-research/shell-loadout-func-887-888.md"
+source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/msc-research/shell-loadout-func-887-888.md"
 imported: true
 ---
 # `func_887` / `func_888` Shell Loadout 研究

@@ -4,7 +4,7 @@ lang: "en"
 category: "missions"
 tags: ["mission", "tool"]
 series: ["vs2"]
-source: "EXVS2MODTOOLS/docs/mission-node-editor.md"
+source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/mission-node-editor.md"
 imported: true
 ---
 # Mission Node Editor
@@ -120,6 +120,6 @@ cargo test --test mission_authoring_test
 cargo check --lib --bins
 ```
 
-See [mission architecture](/missions/mission-research/exvs2-triad-mission-architecture)
+See [mission architecture](/missions/mission-research/exvs2-ob-triad-mission-architecture)
 for evidence, and AGENTS.md for project rules.
 

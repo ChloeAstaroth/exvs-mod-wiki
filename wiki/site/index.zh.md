@@ -20,7 +20,7 @@ hero:
       link: /contributing
 features:
   - title: 一个库，四个系列
-    details: FB、MBON、GVS、VS2 并列对照。VS2 是本库的主战场，整套 VS2 架构统一记在 VS2 这一个名字之下。
+    details: FB、MBON、GVS、VS2 并列对照。XB、OB 与 VS2 同架构，统一记录在 VS2 之下，不重复造页面。
   - title: 中英双语
     details: 核心页面与导航均提供中英文。尚未翻译的文档会明确标注，任何人都能一键认领翻译。
   - title: 证据优先

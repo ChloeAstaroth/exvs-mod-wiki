@@ -4,7 +4,7 @@ lang: "zh"
 category: "msc"
 tags: []
 series: ["vs2"]
-source: "EXVS2MODTOOLS/docs/msc-research/func11-c000-boost-gate-map.md"
+source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/msc-research/func11-c000-boost-gate-map.md"
 imported: true
 ---
 # `func_11` / `0xc000*` boost gate 状态槽地图
@@ -26,7 +26,7 @@ E:\XB\解包\com\file\0xBDBE6FEA\2.c
 
 ## 外部系统语义
 
-VS2 wiki 对玩家侧系统的描述可以作为 MSC 命名的上层语义：
+OverBoost wiki 对玩家侧系统的描述可以作为 MSC 命名的上层语义：
 
 - BD 是跳键二连，可取消射击、格斗等大多数动作，并消耗 boost gauge。
 - step 是同方向 lever 二连，主要作用是切诱导和枪口补正，也消耗 boost gauge。
@@ -487,8 +487,8 @@ func_306(a,b,c) -> global440/441/442 = a/b/c; sys_1(0xc000f, a,b,c)
 - 当前样本：`E:\XB\解包\com\file\0xBDBE6FEA\2.c`
 - 仓库字段表：[command_mapping.md](/msc/command_mapping)
 - Notion MSC 页：`https://app.notion.com/p/1601ebad394d8027a042df115e61b6dd`
-- VS2 wiki 系统页：`https://w.atwiki.jp/exvs2ob/pages/593.html`
-- VS2 wiki 初心者指南：`https://w.atwiki.jp/exvs2ob/pages/559.html`
-- VS2 wiki 用语集：`https://w.atwiki.jp/exvs2ob/pages/82.html`
+- OverBoost wiki 系统页：`https://w.atwiki.jp/exvs2ob/pages/593.html`
+- OverBoost wiki 初心者指南：`https://w.atwiki.jp/exvs2ob/pages/559.html`
+- OverBoost wiki 用语集：`https://w.atwiki.jp/exvs2ob/pages/82.html`
 - 相关研究：[2.c 移动 / BD / `sys_46` / `func_11` 地图](/msc/msc-research/movement-boost-sys46-func11-map)
 

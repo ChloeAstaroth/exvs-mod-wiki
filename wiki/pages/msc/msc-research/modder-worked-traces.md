@@ -4,7 +4,7 @@ lang: "zh"
 category: "msc"
 tags: ["msc"]
 series: ["vs2"]
-source: "EXVS2MODTOOLS/docs/msc-research/modder-worked-traces.md"
+source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/msc-research/modder-worked-traces.md"
 imported: true
 ---
 # MSC 模组开发 worked traces：从目标到 patch 点
@@ -672,9 +672,9 @@ Notion 经验：
 ## 来源
 
 - Notion MSC 页：`https://app.notion.com/p/1601ebad394d8027a042df115e61b6dd`
-- VS2 wiki システム：`https://w.atwiki.jp/exvs2ob/pages/593.html`
-- VS2 wiki テクニック：`https://w.atwiki.jp/exvs2ob/pages/683.html`
-- VS2 wiki 用语集：`https://w.atwiki.jp/exvs2ob/pages/82.html`
+- OverBoost wiki システム：`https://w.atwiki.jp/exvs2ob/pages/593.html`
+- OverBoost wiki テクニック：`https://w.atwiki.jp/exvs2ob/pages/683.html`
+- OverBoost wiki 用语集：`https://w.atwiki.jp/exvs2ob/pages/82.html`
 - 跨样本工作名原则：`func_N` 只当当前样本坐标，最终回到 `.c` evidence shape。
 - [MSC 逆向模组开发总览：从玩家动作追到 `2.c` 可改点](/msc/msc-research/modder-human-flow-overview)
 - [BD / 移动 / `sys_46` 模组开发工作簿](/msc/msc-research/movement-bd-modding-workbook)

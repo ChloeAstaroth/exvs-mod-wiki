@@ -4,14 +4,14 @@ lang: "zh"
 category: "combat"
 tags: []
 series: ["vs2"]
-source: "EXVS2MODTOOLS/docs/cmdaction-research/utility-ifshotsuccess.md"
+source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/cmdaction-research/utility-ifshotsuccess.md"
 imported: true
 ---
 # Utility_IfShotSuccess：「射撃発射成功なら実行」
 
 **Date:** 2026-09-22
 **Status:** 结构与运行规则 E2（exe 字节反汇编确认）；结果码 1/2 的含义 E0（由死字符串标签推出）；玩家可见行为未实机
-**Binary:** `vsac27_Release.exe`（VS2 v27），base `0x140000000`
+**Binary:** `vsac27_Release.exe`（OB v27），base `0x140000000`
 **方法:** IDA 未开启。复用 `tools/extract_cmdaction_dictionary.py` 的 PE / RTTI / `.pdata` 解析，
 用 capstone 对 exe 做静态反汇编。一次性探针脚本没有入库（`AGENTS.md` 禁止提交反汇编清单）。
 **Related:** [README](/combat/cmdaction-research/README) · [cmdaction-step-glossary](/combat/cmdaction-research/cmdaction-step-glossary)
@@ -21,7 +21,7 @@ imported: true
 ## 一句话
 
 `sub_14069EF90` 把传进来的一个 step 包成「射击请求结果 = 成功才执行，= 失败就跳过」，
-再挂到父组上。VS2 里唯一的用途是：**Strike Freedom 的龙骑兵第一发真的打出去了，才喊一句台词。**
+再挂到父组上。OB 里唯一的用途是：**Strike Freedom 的龙骑兵第一发真的打出去了，才喊一句台词。**
 
 ---
 

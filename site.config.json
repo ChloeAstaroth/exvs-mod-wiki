@@ -2,14 +2,12 @@
   "name": "EXVS Mod Wiki",
   "domain": "https://exvs2mod.online",
   "repo": {
-    "owner": "ChloeAstaroth",
+    "owner": "exvs2mod",
     "name": "exvs-mod-wiki",
     "branch": "main"
   },
-  "contact": {
-    "github": "https://github.com/ChloeAstaroth"
-  },
   "upstream": {
+    "project": "https://github.com/kjjkjjzyayufqza/exvs-mod-project",
     "booststudio": "https://github.com/descatal/BoostStudio"
   }
 }

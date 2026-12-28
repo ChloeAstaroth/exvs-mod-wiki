@@ -4,7 +4,7 @@ lang: "en"
 category: "units"
 tags: ["unit"]
 series: ["vs2"]
-source: "EXVS2MODTOOLS/docs/unit-task-automata-sazabi-weapons.md"
+source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/unit-task-automata-sazabi-weapons.md"
 imported: true
 ---
 # 017GYAKCH_002SAZABI (Sazabi) Complete Weapons Analysis

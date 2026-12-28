@@ -28,9 +28,6 @@ const seriesList = computed(() => {
 })
 const editUrl = computed(() => `${repoUrl}/edit/${repoBranch}/${fm.value.editPath}`)
 const sourceUrl = computed(() => fm.value.source || null)
-// `source:` is normally a repository-relative path (the upstream handle is not published
-// on this wiki); older pages may still carry a full URL.
-const sourceIsUrl = computed(() => /^https?:\/\//i.test(sourceUrl.value || ''))
 </script>
 
 <template>
@@ -49,8 +46,7 @@ const sourceIsUrl = computed(() => /^https?:\/\//i.test(sourceUrl.value || ''))
     <div class="exvs-meta">
       <span v-if="isDoc && sourceUrl" class="exvs-meta-item">
         {{ l === 'zh' ? '原始出处：' : 'Original source: ' }}
-        <a v-if="sourceIsUrl" :href="sourceUrl" target="_blank" rel="noreferrer">EXVS2MODTOOLS/docs</a>
-        <code v-else class="exvs-source-path" :title="sourceUrl">{{ sourceUrl }}</code>
+        <a :href="sourceUrl" target="_blank" rel="noreferrer">exvs-mod-project/docs</a>
         · CC BY-NC-SA 4.0
       </span>
       <span v-else-if="isDoc" class="exvs-meta-item">CC BY-NC-SA 4.0</span>

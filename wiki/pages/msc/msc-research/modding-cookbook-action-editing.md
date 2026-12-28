@@ -4,7 +4,7 @@ lang: "zh"
 category: "msc"
 tags: ["msc"]
 series: ["vs2"]
-source: "EXVS2MODTOOLS/docs/msc-research/modding-cookbook-action-editing.md"
+source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/msc-research/modding-cookbook-action-editing.md"
 imported: true
 ---
 # MSC 模组开发 cookbook：按改动目标反查 `2.c`
@@ -22,8 +22,8 @@ E:\XB\解包\com\file\0xBDBE6FEA\2.c
 
 外部语义来源：
 
-- VS2 系统页：https://w.atwiki.jp/exvs2ob/pages/593.html
-- VS2 初心者指南：https://w.atwiki.jp/exvs2ob/pages/559.html
+- OverBoost 系统页：https://w.atwiki.jp/exvs2ob/pages/593.html
+- OverBoost 初心者指南：https://w.atwiki.jp/exvs2ob/pages/559.html
 - デルタプラス页：https://w.atwiki.jp/exvs2ob/pages/416.html
 - Notion MSC 页：https://app.notion.com/p/MSC-1601ebad394d8027a042df115e61b6dd
 

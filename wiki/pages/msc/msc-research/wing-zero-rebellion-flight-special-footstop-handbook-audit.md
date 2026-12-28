@@ -4,7 +4,7 @@ lang: "en"
 category: "msc"
 tags: ["msc", "unit"]
 series: ["vs2"]
-source: "EXVS2MODTOOLS/docs/msc-research/wing-zero-rebellion-flight-special-footstop-handbook-audit.md"
+source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/msc-research/wing-zero-rebellion-flight-special-footstop-handbook-audit.md"
 imported: true
 ---
 # Rebellion 飞行特射足止 / 瞄准：MSC 手册全盘审计
@@ -120,7 +120,7 @@ This candidate is not E3 until the next in-game run.
 
 ## Native / script 足止 that actually matches this analog
 
-From the atlas + VS2 `sys_46` handler:
+From the atlas + OB `sys_46` handler:
 
 | Call | Layer | Role |
 |------|-------|------|

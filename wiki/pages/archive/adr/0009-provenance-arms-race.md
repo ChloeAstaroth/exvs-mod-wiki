@@ -4,7 +4,7 @@ lang: "en"
 category: "archive"
 tags: []
 series: ["vs2"]
-source: "EXVS2MODTOOLS/docs/adr/0009-provenance-arms-race.md"
+source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/adr/0009-provenance-arms-race.md"
 imported: true
 ---
 # Provenance survives a foreign agent that strips attribution

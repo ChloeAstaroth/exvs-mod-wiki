@@ -29,21 +29,9 @@ const totalDocs = computed(() => groups.value.reduce((n, g) => n + g.items.lengt
   <div class="exvs-lib">
     <p class="exvs-lib-lead">
       {{ l === 'zh'
-        ? `共 ${totalDocs} 篇研究文档，全部来自 EXVS2MODTOOLS 的 docs/ 与社区补充，按主题归入 ${groups.length} 个分类。`
-        : `${totalDocs} research documents imported from EXVS2MODTOOLS docs/ plus community additions, grouped into ${groups.length} topics.` }}
+        ? `共 ${totalDocs} 篇研究文档，全部来自 exvs-mod-project 的 docs/ 与社区补充，按主题归入 ${groups.length} 个分类。`
+        : `${totalDocs} research documents imported from exvs-mod-project docs/ plus community additions, grouped into ${groups.length} topics.` }}
     </p>
-
-    <a class="exvs-feature-btn" :href="`${prefix}/research-notes`">
-      <span class="exvs-feature-btn-main">
-        <span class="exvs-feature-btn-label">神采飞扬的研究记录</span>
-        <span class="exvs-feature-btn-sub">
-          {{ l === 'zh'
-            ? '按问题组织的工作笔记：定位方法、验收清单与尚未定论的事'
-            : 'A problem-oriented notebook: how to locate things, what to verify, and what is still open' }}
-        </span>
-      </span>
-      <span class="exvs-feature-btn-arrow" aria-hidden="true">→</span>
-    </a>
 
     <div class="exvs-lib-cards">
       <a v-for="g in groups" :key="g.id" class="exvs-card exvs-lib-card" :class="`accent-${g.accent}`" :href="`#cat-${g.id}`">

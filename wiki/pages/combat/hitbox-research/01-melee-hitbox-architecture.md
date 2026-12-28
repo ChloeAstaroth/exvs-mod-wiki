@@ -4,7 +4,7 @@ lang: "zh"
 category: "combat"
 tags: ["hitbox"]
 series: ["vs2"]
-source: "EXVS2MODTOOLS/docs/hitbox-research/01-melee-hitbox-architecture.md"
+source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/hitbox-research/01-melee-hitbox-architecture.md"
 imported: true
 ---
 # EXVS2 近战 Hitbox 系统 — 数据层架构与跨文件接线
@@ -12,7 +12,7 @@ imported: true
 **Date:** 2026-07-26
 **Kind:** System architecture（数据层已证实部分）
 **Target:** ギャン / Gyan（强人），交叉验证：百式 Hyaku Shiki、EXVS 原创机 glfunl
-**Binary:** `vsac27_Release.exe`（VS2 v27），IDA instance `ida-50652`，base `0x140000000`
+**Binary:** `vsac27_Release.exe`（OB v27），IDA instance `ida-50652`，base `0x140000000`
 **Param 语料:** `E:\XB\mod\041cpm\` + `E:\XB\解包\com\file\041cpm\`（28 个机体目录）
 **MSC 语料:** `E:\XB\mod\040msc\`（1219 个目录）
 

@@ -4,7 +4,7 @@ lang: "en"
 category: "params"
 tags: ["param", "tool"]
 series: ["vs2"]
-source: "EXVS2MODTOOLS/docs/param-editor-typed-labels-notes.md"
+source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/param-editor-typed-labels-notes.md"
 imported: true
 ---
 # Typed Param Editor — list labels & extract (2026-07-11)

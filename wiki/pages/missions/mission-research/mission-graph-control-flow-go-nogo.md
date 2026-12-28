@@ -4,16 +4,16 @@ lang: "en"
 category: "missions"
 tags: ["mission"]
 series: ["vs2"]
-source: "EXVS2MODTOOLS/docs/mission-research/mission-graph-control-flow-go-nogo.md"
+source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/mission-research/mission-graph-control-flow-go-nogo.md"
 imported: true
 ---
 # Mission graph control flow: go / no-go (phase 2)
 
 **Date:** 2026-09-21
 **Status:** E1/E2 research record. **No capability is Go.** No in-game run this session (do not read `Status: E3` here). Behaviour remains untested.
-**Scope:** VS2 (`vsac27_Release.exe`, `OBHK0.3_v27`) only. Cluster `mission-script`.
+**Scope:** Over Boost (`vsac27_Release.exe`, `OBHK0.3_v27`) only. Cluster `mission-script`.
 **Evidence protocol:** [msc-evidence-grade-and-ingame-audit-protocol](/msc/msc-research/msc-evidence-grade-and-ingame-audit-protocol)
-**Owners:** [exvs2-ob-triad-mission-architecture](/missions/mission-research/exvs2-triad-mission-architecture), [triad-course-category-rules](/missions/mission-research/triad-course-category-rules), catalog `CLUSTER_MISSION_SCRIPT`
+**Owners:** [exvs2-ob-triad-mission-architecture](/missions/mission-research/exvs2-ob-triad-mission-architecture), [triad-course-category-rules](/missions/mission-research/triad-course-category-rules), catalog `CLUSTER_MISSION_SCRIPT`
 **Editor contract:** [mission-node-editor](/missions/mission-node-editor) (Phase 2 is research-only; TODO-labeled UI is not Go)
 **Compiler contract:** [mission-node-editor](/missions/mission-node-editor)
 
@@ -351,6 +351,6 @@ Ship at most one of these per pack. Do not start from graph v2.
 - Dead `0x349` as a condition input.
 - Mixing mission `global24` with unit-script `global24`.
 - Treating architecture §9.3 names as A-30-1 slots.
-- Later-than-VS2 images.
+- Later-than-OB images.
 )
 

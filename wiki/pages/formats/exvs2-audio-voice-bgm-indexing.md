@@ -4,7 +4,7 @@ lang: "en"
 category: "formats"
 tags: ["audio"]
 series: ["vs2"]
-source: "EXVS2MODTOOLS/docs/exvs2-audio-voice-bgm-indexing.md"
+source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/exvs2-audio-voice-bgm-indexing.md"
 imported: true
 ---
 # EXVS2 音频索引：格式规格与编辑器落地
@@ -21,8 +21,8 @@ imported: true
 
 | command hash | 现在的名字 | 实际语义 | 证据 |
 |---|---|---|---|
-| `0x3573AED2` | `pilotPresentationHash` | `pilotVoiceResourceKey` = `CRC32("VO_%04d_P%02d_%d")` | 687 行样本里 253 个非零值，253/253 命中 VS2 `pilotvoiceresourcetable.vrtbl` 的 344 个 key，0 孤儿 |
-| `0xA84A15F4` | `pairedBgmMusicIdPrimary` | `defaultBgmCueHashPrimary` = `bgm_table.record_id` | 253/253 落在 VS2 `bgm_table` 的 135 个 record_id 内 |
+| `0x3573AED2` | `pilotPresentationHash` | `pilotVoiceResourceKey` = `CRC32("VO_%04d_P%02d_%d")` | 687 行样本里 253 个非零值，253/253 命中 OB `pilotvoiceresourcetable.vrtbl` 的 344 个 key，0 孤儿 |
+| `0xA84A15F4` | `pairedBgmMusicIdPrimary` | `defaultBgmCueHashPrimary` = `bgm_table.record_id` | 253/253 落在 OB `bgm_table` 的 135 个 record_id 内 |
 | `0xB93FBD0C` | `pairedBgmMusicIdSecondary` | `defaultBgmCueHashSecondary` | 同上，distinct 73；218/253 与 Primary 同值 |
 
 需要改的文件：
@@ -67,7 +67,7 @@ character_list.pilotVoiceResourceKey
 BGM 侧：`cueHash -> bgm_table 行 -> (bank group, uppercase CRC32(cue label))
 -> CSndBankData -> nus3::HBank`。group→文件：
 `0→BGM_01`、`1→BGM_02`、`2→BGM_OUT`、`5→BGM_AC27_UPDATE_01`、`6→BGM_AC27_UPDATE_02`
-（VS2 命名；vs2 那份叫 `BGM_UPDATE_*`，不能混用）。
+（OB 命名；vs2 那份叫 `BGM_UPDATE_*`，不能混用）。
 
 ## 格式规格
 
@@ -82,7 +82,7 @@ BGM 侧：`cueHash -> bgm_table 行 -> (bank group, uppercase CRC32(cue label))
 0x14      record[recordCount] x 20 B
 ```
 
-不变量：`0x14 + recordCount * 20 == fileSize`（VS2 344 行 / vs2 306 行都成立）。
+不变量：`0x14 + recordCount * 20 == fileSize`（OB 344 行 / vs2 306 行都成立）。
 
 ```ts
 interface PilotVoiceResourceRecord {
@@ -94,9 +94,9 @@ interface PilotVoiceResourceRecord {
 }
 ```
 
-记录**不按 voiceKey 排序**（VS2 实测乱序），所以查表很可能是线性扫描。
+记录**不按 voiceKey 排序**（OB 实测乱序），所以查表很可能是线性扫描。
 
-VS2 统计：344 行 / distinct votPackage 324 / distinct bankPackage 321 /
+OB 统计：344 行 / distinct votPackage 324 / distinct bankPackage 321 /
 distinct streamPathId 321 / 106 行未被任何角色引用 /
 73 行的 streamPathId 未在 `raw_path_id` 注册（游戏不崩，只是没声）。
 
@@ -181,14 +181,14 @@ count * (recordStride + 4) + 32  <=  stringOffset  <  fileSize
 condition 的 `0x14 + count*0x20 == fileSize`。
 pilot payload 形状实测为 `{ u32 valueCount = 1, u32 valueHash }`。
 
-VS2 count：character 122 / pilot 366 / condition 65。
+OB count：character 122 / pilot 366 / condition 65。
 vs2 count：82 / 318 / 48。
 
 ### `090sound` 根包子文件归位
 
 `fhm2d_extract -t sound -l flat` 会输出 `0.bin`..`6.bin`，按下表归位：
 
-| 子文件 | VS2 大小 | 判据 | 真名 |
+| 子文件 | OB 大小 | 判据 | 真名 |
 |---|---|---|---|
 | `0.bin` | 144 | magic `0xCEABB8A9` | `bgmstemstable.vgsht1` |
 | `1.bin` | 11,408 | ver 2, base 30000 | `voicecategorytable_character.vctbl` |
@@ -228,7 +228,7 @@ vs2 count：82 / 318 / 48。
 的 `"HashName": "0xDFA2BBCE"` 在 `dplcache_release` 里不存在，
 只以 `data/x64/mod/0xDFA2BBCE.fhm2d` 存在，游戏正常加载。
 
-## 相关 FHM2D 包 id（VS2 v27）
+## 相关 FHM2D 包 id（OB v27）
 
 | 包 hash | 资源路径 |
 |---|---|
@@ -254,7 +254,7 @@ vs2 count：82 / 318 / 48。
 | `0xC91627E8` | BGM List | HUD 曲名。`musicId` + kind-7 title / titleWithNotePrefix + `cueHash`（= `bgm_table.record_id`）。extract autorename `bgm_list.bin`。**开战 jingle 必填**：`BgmList_GetTitleWithNoteByCueHash` 找不到行就返回 NULL，`sub_1401CA440` 写 `BGM_Name` 空指针（`rva=0x1CA4A1`）。不是“没曲名而已”。Owner：`E:\research\EXVS2-Audio-Editor\docs\ob-bgm-jingle-resolve-tone-av.md` |
 | `0x0C568109` | Sound → BGM bank | group 6 `BGM_AC27_UPDATE_02.nus3bank`。Workspace 只 Init / 打开文件夹 / Repack |
 
-BGM bank TONE 追加（VS2 `BGM_AC27_UPDATE_02`）：**不要用 Audio Editor Add+Save**。该路径会把名字长度从 `0x19` 收成 `0x0C` 并改 `flags1`，`nus3_decode_tone_descriptor` 在启动 `FinalizeLoad` 空指针（`rva=0x11CE4ED`）。正确做法是克隆一条 336 B donor 记录到 **TONE index 3**（对齐 audio TNID 3），**保留 donor 的 `0x19` 名字槽**（`COLORS_Flow\0` 后面补零），DTON/GRP/PACK 不动。脚本：`tmp/fhm2d-extract/bgm-colors-flow-bank/append_colors_flow_tone.py`。`.nus3audio` 加曲仍用 Audio Editor。Character List 的 Primary/Secondary BGM 字段从工作区 BGM Table 选 `cueHash`。HUD `bgm_list`（`0xC91627E8`）走 Test Editor → BGM List：kind-7 曲名在 Rust 编解码，`cueHash` 绑 `bgm_table.record_id`。
+BGM bank TONE 追加（OB `BGM_AC27_UPDATE_02`）：**不要用 Audio Editor Add+Save**。该路径会把名字长度从 `0x19` 收成 `0x0C` 并改 `flags1`，`nus3_decode_tone_descriptor` 在启动 `FinalizeLoad` 空指针（`rva=0x11CE4ED`）。正确做法是克隆一条 336 B donor 记录到 **TONE index 3**（对齐 audio TNID 3），**保留 donor 的 `0x19` 名字槽**（`COLORS_Flow\0` 后面补零），DTON/GRP/PACK 不动。脚本：`tmp/fhm2d-extract/bgm-colors-flow-bank/append_colors_flow_tone.py`。`.nus3audio` 加曲仍用 Audio Editor。Character List 的 Primary/Secondary BGM 字段从工作区 BGM Table 选 `cueHash`。HUD `bgm_list`（`0xC91627E8`）走 Test Editor → BGM List：kind-7 曲名在 Rust 编解码，`cueHash` 绑 `bgm_table.record_id`。
 
 Sound FHM2D 解包在 Rust 里按 magic 命名（`apply_raw_path_id_names` → `apply_090sound_root_names`），前端只渲染。vrtbl stem 反查在 0..199 之外包含 work `900` 和 `1000`。
 
@@ -265,7 +265,7 @@ Sound FHM2D 解包在 Rust 里按 magic 命名（`apply_raw_path_id_names` → `
 解析 `raw_path_id`（双文件）+ `vrtbl` + `.vot`，与 `character_list.json`
 交叉 join，把上面每条不变量都当断言。可作为 Rust 侧实现的对照。
 
-VS2 基线输出：
+OB 基线输出：
 
 ```text
 streams registered : 307
