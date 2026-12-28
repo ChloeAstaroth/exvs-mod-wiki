@@ -11,7 +11,7 @@ imported: true
 
 ## Overview
 
-MSC (Motion Script Command) is the scripting bytecode VM used by EXVS2 Over Boost (and originally by Super Smash Bros). Our toolchain is a fork of [jam1garner/pymsc](https://github.com/jam1garner/pymsc) that has been heavily patched to handle EXVS2's variant format. This document lists every known structural problem, hack, and fragility in the current implementation.
+MSC (Motion Script Command) is the scripting bytecode VM used by VS2 (and originally by Super Smash Bros). Our toolchain is a fork of [jam1garner/pymsc](https://github.com/jam1garner/pymsc) that has been heavily patched to handle EXVS2's variant format. This document lists every known structural problem, hack, and fragility in the current implementation.
 
 ---
 

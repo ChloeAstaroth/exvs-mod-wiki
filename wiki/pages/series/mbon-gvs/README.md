@@ -10,15 +10,15 @@ imported: true
 # MBON / GVS (PS4) modding workflow
 
 The PS4 **MBON** (Mobile Suit Gundam Extreme Vs. Maxi Boost ON, CUSA15006) and
-**GVS** (Gundam Versus, CUSA08379) workspaces follow the Over Boost workflow:
+**GVS** (Gundam Versus, CUSA08379) workspaces follow the VS2 workflow:
 data init, single-archive unpack / repack, edit in a workspace, repack the
-changed packages into a mod folder. They are isolated from the OB code (see
+changed packages into a mod folder. They are isolated from the VS2 code (see
 `docs/adr/0010-mbon-gvs-isolated-workspaces.md`).
 
 Credits: every MBON format finding comes from descatal's
 [BoostStudio](https://github.com/descatal/BoostStudio) (reimplemented, not
 copied). GVS support is kjjkjjzyayufqza's own result, built on this project's
-VS2 / Over Boost research. Tooling: kjjkjjzyayufqza.
+VS2 research. Tooling: kjjkjjzyayufqza.
 
 ## Folders
 
@@ -35,13 +35,13 @@ Workspace uses), one entry per input, so it reopens where you left it.
 Copy the `archives` folder of the mod output over the game root (or point an
 emulator / file-redirect tool at it) to play the edited files.
 
-## Workflow (mirrors OB)
+## Workflow (mirrors VS2)
 
 The MBON and GVS workspace pages are built from the EXVS2 Workspace parts: the
 toolbar shows only the game badge, the package tree sits on the left and the
 grouped EXVS2 editor tabs fill the rest (no right info panel).
 
-| OB | MBON / GVS | Where |
+| VS2 | MBON / GVS | Where |
 | --- | --- | --- |
 | FHM2D Init | **Data init**: curated global tables and shared packs, per-item availability, one-click "extract all new items", batch selection, re-extract, history | Workspace toolbar |
 | Workspace file tree | **Package tree**: the packages already in the workspace, by route folder; a yellow dot marks pending edits | Left pane |
@@ -83,7 +83,7 @@ writes into the package folder, and **Repack changes** writes the mod archive.
 
 Unit tabs follow the unit picker (search by model number or unit id); opening
 a unit package in the tree selects its unit. Table columns show the game's own
-field name when its CRC-32 is known (upper case), the VS2 / Over Boost name of
+field name when its CRC-32 is known (upper case), the VS2 name of
 the same field hash, or the hash / byte offset; archive hashes in a row link
 to their package.
 
@@ -112,7 +112,7 @@ Archives carry hashes only. Each game crate embeds a generated name table:
 * `src-tauri/crates/mbon/data/mbon_names.tsv`: the 16 BoostStudio
   `ExvsCommonAssets` hashes (list info `EB3A9691`, unit cost, projectiles,
   hitboxes, ammo, camera, common effects, cosmetics, text, sprites) under
-  `common/`, plus the VS2-era tables the PS4 port shares with VS2 / OB
+  `common/`, plus the VS2-era tables the PS4 port shares with VS2
   (`012list/*`, `800etcetera/*`, `051mission/*`, `010localizedtext/*`, ...).
   MBON's own FHM data (units, stages) keeps hash names.
 * `src-tauri/crates/gvs/data/gvs_names.tsv`: 2126 names. GVS uses the VS2 path
@@ -120,7 +120,7 @@ Archives carry hashes only. Each game crate embeds a generated name table:
   GUI images and sound banks.
 
 Rows with a group are the data-init list. Regenerate both tables with
-`python tools/build_ps4_name_tables.py` (needs the OB name map and the local
+`python tools/build_ps4_name_tables.py` (needs the VS2 name map and the local
 archive catalogs of the game dumps under `tmp/`; only hashes and names are
 written). Each table starts with `#` credit lines (author, product, license);
 they are compiled into the app with the table and the provenance tests fail

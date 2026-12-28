@@ -9,7 +9,7 @@ imported: true
 ---
 # 002ZGUNDM (Zeta Gundam Group) Complete Weapons Analysis
 
-Binary: vsac27_Release.exe (OB v27, base 0x140000000), live IDA instance ida-50652.
+Binary: vsac27_Release.exe (VS2 v27, base 0x140000000), live IDA instance ida-50652.
 Method: vtable located via slot-81 (CreateCmdActionManager) data xref, then verified by reading
 the RTTI CompleteObjectLocator at vtable-8 and the TypeDescriptor name string. Every vtable
 address below was confirmed this way at address level unless noted.

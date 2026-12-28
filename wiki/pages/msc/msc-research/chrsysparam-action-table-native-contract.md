@@ -11,13 +11,13 @@ imported: true
 
 **Date:** 2026-09-19
 **Kind:** 跨机体 MSC / Param 桥接 + 引擎 ABI + 工具链契约
-**Status:** E2 容器格式 / native 消费者（IDA OB v27 + 12 份 vanilla 互证）；E1 脚本侧字段消费者（FA Unicorn 2.c）；行为级结论一律 E0 待实机。
+**Status:** E2 容器格式 / native 消费者（IDA VS2 v27 + 12 份 vanilla 互证）；E1 脚本侧字段消费者（FA Unicorn 2.c）；行为级结论一律 E0 待实机。
 
 分段标注：
 
 | 结论域 | 等级 | 依据 |
 |--------|------|------|
-| 容器格式、cell 寻址、加载器校验 | **E2** | OB v27 `vsac27_Release.exe` IDA：`sub_14066C890` / `sub_14066C880` / `sub_14066C8B0` / `sub_14066C900` / `sub_140635B30` |
+| 容器格式、cell 寻址、加载器校验 | **E2** | VS2 v27 `vsac27_Release.exe` IDA：`sub_14066C890` / `sub_14066C880` / `sub_14066C8B0` / `sub_14066C900` / `sub_140635B30` |
 | `sys_0(0x700000..0x700003)` 语义 | **E2** | IDA `sub_1406958A0` 及其被调用者 |
 | `sys_41` 指令表构建 / 输入判定 | **E2** | IDA `sub_14067AE10`（引擎自带符号 `fnc_Bscr_ChrsysCommandChecker`）、`sub_140665A10`、`sub_140665ED0`、`sub_1406652E0` |
 | 0x700002 route/flags 54 组常量表 | **E2** | IDA `sub_140695450` 栈常量复原，并与旧 B4AC `func_786` 公式 9 组逐一吻合 |
@@ -58,7 +58,7 @@ group 和三个相位函数键，于是 `0.c` 不再有 if-chain、`2.c` 不再�
 | `2.c` | 有 `sys_0(0x700001, 0)` 注册循环 | 无任何 `0x7000xx` |
 | 动作数量上限 | 128 条指令记录（引擎硬上限） | 由脚本长度决定 |
 
-本地 50 份 `chrsysparam.csyspm` 中 21 份是大表、29 份是 68 B 退化表；两种世代在 OB v27
+本地 50 份 `chrsysparam.csyspm` 中 21 份是大表、29 份是 68 B 退化表；两种世代在 VS2 v27
 同时存在且都被引擎接受。
 
 ## 3. 容器格式（E2）
@@ -292,7 +292,7 @@ FA Unicorn (15008001) 的实测结果，特格（`commandType % 100 == 9`）：
 
 分三层回答：
 
-1. **引擎层：可以。** OB v27 同时接受两种世代，经典 selector 机体本身就带 68 B 退化
+1. **引擎层：可以。** VS2 v27 同时接受两种世代，经典 selector 机体本身就带 68 B 退化
    `chrsysparam`。把一台机体整体改回经典写法（`0.c` if-chain + `2.c` 固定 `func_241`
    注册 + 68 B 表）在引擎看来完全合法。
 2. **脚本层：代价是重写 2.c。** 新世代 2.c 的 archetype 函数全部通过

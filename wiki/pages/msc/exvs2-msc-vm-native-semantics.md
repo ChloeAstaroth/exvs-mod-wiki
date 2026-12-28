@@ -11,7 +11,7 @@ imported: true
 
 ## Scope
 
-This note records MSC VM behavior recovered from the current EXVS2 Over Boost
+This note records MSC VM behavior recovered from the current VS2
 executable. It supersedes pymsc-derived opcode assumptions for this build.
 
 Evidence anchor:

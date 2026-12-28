@@ -9,7 +9,7 @@ imported: true
 ---
 # `sub_1405F8E70`: low-durability incoming-damage multiplier
 
-Re-audited: 2026-07-15 against OB `vsac27_Release.exe`
+Re-audited: 2026-07-15 against VS2 `vsac27_Release.exe`
 Status: Grade A native consumer proof
 
 ## Purpose
@@ -25,7 +25,7 @@ multiplies that offset into incoming damage immediately before subtracting the
 integer result from current HP. It is therefore a low-durability incoming-
 damage multiplier (the usual VS-series guts mechanic).
 
-## Correct OB hashes
+## Correct VS2 hashes
 
 | Durability ratio | Hash | Canonical JSON key |
 |---|---|---|
@@ -54,8 +54,8 @@ return characterparam_float(hash) * 0.01
 
 The previous version of this note listed near-miss hashes such as
 `0x6679A0B1`, `0x9B8F7954`, and `0xE8A1EF1B`. Those values do not match the
-OB instructions in `sub_1405F8E70`. The table above is transcribed from the
-live OB function and agrees with the hashes already present in the binary
+VS2 instructions in `sub_1405F8E70`. The table above is transcribed from the
+live VS2 function and agrees with the hashes already present in the binary
 parameter schema.
 
 The old JSON names `hpCorrectionPctTier01..10` remain accepted only as input

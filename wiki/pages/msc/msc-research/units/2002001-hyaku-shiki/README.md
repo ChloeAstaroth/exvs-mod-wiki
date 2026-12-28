@@ -438,7 +438,7 @@ transform entry/loop/release。
 
 ## Wiki 核对
 
-OB wiki 的百式页列出：
+VS2 wiki 的百式页列出：
 
 - 普通时有变形，复活时无变形。
 - 变形 main 与普通 main 共弹。

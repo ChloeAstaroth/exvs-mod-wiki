@@ -9,7 +9,7 @@ imported: true
 ---
 # EXVS2 Striker (援护) System Research
 
-Research home for the EXVS2 Over Boost striker/assist system.
+Research home for the VS2 striker/assist system.
 
 | File | Role |
 |---|---|

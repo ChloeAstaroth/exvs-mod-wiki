@@ -1,5 +1,5 @@
 ---
-title: "Param 最终实机验证 Checklist（OB）"
+title: "Param 最终实机验证 Checklist（VS2）"
 lang: "zh"
 category: "params"
 tags: ["param", "ingame"]
@@ -7,7 +7,7 @@ series: ["vs2", "fb"]
 source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/param-in-game-verification-checklist.md"
 imported: true
 ---
-# Param 最终实机验证 Checklist（OB）
+# Param 最终实机验证 Checklist（VS2）
 
 日期：2026-08-01  
 状态：**静态分析已穷尽，可开始执行**  

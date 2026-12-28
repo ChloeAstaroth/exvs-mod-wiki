@@ -29,7 +29,7 @@ imported: true
 | 把 `func_887/888` 放回完整流程，而不是局部“换装系统” | `shell-loadout-func-887-888.md`、README 主链、cookbook Recipe 8 | 已覆盖 |
 | 解释动作、射击、格斗、镜头、移动、BD 等复杂系统 | `0c-to-2c-input-action-boundary.md`、`resource-control-surface-for-modders.md`、`system-control-surface-matrix.md`、`2c-source-proof-walkthrough-for-modders.md`、`msc-modder-operating-manual.md`、`2c-key-function-atlas-for-patching.md`、`modder-human-flow-overview.md`、`modder-worked-traces.md`、`2c-function-responsibility-proof-handbook.md`、`modding-system-cards-handbook.md`、`modding-walkthroughs-action-to-patch-points.md`、`2c-frame-lifecycle-human-trace.md`、runtime map、cookbook、practical guide、`movement-bd-modding-workbook.md`、movement / BD 文档、`sys_46` 参数地图、`func_11` / `0xc000*` 状态槽地图 | 脚本侧已能指导实战，新增 `0.c -> 2.c` 边界、资源层 patch 指南、控制面矩阵和源码证据走读，把每个系统落到真实行号、输入/action selector、资源层、脚本层、syscall 层和验证点；movement / gate native 仍需深化 |
 | 使用 Notion MCP 记录的经验 | `notion-msc-cross-reference.md`，本轮重新 fetch Notion 页面并用于 `sys_46/global172` 说明 | 已覆盖 |
-| 使用 OverBoost wiki 熟悉游戏操作系统 | cookbook 和 movement 文档引用系统页、初心者指南、用语集 | 已覆盖外部语义 |
+| 使用 VS2 wiki 熟悉游戏操作系统 | cookbook 和 movement 文档引用系统页、初心者指南、用语集 | 已覆盖外部语义 |
 | 解决 offset / `func_N` 变化后命名失效 | `2c-function-role-map-for-modders.md`、十三台真实源样本 `.c`、action hash、callback shape、Param row 与 resource 输出 | 已完成第二轮跨样本验证：十三台共享 25 个 handler hash；Aerial/Pharact/Darilbalde 的 `0.c/1.c` 完全相同但单位 action graph 不同，Kshatriya 证明相同 field `0x17` 可承载不同形态机制，Hyaku Shiki 又证明 common transform controller 需要回到本机 slot callback 与 raw Dodai rows 才能解释，因此必须回到当前 `.c + raw Param`，不能靠旧 overlay 或单独 action hash |
 
 ## 目前已经能支撑模组开发的部分
@@ -270,8 +270,8 @@ Mack Knife、Hyaku Shiki、Gundam Aerial、Gundam Pharact、Darilbalde 十三台
 - Darilbalde 只有 51 个 bullet rows，却用 `func_1174` 和 `func_1167..1170` 实现四机
   auto-release 与 barrier detach/restore；资源规模小不等于脚本状态简单。
 - RX-78-2 已增加同机体跨版本对照：legacy 1011 的 29 x 128 embedded B4AC、81 个
-  phase keys 与 OB v27 local selector 已直接从 `.c` 对齐；29 个旧 action hash 与 OB
-  55 个 registry hash 的交集为 0。旧文件缺 binary/FHM2D 且含 FB/XB 人工 patch，仍需
+  phase keys 与 VS2 v27 local selector 已直接从 `.c` 对齐；29 个旧 action hash 与 VS2
+  55 个 registry hash 的交集为 0。旧文件缺 binary/FHM2D 且含 FB/VS2 人工 patch，仍需
   clean MBON source 才能关闭 provenance 缺口。
 
 仍需扩大作品、形态系统和 Param shape 覆盖，并把 semantic candidate 继续追到 motion、
@@ -293,9 +293,9 @@ effect、hitgroup、interaction 与 native slot binding。
 - [15002001 Kshatriya MSC 研究](/msc/msc-research/units/15002001-kshatriya/README)
 - Kshatriya `0x3724E360 + 0x66DFD978` 已直接建立普通态/Besserung runtime field、5-to-3
   arms loadout、character/speed 双行和 98/98 projectile literal bridge；wiki 只用于动作名候选。
-- [RX-78-2 legacy 1011 与 OB v27 跨版本对比](/msc/msc-research/units/1001001-rx-78-2/legacy-1011-vs-ob-v27)
+- [RX-78-2 legacy 1011 与 VS2 v27 跨版本对比](/msc/msc-research/units/1001001-rx-78-2/legacy-1011-v27)
 - 旧侧 embedded B4AC、phase resolver、Beam Rifle/CS/Bazooka/Javelin/assist/Last Shooting
-  与 OB selector/Param 已按实际 `.c` 对齐；旧文件版本污染与证据等级已单独记录。
+  与 VS2 selector/Param 已按实际 `.c` 对齐；旧文件版本污染与证据等级已单独记录。
 - [66003001 Darilbalde MSC 研究](/msc/msc-research/units/66003001-darilbalde/README)
 - Darilbalde `0x39DD42B7/0.c`、`1.c` 与 Aerial/Pharact byte-for-byte 相同；单位差异落在
   43-row raw action table、132-case resolver 与 `2.c` unit tail。
@@ -327,11 +327,11 @@ effect、hitgroup、interaction 与 native slot binding。
 本轮复核来源：
 
 - Notion MSC 页：`https://app.notion.com/p/1601ebad394d8027a042df115e61b6dd`
-- OverBoost wiki 系统页：`https://w.atwiki.jp/exvs2ob/pages/593.html`
-- OverBoost wiki テクニック页：`https://w.atwiki.jp/exvs2ob/pages/683.html`
-- OverBoost wiki 初心者指南：`https://w.atwiki.jp/exvs2ob/pages/559.html`
-- OverBoost wiki 初心者指南 / BRズンダ页：`https://w.atwiki.jp/exvs2ob/pages/560.html`
-- OverBoost wiki 用语集：`https://w.atwiki.jp/exvs2ob/pages/82.html`
+- VS2 wiki 系统页：`https://w.atwiki.jp/exvs2ob/pages/593.html`
+- VS2 wiki テクニック页：`https://w.atwiki.jp/exvs2ob/pages/683.html`
+- VS2 wiki 初心者指南：`https://w.atwiki.jp/exvs2ob/pages/559.html`
+- VS2 wiki 初心者指南 / BRズンダ页：`https://w.atwiki.jp/exvs2ob/pages/560.html`
+- VS2 wiki 用语集：`https://w.atwiki.jp/exvs2ob/pages/82.html`
 - Pharact wiki：`https://w.atwiki.jp/exvs2ob/pages/675.html`
 - Darilbalde wiki：`https://w.atwiki.jp/exvs2ob/pages/746.html`
 - Kshatriya wiki：`https://w.atwiki.jp/exvs2ob/pages/63.html`

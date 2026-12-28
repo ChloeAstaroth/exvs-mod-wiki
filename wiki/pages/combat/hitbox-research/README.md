@@ -11,7 +11,7 @@ imported: true
 
 **Date:** 2026-07-26
 **Target:** ギャン / Gyan（强人），交叉验证 19 个去重机体
-**Binary:** `vsac27_Release.exe`（OB v27），IDA instance `ida-50652`，base `0x140000000`
+**Binary:** `vsac27_Release.exe`（VS2 v27），IDA instance `ida-50652`，base `0x140000000`
 **目的:** 支撑「自定义光剑」——自定义 hitbox 形状 + 自定义命中效果
 
 ---

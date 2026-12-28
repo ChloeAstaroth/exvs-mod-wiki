@@ -74,7 +74,7 @@ npm run new -- --slug=msc/my-topic --category=msc --lang=zh --title="我的主�
 
 ## 3. 内容准则
 
-1. **范围**：FB / MBON / GVS / VS2（含 XB、OB）。不收录针对晚于 OB、仍在运营版本的内容。
+1. **范围**：FB / MBON / GVS / VS2。不收录针对晚于 VS2、仍在运营版本的内容。
 2. **证据**：写清依据——静态阅读算 E1，实机跑通才算 E3。未验证的结论必须标明，见[证据分级与实机审计协议](/msc/msc-research/msc-evidence-grade-and-ingame-audit-protocol)。
 3. **不放二进制、不放 dump**：禁止提交游戏可执行文件、密钥或提取出的原始资源。
 4. **署名**：导入文档保留 `source:` 与 CC BY-NC-SA 4.0 许可；你的原创贡献也以同一许可发布。

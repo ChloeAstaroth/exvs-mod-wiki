@@ -19,7 +19,7 @@ and `unresolved_094`.
 The historical `model_scale`, `charge_damage_multiplier`, and
 `damage_correction_base` names are not justified by their native consumers.
 
-## OB evidence
+## VS2 evidence
 
 The dedicated getters are `sub_140634F00`, `sub_140634D00`, and
 `sub_140634BD0`. `sub_140636160` stores their results contiguously:

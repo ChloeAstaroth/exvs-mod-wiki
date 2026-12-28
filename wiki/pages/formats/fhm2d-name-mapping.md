@@ -23,12 +23,12 @@ hash-to-readable-name dictionary for extracted FHM2D workspaces.
 - `tools\fhm2d_name_mapping_overrides.json`
 
 The EXVS2 entries come from `0xHASH_meta.bin` source paths and are marked
-`exact-meta-path`. OB-only entries can be inferred from extracted structure JSON
+`exact-meta-path`. VS2-only entries can be inferred from extracted structure JSON
 payload names plus `ai_string_*.txt`; those are marked
-`inferred-ob-ai-string`. OB unit asset hashes from `tools\ob_unit.json` are
-marked `ob-unit-list`. OB param workspaces that expose a character ID in
+`inferred-ob-ai-string`. VS2 unit asset hashes from `tools\ob_unit.json` are
+marked `ob-unit-list`. VS2 param workspaces that expose a character ID in
 `chrsysparam.csyspm` are marked `ob-param-unit-id`. Research-backed local
-overrides are kept in `tools\fhm2d_name_mapping_overrides.json`. Real OB
+overrides are kept in `tools\fhm2d_name_mapping_overrides.json`. Real VS2
 dplcache packages that are not covered by the higher-confidence sources are
 read directly from `.fhm2d`; entries with internal file names are marked
 `ob-dplcache-internal`, and entries with no usable internal name are marked
@@ -66,12 +66,12 @@ read directly from `.fhm2d`; entries with internal file names are marked
   `003motion/001hito/002zgundm/002zgundm_005gunmk2_001` becomes
   `001hito_002zgundm_005gunmk2_001_<hash>`, not
   `001hito_002zgundm_002zgundm_005gunmk2_001_<hash>`.
-- OB AI string and character-ID-backed unit names use the full lower-snake unit
+- VS2 AI string and character-ID-backed unit names use the full lower-snake unit
   ID, preserving the leading numeric series and variant:
   `ai_CHR_014GNDM00_007REBONS_001` becomes
   `014gndm00_007rebons_001`. The older short form, such as
   `gndm00_007rebons`, is retained only as an alias.
-- OB structure JSON files use the hash from the file name when present, and
+- VS2 structure JSON files use the hash from the file name when present, and
   fall back to the internal `HashName` field for semantic paths such as
   `002chara/gundam_005gyan00_structure.json`.
 - Names are unique within each route. If two entries would produce the same
@@ -108,9 +108,9 @@ python tools\build_fhm2d_name_mapping.py `
   --output "src\assets\fhm2d-name-map.generated.json"
 ```
 
-## Validate Against Real OB Files
+## Validate Against Real VS2 Files
 
-Use the validation tool after regenerating the mapping. It scans the actual OB
+Use the validation tool after regenerating the mapping. It scans the actual VS2
 flat dplcache directory and reports coverage, unresolved hashes, hash-suffix
 names, duplicate names, and optional metadata source-path coverage.
 
@@ -128,11 +128,11 @@ python tools\validate_fhm2d_name_mapping.py `
 
 Useful stricter gates:
 
-- `--fail-on-missing` fails when any real OB `.fhm2d` hash has no mapping.
+- `--fail-on-missing` fails when any real VS2 `.fhm2d` hash has no mapping.
 - `--fail-on-hash-suffix` fails when any mapped name still ends in `_XXXXXXXX`.
 - `--max-missing N` and `--max-hash-suffix N` can lock a known baseline while
   allowing the current incomplete corpus to remain inspectable.
-- `--verify-ob-parse` parses every real OB `.fhm2d` metadata/record table with
+- `--verify-ob-parse` parses every real VS2 `.fhm2d` metadata/record table with
   the same parser used by the generator.
 - `--verify-ob-record-data` also decompresses/copies every parsed subfile
   payload. This is intentionally opt-in because it performs much heavier I/O.
@@ -152,18 +152,18 @@ Current generated stats:
 - `1` `manual-research-note` entry
 - `4243` entries matched to `character_list.json` character evidence
 - `52` current formal `E:\XB\解包\com\file\*\*_structure.json` structure hashes checked
-- `52` current formal OB structure hashes mapped
-- `0` current OB structure hashes remain unresolved
+- `52` current formal VS2 structure hashes mapped
+- `0` current VS2 structure hashes remain unresolved
 - `0` generic GUI names of the form `image_<hash>`, `flash_<hash>`, or `font_<hash>`
 - `0` duplicate route/name pairs
 
-Current real OB validation baseline against
+Current real VS2 validation baseline against
 `E:\OBHK0.3_v27\data\x64\dplcache_release`:
 
-- `19119` real OB `.fhm2d` files scanned
-- `19119` OB hashes mapped (`100.0%`)
-- `0` OB hashes still missing from the mapping
-- `3508` mapped OB entries still end in a hash suffix and need better naming
+- `19119` real VS2 `.fhm2d` files scanned
+- `19119` VS2 hashes mapped (`100.0%`)
+- `0` VS2 hashes still missing from the mapping
+- `3508` mapped VS2 entries still end in a hash suffix and need better naming
   evidence/rules
 - `0` generic GUI names of the form `image_<hash>`, `flash_<hash>`, or
   `font_<hash>`
@@ -189,12 +189,12 @@ Metadata audit:
 - `209474` unique metadata source paths were observed.
 - `0` metadata files with source paths are missing from the generated mapping.
 - `1546` metadata files with source paths are mapped by a non-exact source
-  such as the OB unit hash table because that source produces a less generic
+  such as the VS2 unit hash table because that source produces a less generic
   unit-facing name.
 
-Real OB FHM2D parse audit with `--verify-ob-parse`:
+Real VS2 FHM2D parse audit with `--verify-ob-parse`:
 
-- `19119` real OB `.fhm2d` files parsed
+- `19119` real VS2 `.fhm2d` files parsed
 - `0` parser failures
 - `383025` total subfile records
 - `346929` non-`.bin` subfile records
@@ -214,5 +214,5 @@ Real OB FHM2D parse audit with `--verify-ob-parse`:
 
 `character_list.json` does not currently contain the observed FHM2D pack hashes
 from `E:\XB\解包\com\file`; it is used as character evidence after a package
-path, AI string, OB unit table row, or `chrsysparam.csyspm` exposes a unit ID.
+path, AI string, VS2 unit table row, or `chrsysparam.csyspm` exposes a unit ID.
 

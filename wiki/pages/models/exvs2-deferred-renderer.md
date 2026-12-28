@@ -9,7 +9,7 @@ imported: true
 ---
 # EXVS2 deferred renderer
 
-The Over Boost renderer, reconstructed for the Unit Model Editor and the Scene
+The VS2 renderer, reconstructed for the Unit Model Editor and the Scene
 Editor viewports. It replaces the hand-tuned cel shading (`previewRenderStyle:
 "anime"`) with the pass graph the game actually runs.
 
@@ -24,7 +24,7 @@ tooling and the shader inventory live in the research tree
 (`EXVS2-POC/xDocs/Graphics_research/`); **no dump, listing or bytecode is
 committed here** — this repository carries the reconstruction only.
 
-Target scope is Over Boost and earlier, per `AGENTS.md`.
+Target scope is VS2 and earlier, per `AGENTS.md`.
 
 ## Pass graph
 

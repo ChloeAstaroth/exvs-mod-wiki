@@ -45,7 +45,7 @@ E:\XB\解包\com\file\040msc
 - 本轮反编译未传入 `--exvsMapping`，所以新样本函数名保持 `func_N`。旧 `0xBDBE6FEA` 分析文件中已有 21 个 `ACTION_*` 名称，不能直接用名称数量比较新旧样本。
 - Param 配对后确认：Unicorn / Sinanju 属于 classic local selector；NEXA-N 属于 external Param action-table。两类都不同于 `sys_2C/sys_2D` legacy embedded B4AC。
 - RX-78-2 同机体跨版本对照进一步确认：MBON-derived、FB-compatible `1011.c` 内嵌
-  29 x 128 B4AC；OB v27 RX 改走 classic local selector。29 个旧 action hash 与 OB
+  29 x 128 B4AC；VS2 v27 RX 改走 classic local selector。29 个旧 action hash 与 VS2
   `func_1058` 的 55 个 registry hash 无交集，跨版本必须按 input/body/resource 对齐。
 - Unicorn 的 `global143 -> field 0x17 -> 0.c global39` 已证明是双形态 selector 轴；slot 1 从 raw arms row 的 1 发切到 20 发，主射 callback 同时切换 bullet resource row。
 - Kshatriya 复用同一 field `0x17` 形成普通态/Besserung 复活轴；`func_1048/1047` 切换 5-to-3 arms loadout、character/speed Param 行和 registry，98 个唯一 projectile literal 全部命中 raw `bulletparam.bin`。

@@ -11,7 +11,7 @@ imported: true
 
 **Date:** 2026-07-26
 **Kind:** Binary-proven engine behaviour
-**Binary:** `vsac27_Release.exe`（OB v27），base `0x140000000`，IDA instance `ida-50652`
+**Binary:** `vsac27_Release.exe`（VS2 v27），base `0x140000000`，IDA instance `ida-50652`
 **前置文档:** [01-melee-hitbox-architecture.md](/combat/hitbox-research/01-melee-hitbox-architecture)
 
 ---

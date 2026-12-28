@@ -74,7 +74,7 @@ This scaffolds `wiki/pages/msc/my-topic.md` with frontmatter. Then edit, run `np
 
 ## 3. Content rules
 
-1. **Scope.** FB / MBON / GVS / VS2 (incl. XB, OB). Nothing targeting revisions later than OB that are still operated live.
+1. **Scope.** FB / MBON / GVS / VS2. Nothing targeting revisions later than VS2 that are still operated live.
 2. **Evidence.** Say how you know: static reading is E1, an in-game run is E3. Unverified claims must be marked as such — see the [evidence protocol](/en/msc/msc-research/msc-evidence-grade-and-ingame-audit-protocol).
 3. **No binaries, no dumps.** Never commit game executables, keys or extracted original assets.
 4. **Attribution.** Imported docs keep their `source:` link and CC BY-NC-SA 4.0 license. Write your own contributions under the same license.

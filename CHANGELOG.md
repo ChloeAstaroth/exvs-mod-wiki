@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.1.2 — 2026-12-26
+
+- 全站统一以 **VS2** 统称整套架构，去掉 XB / OB 的独立叫法：
+  - 手写页（首页、系列总览、VS2 / MBON / GVS 页、入门、术语表、下载、贡献、致谢、阅读路线）与 `scripts/taxonomy.mjs` 的系列/分类描述全部改写；术语表删除 `XB / OB` 行，VS2 行改为「整套架构的统一称呼」。
+  - `scripts/import-docs.mjs` 新增术语归一化 `TERM_RULES` / `normalizeTerms()`：只改正文与标题，保护行内代码、代码块、URL、链接目标与 Windows 路径；`Over Boost` / `OverBoost` / `Xtreme Boost` / 独立的 `XB`、`OB` → `VS2`，`OB v27` → `VS2 v27`，`XB / OB` 等并列写法合并为 `VS2`。
+  - 两个带 `ob` 的文件改名：`exvs2-ob-triad-mission-architecture` → `exvs2-triad-mission-architecture`、`legacy-1011-vs-ob-v27` → `legacy-1011-v27`（站内链接已同步）。
+- 重新导入并构建（248 页），部署到 ESA Pages 生产环境。
+
 ## 0.1.1 — 2026-12-26
 
 - 新增 `esa.jsonc`：`assets.directory=./dist`、`notFoundStrategy=404Page`，供 ESA 函数和 Pages（免费版）直接托管。
