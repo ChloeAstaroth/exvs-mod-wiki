@@ -14,6 +14,7 @@ GitHub is currently the only feedback channel for this wiki.
 
 ## What to get in touch about
 
+- Mod and doc submissions: [go to the submit page](/en/submit) (curated and listed after review)
 - Corrections, additions and translation suggestions
 - Tool usage questions or feature requests
 - Copyright, attribution or content-removal requests: include proof of ownership and the specific page links; the content will be removed or corrected once verified

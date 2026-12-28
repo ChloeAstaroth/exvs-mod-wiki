@@ -25,7 +25,7 @@ body:
     attributes:
       label: 适用系列 / Series (可多选在正文里说明)
       options:
-        - VS2 (incl. XB / OB)
+        - VS2
         - MBON
         - GVS
         - FB

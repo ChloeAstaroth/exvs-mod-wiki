@@ -18,6 +18,9 @@ hero:
     - theme: alt
       text: 参与贡献
       link: /contributing
+    - theme: alt
+      text: 投稿 MOD / 资料
+      link: /submit
 features:
   - title: 一个库，四个系列
     details: FB、MBON、GVS、VS2 并列对照。VS2 是本库的主战场，整套 VS2 架构统一记在 VS2 这一个名字之下。
