@@ -3,11 +3,13 @@ import Theme from 'vitepress/theme'
 import TranslationBanner from './components/TranslationBanner.vue'
 import PageFooter from './components/PageFooter.vue'
 import MusicPlayer from './components/MusicPlayer.vue'
+import DisclaimerModal from './components/DisclaimerModal.vue'
 const { Layout } = Theme
 </script>
 
 <template>
   <Layout>
+    <DisclaimerModal />
     <template #doc-before>
       <TranslationBanner />
     </template>
