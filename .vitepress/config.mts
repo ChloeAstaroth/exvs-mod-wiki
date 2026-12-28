@@ -43,6 +43,7 @@ function buildSidebar(manifest, lang) {
         { text: t('按标签浏览', 'Browse by tag'), link: `${prefix}/tags/` },
         { text: t('工具与资源下载', 'Tools & downloads'), link: `${prefix}/downloads` },
         { text: t('参与贡献', 'Contributing'), link: `${prefix}/contributing` },
+        { text: t('投稿 MOD / 资料', 'Submit'), link: `${prefix}/submit` },
         { text: t('致谢与许可', 'Credits & license'), link: `${prefix}/credits` },
         { text: t('联系', 'Contact'), link: `${prefix}/contact` },
       ],
@@ -78,6 +79,7 @@ function navFor(lang) {
     { text: t('标签', 'Tags'), link: `${p}/tags/` },
     { text: t('下载', 'Downloads'), link: `${p}/downloads` },
     { text: t('参与贡献', 'Contribute'), link: `${p}/contributing` },
+    { text: t('投稿', 'Submit'), link: `${p}/submit` },
     { text: t('联系', 'Contact'), link: `${p}/contact` },
   ]
 }

@@ -1,5 +1,8 @@
 blank_issues_enabled: true
 contact_links:
+  - name: 投稿 MOD / 资料 / Submit a mod or doc
+    url: https://exvs2mod.online/submit
+    about: 审核通过后收录到仓库并显示在网站 / Reviewed before publication on the site
   - name: 参与贡献指南 / Contributing guide
     url: https://exvs2mod.online/contributing
     about: 提 PR 之前先读这里：目录结构、frontmatter 规范、翻译命名、内容准则。
