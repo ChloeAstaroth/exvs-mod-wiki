@@ -4,7 +4,7 @@ lang: "en"
 category: "units"
 tags: ["unit", "ida"]
 series: ["vs2"]
-source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/unit-task-automata-vtable-reference.md"
+source: "exvs-mod-project/docs/unit-task-automata-vtable-reference.md"
 imported: true
 ---
 # UnitTaskAutomata VTable Abstracted Reference

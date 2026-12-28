@@ -4,7 +4,7 @@ lang: "zh"
 category: "msc"
 tags: ["msc", "unit"]
 series: ["vs2", "fb"]
-source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/msc-research/units/1001001-rx-78-2/README.md"
+source: "exvs-mod-project/docs/msc-research/units/1001001-rx-78-2/README.md"
 imported: true
 ---
 # 1001001 RX-78-2 Gundam MSC 研究

@@ -4,7 +4,7 @@ lang: "zh"
 category: "msc"
 tags: []
 series: ["vs2"]
-source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/msc-research/units/15008001-full-armor-unicorn/README.md"
+source: "exvs-mod-project/docs/msc-research/units/15008001-full-armor-unicorn/README.md"
 imported: true
 ---
 # 15008001 全装备独角兽：特格全解 + 初始形态研究

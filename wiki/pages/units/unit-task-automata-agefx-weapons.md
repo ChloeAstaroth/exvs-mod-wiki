@@ -4,7 +4,7 @@ lang: "en"
 category: "units"
 tags: ["unit"]
 series: ["vs2"]
-source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/unit-task-automata-agefx-weapons.md"
+source: "exvs-mod-project/docs/unit-task-automata-agefx-weapons.md"
 imported: true
 ---
 # 033GNDAGE_004GAGEFX (Gundam AGE-FX) Complete Weapons Analysis

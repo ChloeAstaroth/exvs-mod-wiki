@@ -4,7 +4,7 @@ lang: "en"
 category: "msc"
 tags: ["msc", "unit"]
 series: ["vs2"]
-source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/msc-research/units/66002001-gundam-pharact/README.md"
+source: "exvs-mod-project/docs/msc-research/units/66002001-gundam-pharact/README.md"
 imported: true
 ---
 # 66002001 Gundam Pharact MSC 研究

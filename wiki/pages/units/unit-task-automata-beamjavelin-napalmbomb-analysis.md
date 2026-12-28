@@ -4,7 +4,7 @@ lang: "en"
 category: "units"
 tags: ["unit"]
 series: ["vs2"]
-source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/unit-task-automata-beamjavelin-napalmbomb-analysis.md"
+source: "exvs-mod-project/docs/unit-task-automata-beamjavelin-napalmbomb-analysis.md"
 imported: true
 ---
 # BeamJavelin & NapalmBomb Weapon Behavior Analysis

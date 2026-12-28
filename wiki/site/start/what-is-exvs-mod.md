@@ -22,7 +22,7 @@ EXVS modding means editing the data of *Mobile Suit Gundam Extreme Vs.* games so
 ## What you need
 
 - Your own game dump. This wiki never hosts the game, keys, or extracted original assets.
-- The editor and CLI tools: [exvs-mod-project](https://github.com/kjjkjjzyayufqza/exvs-mod-project) — a Rust + React desktop editor that ships `mscdec` / `msclang`, `exvs2-json` and `fhm2d-extract`.
+- The editor and CLI tools: exvs-mod-project — a Rust + React desktop editor that ships `mscdec` / `msclang`, `exvs2-json` and `fhm2d-extract`.
 - Blender for FBX model / motion round trips; optionally IDA or Ghidra for native-layer verification.
 - Patience and backups: back up before editing, and verify in training mode before touching online play.
 
@@ -36,7 +36,7 @@ This library covers **VS2 and earlier revisions only** (FB / MBON / GVS / VS2). 
 
 ## Unofficial fan resource
 
-This wiki is unofficial and not affiliated with Bandai Namco or Sunrise. Content is imported from [exvs-mod-project](https://github.com/kjjkjjzyayufqza/exvs-mod-project) docs (CC BY-NC-SA 4.0) and community work such as [descatal/BoostStudio](https://github.com/descatal/BoostStudio). Keep attribution when you reuse it.
+This wiki is unofficial and not affiliated with Bandai Namco or Sunrise. Content is imported from exvs-mod-project docs (CC BY-NC-SA 4.0) and community work such as [descatal/BoostStudio](https://github.com/descatal/BoostStudio). Keep attribution when you reuse it.
 
 ## Next
 

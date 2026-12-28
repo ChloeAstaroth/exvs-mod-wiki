@@ -22,7 +22,7 @@ EXVS MOD 指修改《机动战士高达 EXTREME VS.》系列游戏的数据，�
 ## 需要准备什么
 
 - 一份自有的游戏 dump。本库不提供，也不托管游戏本体、密钥或提取出来的原始资源。
-- 编辑器与命令行工具：[exvs-mod-project](https://github.com/kjjkjjzyayufqza/exvs-mod-project)，带 `mscdec` / `msclang`、`exvs2-json`、`fhm2d-extract` 等工具。
+- 编辑器与命令行工具：exvs-mod-project，带 `mscdec` / `msclang`、`exvs2-json`、`fhm2d-extract` 等工具。
 - Blender，用于模型 / 动作的 FBX 往返；可选 IDA 或 Ghidra 做原生层验证。
 - 耐心与备份：改之前先备份，先在训练场 / 离线验证，确认没问题再谈联机。
 
@@ -36,7 +36,7 @@ FB、MBON、GVS、VS2。凡是共用 **VS2 架构**（同一套 0c/1c/2c 脚本�
 
 ## 非官方声明
 
-本库是爱好者资料，与万代南梦宫、日升无关。文档内容来自 [exvs-mod-project](https://github.com/kjjkjjzyayufqza/exvs-mod-project) 的 docs（CC BY-NC-SA 4.0）以及 [descatal/BoostStudio](https://github.com/descatal/BoostStudio) 等社区成果，转载引用请保留署名。
+本库是爱好者资料，与万代南梦宫、日升无关。文档内容来自 exvs-mod-project 的 docs（CC BY-NC-SA 4.0）以及 [descatal/BoostStudio](https://github.com/descatal/BoostStudio) 等社区成果，转载引用请保留署名。
 
 ## 接下来
 

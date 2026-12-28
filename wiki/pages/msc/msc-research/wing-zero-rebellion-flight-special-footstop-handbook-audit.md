@@ -4,7 +4,7 @@ lang: "en"
 category: "msc"
 tags: ["msc", "unit"]
 series: ["vs2"]
-source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/msc-research/wing-zero-rebellion-flight-special-footstop-handbook-audit.md"
+source: "exvs-mod-project/docs/msc-research/wing-zero-rebellion-flight-special-footstop-handbook-audit.md"
 imported: true
 ---
 # Rebellion 飞行特射足止 / 瞄准：MSC 手册全盘审计

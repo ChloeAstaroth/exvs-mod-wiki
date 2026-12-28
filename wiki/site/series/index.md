@@ -19,5 +19,5 @@ Four generations are covered here: **VS2, MBON, GVS and FB**. They share the sam
 ## How the generations relate
 
 - **VS2 is the umbrella name.** This wiki writes the whole architecture — the 0c/1c/2c MSC layering, the SSBH container family and the param layout — as **VS2**, without splitting it by revision. The reference image is `vsac27_Release.exe` (VS2 v27). Anything later than VS2 that is still operated live is out of scope.
-- **MBON and GVS** are PS4 titles that reuse the VS2 workflow. Their format findings come from two sources: MBON from descatal's BoostStudio, GVS from kjjkjjzyayufqza's own work on top of the VS2 research. See the [MBON / GVS workflow](/en/series/mbon-gvs/README).
+- **MBON and GVS** are PS4 titles that reuse the VS2 workflow. Their format findings come from two sources: MBON from descatal's BoostStudio, GVS from the project's own work on top of the VS2 research. See the [MBON / GVS workflow](/en/series/mbon-gvs/README).
 - **FB** is the previous (PS3) generation with its own containers. BoostStudio currently prioritises FB formats, so it is the reference implementation for that row.

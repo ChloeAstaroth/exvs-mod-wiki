@@ -1,4 +1,4 @@
-// One-way importer: pulls the research docs of kjjkjjzyayufqza/exvs-mod-project
+// One-way importer: pulls the research docs of exvs-mod-project
 // (docs/, CC BY-NC-SA 4.0) into wiki/pages/<category>/ with generated frontmatter,
 // rewritten links and bundled non-markdown assets.
 //
@@ -21,7 +21,9 @@ const SRC = argOf('--src', process.env.EXVS_DOCS || 'J:/WORK/EXVS/docs')
 const DRY = args.includes('--dry')
 const PAGES_OUT = path.join(ROOT, 'wiki', 'pages')
 const ASSETS_OUT = path.join(ROOT, 'wiki', 'assets')
-const SRC_URL = 'https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/'
+// `source:` is a repository-relative path (no remote URL): the upstream author asked
+// not to be named on this wiki, so the GitHub owner handle must not be emitted anywhere.
+const SRC_PREFIX = 'exvs-mod-project/docs/'
 
 const EXCLUDE_DIRS = new Set(['agent-sessions', 'superpowers', '.git'])
 const EXCLUDE_NAME = /^(AGENTS|CLAUDE|GEMINI|INDEX)\.md$|^agent-index\.md$|^CONTEXT\.md$|^\./
@@ -203,6 +205,31 @@ function normalizeTerms(line) {
   return parts.map((p, i) => (i % 2 ? p : normalizeProse(p))).join('')
 }
 
+// ------------------------------------------------- author scrub: no handle on this wiki
+// The upstream author asked not to be named here. The handle is stripped from prose,
+// inline code, URLs and repo paths; the project name "exvs-mod-project" stays.
+// Order matters: longer forms first, bare handle last.
+
+const AUTHOR_SCRUB = [
+  // markdown links that point at the handle: keep the label, drop the link
+  [/\[([^\]]*)\]\(https?:\/\/(?:github\.com|buymeacoffee\.com)\/kjjkjjzyayufqza[^)]*\)/gi, '$1'],
+  [/\[([^\]]*)\]\(https?:\/\/buymeacoffee\.com\/kjjkjj[^)]*\)/gi, '$1'],
+  [/https?:\/\/github\.com\/kjjkjjzyayufqza\/exvs-mod-project(?:\/(?:releases|blob\/main\/docs)[^\s)`\]>]*)?/gi, 'exvs-mod-project'],
+  [/https?:\/\/buymeacoffee\.com\/kjjkjj(?:\/[^\s)`\]>]*)?/gi, 'tip link omitted'],
+  [/([A-Za-z]:\\Users\\)kjjkjj\b/gi, '$1<user>'],
+  [/\bcom\.kjjkjjzyayufqza\.exvsmod\b/gi, 'com.exvsmod.app'],
+  [/kjjkjjzyayufqza\/([A-Za-z0-9_.-]+)/gi, '$1'],
+  [/kjjkjjzyayufqza(?:'s|’s)/gi, "the upstream project's"],
+  [/by \*\*AuthorHandle\*\*\s*kjjkjjzyayufqza/gi, 'by its author (handle omitted)'],
+  [/kjjkjjzyayufqza/gi, 'the upstream project'],
+]
+
+function scrubAuthor(text) {
+  let s = text
+  for (const [re, to] of AUTHOR_SCRUB) s = s.replace(re, to)
+  return s
+}
+
 const yamlStr = (v) => JSON.stringify(v)
 const yamlList = (arr) => `[${arr.map((s) => JSON.stringify(s)).join(', ')}]`
 
@@ -309,7 +336,8 @@ function rewriteBody(md, fromRel) {
     if (fence) { out.push(line); continue }
     out.push(escapeVue(normalizeTerms(rewriteLine(line, fromRel))))
   }
-  return out.join('\n')
+  // author scrub runs on the joined body so wrapped sentences still match
+  return scrubAuthor(out.join('\n'))
 }
 
 if (!DRY) {
@@ -321,12 +349,12 @@ for (const d of docs.values()) {
   const body = rewriteBody(d.body, d.rel)
   const fm = [
     '---',
-    `title: ${yamlStr(d.title)}`,
+    `title: ${yamlStr(scrubAuthor(d.title))}`,
     `lang: ${yamlStr(d.lang)}`,
     `category: ${yamlStr(d.cat)}`,
     `tags: ${yamlList(d.tags)}`,
     `series: ${yamlList(d.series)}`,
-    `source: ${yamlStr(SRC_URL + d.rel.split('/').map(encodeURIComponent).join('/'))}`,
+    `source: ${yamlStr(SRC_PREFIX + d.rel.split('/').map(encodeURIComponent).join('/'))}`,
     `imported: true`,
     '---',
     '',

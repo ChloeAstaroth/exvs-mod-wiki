@@ -4,7 +4,7 @@ lang: "en"
 category: "series"
 tags: ["tool"]
 series: ["vs2", "mbon", "gvs"]
-source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/mbon-gvs/README.md"
+source: "exvs-mod-project/docs/mbon-gvs/README.md"
 imported: true
 ---
 # MBON / GVS (PS4) modding workflow
@@ -17,8 +17,8 @@ changed packages into a mod folder. They are isolated from the VS2 code (see
 
 Credits: every MBON format finding comes from descatal's
 [BoostStudio](https://github.com/descatal/BoostStudio) (reimplemented, not
-copied). GVS support is kjjkjjzyayufqza's own result, built on this project's
-VS2 research. Tooling: kjjkjjzyayufqza.
+copied). GVS support is the upstream project's own result, built on this project's
+VS2 research. Tooling: the upstream project.
 
 ## Folders
 

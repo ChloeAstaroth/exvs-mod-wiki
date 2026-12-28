@@ -4,7 +4,7 @@ lang: "en"
 category: "msc"
 tags: ["msc"]
 series: ["vs2"]
-source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/msc-research/MSC_AI_PRIMER.md"
+source: "exvs-mod-project/docs/msc-research/MSC_AI_PRIMER.md"
 imported: true
 ---
 # EXVS2 MSC Primer for AI Agents

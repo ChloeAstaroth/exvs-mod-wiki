@@ -4,7 +4,7 @@ lang: "zh"
 category: "msc"
 tags: ["msc"]
 series: ["vs2"]
-source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/msc-research/msc-modder-operating-manual.md"
+source: "exvs-mod-project/docs/msc-research/msc-modder-operating-manual.md"
 imported: true
 ---
 # MSC 模组开发操作手册：从 29664 行 `2.c` 读到可改点

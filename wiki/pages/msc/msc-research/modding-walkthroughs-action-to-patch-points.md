@@ -4,7 +4,7 @@ lang: "zh"
 category: "msc"
 tags: ["msc"]
 series: ["vs2"]
-source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/msc-research/modding-walkthroughs-action-to-patch-points.md"
+source: "exvs-mod-project/docs/msc-research/modding-walkthroughs-action-to-patch-points.md"
 imported: true
 ---
 # MSC 模组实战 walkthrough：从玩家目标追到可改点

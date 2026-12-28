@@ -4,7 +4,7 @@ lang: "zh"
 category: "msc"
 tags: ["msc"]
 series: ["vs2"]
-source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/msc-research/cs-action-charge-slot-consumption.md"
+source: "exvs-mod-project/docs/msc-research/cs-action-charge-slot-consumption.md"
 imported: true
 ---
 # MSC CS 动作必须在入口消费 charge slot

@@ -4,7 +4,7 @@ lang: "en"
 category: "msc"
 tags: ["msc"]
 series: ["vs2"]
-source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/msc-research/msc-repack-runnable-guide.md"
+source: "exvs-mod-project/docs/msc-research/msc-repack-runnable-guide.md"
 imported: true
 ---
 # MSC Repack Runnable Guide

@@ -4,7 +4,7 @@ lang: "en"
 category: "archive"
 tags: ["porting"]
 series: ["vs2"]
-source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/adr/0007-agent-contract-in-repo-write-cross-product-refuse.md"
+source: "exvs-mod-project/docs/adr/0007-agent-contract-in-repo-write-cross-product-refuse.md"
 imported: true
 ---
 # Agents may write in this repo; they may not port it into another product

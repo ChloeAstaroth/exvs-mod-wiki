@@ -4,7 +4,7 @@ lang: "en"
 category: "msc"
 tags: ["tool"]
 series: ["vs2"]
-source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/msc-research/camera-clip-bst-loader.md"
+source: "exvs-mod-project/docs/msc-research/camera-clip-bst-loader.md"
 imported: true
 ---
 # Camera clip BST loader (battle path)

@@ -4,7 +4,7 @@ lang: "zh"
 category: "msc"
 tags: []
 series: ["vs2"]
-source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/msc-research/gyan-melee-direction-actions.md"
+source: "exvs-mod-project/docs/msc-research/gyan-melee-direction-actions.md"
 imported: true
 ---
 # Gyan 方向格斗 Action 对照（用户验证）

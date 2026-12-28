@@ -4,7 +4,7 @@ lang: "zh"
 category: "combat"
 tags: ["cmdaction"]
 series: ["vs2"]
-source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/cmdaction-research/README.md"
+source: "exvs-mod-project/docs/cmdaction-research/README.md"
 imported: true
 ---
 # VDK::GAM CmdAction 系统研究

@@ -4,7 +4,7 @@ lang: "en"
 category: "msc"
 tags: ["unit"]
 series: ["vs2"]
-source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/msc-research/wing-zero-rebellion-slot3-flying-land-reload.md"
+source: "exvs-mod-project/docs/msc-research/wing-zero-rebellion-slot3-flying-land-reload.md"
 imported: true
 ---
 # Rebellion slot 3 飛翔：鸟形态卸 HUD + 着地リロード

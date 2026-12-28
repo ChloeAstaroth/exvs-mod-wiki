@@ -4,7 +4,7 @@ lang: "zh"
 category: "msc"
 tags: []
 series: ["vs2"]
-source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/msc-research/2c-function-clusters.md"
+source: "exvs-mod-project/docs/msc-research/2c-function-clusters.md"
 imported: true
 ---
 # `2.c` 函数群与区段索引

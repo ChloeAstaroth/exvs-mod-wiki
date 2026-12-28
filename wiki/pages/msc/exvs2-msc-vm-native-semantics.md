@@ -4,7 +4,7 @@ lang: "en"
 category: "msc"
 tags: ["msc", "ida"]
 series: ["vs2"]
-source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/exvs2-msc-vm-native-semantics.md"
+source: "exvs-mod-project/docs/exvs2-msc-vm-native-semantics.md"
 imported: true
 ---
 # EXVS2 MSC Native VM Semantics

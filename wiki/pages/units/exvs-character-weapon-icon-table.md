@@ -4,7 +4,7 @@ lang: "en"
 category: "units"
 tags: ["unit"]
 series: ["vs2"]
-source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/exvs-character-weapon-icon-table.md"
+source: "exvs-mod-project/docs/exvs-character-weapon-icon-table.md"
 imported: true
 ---
 # Character pack weapon HUD icons (`weapon_icon`)

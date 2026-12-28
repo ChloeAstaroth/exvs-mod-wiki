@@ -4,7 +4,7 @@ lang: "zh"
 category: "msc"
 tags: ["msc"]
 series: ["vs2"]
-source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/msc-research/msc-ai-edit-block-rule.md"
+source: "exvs-mod-project/docs/msc-research/msc-ai-edit-block-rule.md"
 imported: true
 ---
 # MSC AI 修改块注释规范

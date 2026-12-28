@@ -4,7 +4,7 @@ lang: "en"
 category: "params"
 tags: ["param"]
 series: ["vs2", "fb"]
-source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/param-research/2026-07-25-speedparam-grade-gcdef.md"
+source: "exvs-mod-project/docs/param-research/2026-07-25-speedparam-grade-gcdef.md"
 imported: true
 ---
 # speedparam field-hash grading — group GCDEF

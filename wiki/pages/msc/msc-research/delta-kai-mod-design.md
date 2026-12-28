@@ -4,7 +4,7 @@ lang: "zh"
 category: "msc"
 tags: ["unit"]
 series: ["vs2"]
-source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/msc-research/delta-kai-mod-design.md"
+source: "exvs-mod-project/docs/msc-research/delta-kai-mod-design.md"
 imported: true
 ---
 # 德尔塔改（Gundam Delta Kai）MOD 武装设计稿

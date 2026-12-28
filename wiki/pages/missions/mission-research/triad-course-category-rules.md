@@ -4,7 +4,7 @@ lang: "zh"
 category: "missions"
 tags: []
 series: ["vs2"]
-source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/mission-research/triad-course-category-rules.md"
+source: "exvs-mod-project/docs/mission-research/triad-course-category-rules.md"
 imported: true
 ---
 # course category 是规则开关，不是标签（E3 / E3-）

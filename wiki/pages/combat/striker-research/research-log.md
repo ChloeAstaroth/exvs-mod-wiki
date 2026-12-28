@@ -4,7 +4,7 @@ lang: "en"
 category: "combat"
 tags: ["striker"]
 series: ["vs2"]
-source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/striker-research/research-log.md"
+source: "exvs-mod-project/docs/striker-research/research-log.md"
 imported: true
 ---
 # Striker research — step log

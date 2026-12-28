@@ -4,7 +4,7 @@ lang: "en"
 category: "units"
 tags: ["unit"]
 series: ["vs2"]
-source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/unit-task-automata-spawn-trace.md"
+source: "exvs-mod-project/docs/unit-task-automata-spawn-trace.md"
 imported: true
 ---
 # UnitTask Creation Flow: Complete Trace (Registration → Spawn)

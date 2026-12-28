@@ -4,7 +4,7 @@ lang: "zh"
 category: "msc"
 tags: []
 series: ["vs2", "fb"]
-source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/msc-research/alt2-gerobi-stop-and-followup.md"
+source: "exvs-mod-project/docs/msc-research/alt2-gerobi-stop-and-followup.md"
 imported: true
 ---
 # Rebellion N 特射：中途停掉照射，再打一发巨大的

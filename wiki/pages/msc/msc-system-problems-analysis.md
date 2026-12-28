@@ -4,7 +4,7 @@ lang: "en"
 category: "msc"
 tags: ["msc", "syscall"]
 series: ["vs2"]
-source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/msc-system-problems-analysis.md"
+source: "exvs-mod-project/docs/msc-system-problems-analysis.md"
 imported: true
 ---
 # MSC System Problems Analysis

@@ -4,7 +4,7 @@ lang: "en"
 category: "msc"
 tags: ["syscall"]
 series: ["vs2"]
-source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/msc-research/func158-shot-recoil-sys46.md"
+source: "exvs-mod-project/docs/msc-research/func158-shot-recoil-sys46.md"
 imported: true
 ---
 # `func_158`：射击后坐力（自然后退）

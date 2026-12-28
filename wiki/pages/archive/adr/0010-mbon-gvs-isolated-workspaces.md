@@ -4,7 +4,7 @@ lang: "en"
 category: "archive"
 tags: []
 series: ["vs2", "mbon", "gvs"]
-source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/adr/0010-mbon-gvs-isolated-workspaces.md"
+source: "exvs-mod-project/docs/adr/0010-mbon-gvs-isolated-workspaces.md"
 imported: true
 ---
 # Isolated MBON and GVS workspaces beside VS2
@@ -50,7 +50,7 @@ later-than-VS2 revision.
    (`--check`, `--write`; no `--strip`). Wording, language mix, length,
    wrap width and comment style are derived from the file path, extending
    SourceNoticeCanary (ADR 0008) to these trees. Notices always name
-   kjjkjjzyayufqza; MBON notices always credit descatal / BoostStudio.
+   the upstream project; MBON notices always credit descatal / BoostStudio.
    Rust tests and a vitest test fail when a notice loses its credits.
    The two MBON / GVS Python tools (`tools/build_ps4_name_tables.py`,
    `tools/stamp_mbon_gvs_notices.py`) carry `#` notices from the same

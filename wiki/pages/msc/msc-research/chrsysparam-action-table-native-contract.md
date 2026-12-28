@@ -4,7 +4,7 @@ lang: "zh"
 category: "msc"
 tags: ["param", "ida"]
 series: ["vs2"]
-source: "https://github.com/kjjkjjzyayufqza/exvs-mod-project/blob/main/docs/msc-research/chrsysparam-action-table-native-contract.md"
+source: "exvs-mod-project/docs/msc-research/chrsysparam-action-table-native-contract.md"
 imported: true
 ---
 # chrsysparam.csyspm 动作表：native 契约、人类视角映射与编辑规则
