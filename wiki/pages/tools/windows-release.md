@@ -4,7 +4,7 @@ lang: "en"
 category: "tools"
 tags: ["tool"]
 series: ["vs2"]
-source: "exvs-mod-project/docs/windows-release.md"
+source: "EXVS2MODTOOLS/docs/windows-release.md"
 imported: true
 ---
 # Windows releases

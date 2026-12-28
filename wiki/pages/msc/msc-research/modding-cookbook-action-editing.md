@@ -4,7 +4,7 @@ lang: "zh"
 category: "msc"
 tags: ["msc"]
 series: ["vs2"]
-source: "exvs-mod-project/docs/msc-research/modding-cookbook-action-editing.md"
+source: "EXVS2MODTOOLS/docs/msc-research/modding-cookbook-action-editing.md"
 imported: true
 ---
 # MSC 模组开发 cookbook：按改动目标反查 `2.c`

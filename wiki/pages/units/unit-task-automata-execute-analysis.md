@@ -4,7 +4,7 @@ lang: "en"
 category: "units"
 tags: ["cmdaction", "unit"]
 series: ["vs2"]
-source: "exvs-mod-project/docs/unit-task-automata-execute-analysis.md"
+source: "EXVS2MODTOOLS/docs/unit-task-automata-execute-analysis.md"
 imported: true
 ---
 # CCmdActionManager Execute() Analysis

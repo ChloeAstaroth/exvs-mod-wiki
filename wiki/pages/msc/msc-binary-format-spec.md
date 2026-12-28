@@ -4,7 +4,7 @@ lang: "en"
 category: "msc"
 tags: ["msc"]
 series: ["vs2"]
-source: "exvs-mod-project/docs/msc-binary-format-spec.md"
+source: "EXVS2MODTOOLS/docs/msc-binary-format-spec.md"
 imported: true
 ---
 # MSC Binary Format Specification — VS2

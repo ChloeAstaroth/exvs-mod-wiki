@@ -4,7 +4,7 @@ lang: "zh"
 category: "msc"
 tags: []
 series: ["vs2"]
-source: "exvs-mod-project/docs/msc-research/2c-first-hour-source-reading-roadmap.md"
+source: "EXVS2MODTOOLS/docs/msc-research/2c-first-hour-source-reading-roadmap.md"
 imported: true
 ---
 # 逆向者第一小时：打开 `2.c` 后怎么读到可改点

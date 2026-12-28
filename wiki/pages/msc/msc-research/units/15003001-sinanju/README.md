@@ -4,7 +4,7 @@ lang: "en"
 category: "msc"
 tags: ["msc"]
 series: ["vs2", "fb"]
-source: "exvs-mod-project/docs/msc-research/units/15003001-sinanju/README.md"
+source: "EXVS2MODTOOLS/docs/msc-research/units/15003001-sinanju/README.md"
 imported: true
 ---
 # 15003001 Sinanju / 003SINANJ MSC 研究

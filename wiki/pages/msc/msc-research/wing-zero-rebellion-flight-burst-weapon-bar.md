@@ -4,7 +4,7 @@ lang: "en"
 category: "msc"
 tags: ["unit"]
 series: ["vs2"]
-source: "exvs-mod-project/docs/msc-research/wing-zero-rebellion-flight-burst-weapon-bar.md"
+source: "EXVS2MODTOOLS/docs/msc-research/wing-zero-rebellion-flight-burst-weapon-bar.md"
 imported: true
 ---
 # Rebellion 飞行中觉醒：武装栏变回 normal

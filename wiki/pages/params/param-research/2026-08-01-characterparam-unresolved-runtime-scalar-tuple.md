@@ -4,7 +4,7 @@ lang: "en"
 category: "params"
 tags: ["param"]
 series: ["vs2"]
-source: "exvs-mod-project/docs/param-research/2026-08-01-characterparam-unresolved-runtime-scalar-tuple.md"
+source: "EXVS2MODTOOLS/docs/param-research/2026-08-01-characterparam-unresolved-runtime-scalar-tuple.md"
 imported: true
 ---
 # Characterparam unresolved runtime scalar tuple

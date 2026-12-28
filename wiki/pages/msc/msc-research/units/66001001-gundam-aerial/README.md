@@ -4,7 +4,7 @@ lang: "en"
 category: "msc"
 tags: ["msc", "unit"]
 series: ["vs2"]
-source: "exvs-mod-project/docs/msc-research/units/66001001-gundam-aerial/README.md"
+source: "EXVS2MODTOOLS/docs/msc-research/units/66001001-gundam-aerial/README.md"
 imported: true
 ---
 # 66001001 Gundam Aerial MSC 研究

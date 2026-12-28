@@ -4,7 +4,7 @@ lang: "en"
 category: "formats"
 tags: ["fhm2d", "stage", "ingame"]
 series: ["vs2"]
-source: "exvs-mod-project/docs/checklist/repack-stage-fhm2d-checklist.md"
+source: "EXVS2MODTOOLS/docs/checklist/repack-stage-fhm2d-checklist.md"
 imported: true
 ---
 # Repack Stage FHM2D — AI Agent Checklist

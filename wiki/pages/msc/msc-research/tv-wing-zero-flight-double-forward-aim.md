@@ -4,7 +4,7 @@ lang: "zh"
 category: "msc"
 tags: ["unit"]
 series: ["vs2"]
-source: "exvs-mod-project/docs/msc-research/tv-wing-zero-flight-double-forward-aim.md"
+source: "EXVS2MODTOOLS/docs/msc-research/tv-wing-zero-flight-double-forward-aim.md"
 imported: true
 ---
 # TV Wing Zero：飞行中连按两次前进自动对准

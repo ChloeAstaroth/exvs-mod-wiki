@@ -4,7 +4,7 @@ lang: "en"
 category: "series"
 tags: ["tool"]
 series: ["vs2", "mbon", "gvs"]
-source: "exvs-mod-project/docs/mbon-gvs/README.md"
+source: "EXVS2MODTOOLS/docs/mbon-gvs/README.md"
 imported: true
 ---
 # MBON / GVS (PS4) modding workflow

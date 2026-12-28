@@ -4,7 +4,7 @@ lang: "en"
 category: "msc"
 tags: ["unit"]
 series: ["vs2"]
-source: "exvs-mod-project/docs/msc-research/wing-zero-rebellion-normal-special-shot-ex.md"
+source: "EXVS2MODTOOLS/docs/msc-research/wing-zero-rebellion-normal-special-shot-ex.md"
 imported: true
 ---
 # Rebellion normal 特射：独立觉醒行（TWINBUSTERRIFLE / TWINBUSTERRIFLE_EX）

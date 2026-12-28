@@ -4,7 +4,7 @@ lang: "en"
 category: "models"
 tags: ["numatb", "porting"]
 series: ["vs2", "gvs"]
-source: "exvs-mod-project/docs/gvs-numatb-step2-migration-changes.md"
+source: "EXVS2MODTOOLS/docs/gvs-numatb-step2-migration-changes.md"
 imported: true
 ---
 # GVS to EXVS2 Numatb Step2 Migration Changes

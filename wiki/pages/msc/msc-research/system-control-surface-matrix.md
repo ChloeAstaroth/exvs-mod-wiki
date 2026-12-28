@@ -4,7 +4,7 @@ lang: "zh"
 category: "msc"
 tags: ["msc"]
 series: ["vs2"]
-source: "exvs-mod-project/docs/msc-research/system-control-surface-matrix.md"
+source: "EXVS2MODTOOLS/docs/msc-research/system-control-surface-matrix.md"
 imported: true
 ---
 # MSC 系统控制面矩阵：BD / 移动 / 镜头 / 动作 / 射击 / 格斗怎么改

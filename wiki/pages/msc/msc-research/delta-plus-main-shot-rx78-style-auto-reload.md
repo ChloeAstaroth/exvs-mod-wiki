@@ -4,7 +4,7 @@ lang: "zh"
 category: "msc"
 tags: []
 series: ["vs2"]
-source: "exvs-mod-project/docs/msc-research/delta-plus-main-shot-rx78-style-auto-reload.md"
+source: "EXVS2MODTOOLS/docs/msc-research/delta-plus-main-shot-rx78-style-auto-reload.md"
 imported: true
 ---
 # Delta Plus 主射调用链与 RX-78-2 风格自动回弹方案

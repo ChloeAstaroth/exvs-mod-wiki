@@ -4,7 +4,7 @@ lang: "en"
 category: "reverse"
 tags: []
 series: ["vs2"]
-source: "exvs-mod-project/docs/ida-dumps/sub_1405F9010_DamageDispatcher.md"
+source: "EXVS2MODTOOLS/docs/ida-dumps/sub_1405F9010_DamageDispatcher.md"
 imported: true
 ---
 # sub_1405F9010 — DamageDispatcher

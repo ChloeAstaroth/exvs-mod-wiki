@@ -4,7 +4,7 @@ lang: "en"
 category: "units"
 tags: ["striker", "unit"]
 series: ["vs2"]
-source: "exvs-mod-project/docs/unit-task-automata-summon-analysis.md"
+source: "EXVS2MODTOOLS/docs/unit-task-automata-summon-analysis.md"
 imported: true
 ---
 # UnitTaskAutomata Summon/Assist System Deep Analysis

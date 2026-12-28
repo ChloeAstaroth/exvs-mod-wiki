@@ -4,7 +4,7 @@ lang: "en"
 category: "msc"
 tags: ["unit"]
 series: ["vs2"]
-source: "exvs-mod-project/docs/msc-research/wing-zero-rebellion-empty-front-back-sub-se.md"
+source: "EXVS2MODTOOLS/docs/msc-research/wing-zero-rebellion-empty-front-back-sub-se.md"
 imported: true
 ---
 # Rebellion empty 前后副射：`func_309` fire SE retrigger

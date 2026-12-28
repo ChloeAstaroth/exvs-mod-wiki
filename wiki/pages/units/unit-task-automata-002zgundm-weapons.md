@@ -4,7 +4,7 @@ lang: "en"
 category: "units"
 tags: ["unit"]
 series: ["vs2"]
-source: "exvs-mod-project/docs/unit-task-automata-002zgundm-weapons.md"
+source: "EXVS2MODTOOLS/docs/unit-task-automata-002zgundm-weapons.md"
 imported: true
 ---
 # 002ZGUNDM (Zeta Gundam Group) Complete Weapons Analysis

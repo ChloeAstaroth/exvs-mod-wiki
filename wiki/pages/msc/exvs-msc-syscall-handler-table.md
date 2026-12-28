@@ -4,7 +4,7 @@ lang: "zh"
 category: "msc"
 tags: ["msc", "syscall", "ida"]
 series: ["vs2"]
-source: "exvs-mod-project/docs/exvs-msc-syscall-handler-table.md"
+source: "EXVS2MODTOOLS/docs/exvs-msc-syscall-handler-table.md"
 imported: true
 ---
 # MSC syscall → native handler：槽位表与查找方法（VS2 v27）

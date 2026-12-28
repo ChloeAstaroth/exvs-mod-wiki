@@ -4,7 +4,7 @@ lang: "zh"
 category: "msc"
 tags: ["msc"]
 series: ["vs2"]
-source: "exvs-mod-project/docs/msc-research/msc-falsified-negatives-registry.md"
+source: "EXVS2MODTOOLS/docs/msc-research/msc-falsified-negatives-registry.md"
 imported: true
 ---
 # MSC 被证伪做法总登记（E3- 负面结果）

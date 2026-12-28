@@ -4,7 +4,7 @@ lang: "en"
 category: "msc"
 tags: ["msc"]
 series: ["vs2", "fb"]
-source: "exvs-mod-project/docs/msc-research/units/15004001-delta-plus/README.md"
+source: "EXVS2MODTOOLS/docs/msc-research/units/15004001-delta-plus/README.md"
 imported: true
 ---
 # 15004001 Delta Plus / 004DELTPL MSC 研究

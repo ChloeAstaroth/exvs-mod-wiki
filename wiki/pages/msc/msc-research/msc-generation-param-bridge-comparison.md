@@ -4,7 +4,7 @@ lang: "en"
 category: "msc"
 tags: ["msc", "param"]
 series: ["vs2", "mbon", "fb"]
-source: "exvs-mod-project/docs/msc-research/msc-generation-param-bridge-comparison.md"
+source: "EXVS2MODTOOLS/docs/msc-research/msc-generation-param-bridge-comparison.md"
 imported: true
 ---
 # MSC 代际与 Param Action Bridge 对比

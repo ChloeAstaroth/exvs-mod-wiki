@@ -11,8 +11,8 @@ Four generations are covered here: **VS2, MBON, GVS and FB**. They share the sam
 
 | Series | Platform | Archive entry | Key formats | Tooling | Start with |
 | --- | --- | --- | --- | --- | --- |
-| [VS2](/en/series/vs2) | Arcade / home port | `0.bscex` / `1.cscex` / `2.dscex` inside the unit package | MSC, SSBH (`nusktb` / `nuanmb` / `numatb`), param tables, FHM2D | exvs-mod-project main target (reference image `vsac27_Release.exe`, VS2 v27) | [VS2](/en/series/vs2) |
-| [MBON](/en/series/mbon) | PS4 `CUSA15006` | `archives/XX/HASH.bin`, opened by hash | VS2 family, MBON format findings from BoostStudio | Isolated workspace in exvs-mod-project: Single FHM, Repack changes | [MBON](/en/series/mbon) |
+| [VS2](/en/series/vs2) | Arcade / home port | `0.bscex` / `1.cscex` / `2.dscex` inside the unit package | MSC, SSBH (`nusktb` / `nuanmb` / `numatb`), param tables, FHM2D | EXVS2MODTOOLS main target (reference image `vsac27_Release.exe`, VS2 v27) | [VS2](/en/series/vs2) |
+| [MBON](/en/series/mbon) | PS4 `CUSA15006` | `archives/XX/HASH.bin`, opened by hash | VS2 family, MBON format findings from BoostStudio | Isolated workspace in EXVS2MODTOOLS: Single FHM, Repack changes | [MBON](/en/series/mbon) |
 | [GVS](/en/series/gvs) | PS4 `CUSA08379` | `archives/XX/HASH.bin`, opened by hash | Same family; GVS support built on VS2 research | GVS workspace with Pack / Character / Sound / Stage / Mission / MSC / Param tabs | [GVS](/en/series/gvs) |
 | [FB](/en/series/fb) | PS3 | PSARC and FB containers | FHM, NUD, hitbox, projectile, stats, ammo, tbl … | [descatal/BoostStudio](https://github.com/descatal/BoostStudio) (.NET 8 + Kaitai `.ksy` specs) | [FB](/en/series/fb) |
 

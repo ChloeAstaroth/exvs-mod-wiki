@@ -4,7 +4,7 @@ lang: "en"
 category: "reverse"
 tags: []
 series: ["vs2"]
-source: "exvs-mod-project/docs/ida-dumps/sub_1405F8E70_GutsCorrection.md"
+source: "EXVS2MODTOOLS/docs/ida-dumps/sub_1405F8E70_GutsCorrection.md"
 imported: true
 ---
 # `sub_1405F8E70`: low-durability incoming-damage multiplier

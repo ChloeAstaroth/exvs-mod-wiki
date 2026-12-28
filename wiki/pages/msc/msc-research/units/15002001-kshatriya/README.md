@@ -4,7 +4,7 @@ lang: "en"
 category: "msc"
 tags: ["msc"]
 series: ["vs2", "fb"]
-source: "exvs-mod-project/docs/msc-research/units/15002001-kshatriya/README.md"
+source: "EXVS2MODTOOLS/docs/msc-research/units/15002001-kshatriya/README.md"
 imported: true
 ---
 # 15002001 Kshatriya MSC 研究

@@ -4,7 +4,7 @@ lang: "en"
 category: "tools"
 tags: ["tool"]
 series: ["vs2"]
-source: "exvs-mod-project/docs/test-editor-watcher-backend.md"
+source: "EXVS2MODTOOLS/docs/test-editor-watcher-backend.md"
 imported: true
 ---
 # Test Editor folder watcher (backend follow-up)
